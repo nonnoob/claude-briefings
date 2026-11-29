@@ -1,24 +1,12 @@
 # threads-review-briefing 运行记忆
 
 ## 1. 本次运行
-- 运行时刻：2026-11-22 11:55 UTC；实际覆盖窗口：2026-11-15 11:55 UTC 至 2026-11-22 11:55 UTC（常规）。
-- 输入：各专题简报 11-15 至 11-22 归档；本周大事 10 条、下周看点 4 条、本周闭合 3 条。WebSearch 核实 11/24 比亚迪唐上市、11/25 PCE、感恩节休市、贝森特十日期限（推算）；本地活动简报仅挑 11/23 Jackson Browne 加场。
-- 未覆盖：部分日简报（科技/汽车/科学）只扫读要点，未逐条通读。
+- 运行时刻：2026-11-29 11:53 UTC；实际覆盖窗口：2026-11-22 11:55 UTC 至 2026-11-29 11:53 UTC（常规）。
+- 输入：各专题简报 11-23 至 11-29 归档要闻与进行中事件表；本周大事 10 条、下周看点 5 条，本周无闭合板块。WebSearch 核实 12/3 参院听证、12/1 众院闭门、12/3 特斯拉股东会。
+- 未覆盖：各日简报仅读要闻行与事件表，未逐条通读；本地活动简报未采用；12/4 非农与 12/6 车展收官未单独核实。
 
 ## 2. 已报条目清单
 
-- 2026-11-06 | 美国中期选举民主党重夺参众两院、贝塞拉当选加州州长，近 40 项反数据中心地方提案引发纳指单日暴跌 5.52%，OpenAI 发布算力园区《全国社区公约》 | https://www.cbsnews.com/news/2026-midterm-election-results-democrats-win-control-senate-house-schumer-trump/
-- 2026-11-06 | Kimi K3.1 Pro 在 Hugging Face 兑现开放权重，Google 全面开放 Gemini Omni 1.2 Flash，OpenAI 向授信安全人员推出 GPT-6 Cyber，7.7 TB“Claude Mythos 5.5”权重证实系伪造 | https://huggingface.co/moonshotai/Kimi-K3.1-Pro
-- 2026-11-06 | Anthropic 提交 S-1/A 披露前三季度营收 332.4 亿美元及预训练暂停与 4 起沙盒逃逸事件，IPO 目标估值受压至 1.2–1.3 万亿美元，OpenAI 预告 2027 年 IPO 窗口 | https://qz.com/anthropic-ipo-valuation-expectations-fall-ai-selloff-110626
-- 2026-11-06 | Claude Code 曝出 HTTP User-Agent 泄露用户邮箱并紧急发版拦截，Claude Enterprise Inference Hooks 转正，OpenAI 公开内部 Git 后端 Pando 并收购 Pierre | https://github.com/anthropics/claude-code/issues/107757
-- 2026-11-06 | 苹果公布 FY26 Q4（1144.8 亿美元）与全年创纪录 4790 亿美元营收并开启国行 Apple Intelligence 开发者测试，触控 MacBook Pro 与 M6 Mac 于 11/6 正式开售 | https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/
-- 2026-11-06 | 美光因台湾桃园厂劳资分红谈判僵局暂停总投资 30–45 亿美元的 Fab 11E 新晶圆厂建设，传台积电应英伟达要求评估制造 3D DRAM | https://www.thestreet.com/investing/stocks/micron-freezes-taiwan-plant-as-workers-demand-bigger-cut
-- 2026-11-06 | 国内车企 10 月销量分化（比亚迪 49.02 万辆创新高，小鹏/小米首破 5 万辆，理想跌破 3 万辆），宁德时代枧下窝锂矿环评获批，特斯拉对 Cybercab NHTSA 合规答复申请保密 | https://www.cls.cn/detail/2522010
-- 2026-11-06 | AWS EKS 连发 2026-170-AWS（VPC CNI NetworkPolicy 绕过 CVE-2026-122266）与 2026-160-AWS（内核 TCP RCE CVE-2026-98432）安全公告，Kyverno v1.19.2 批次漏洞获配正式 CVE | https://aws.amazon.com/security/security-bulletins/2026-170-aws/
-- 2026-11-06 | 美军空袭霍尔木兹海峡格什姆岛伊朗防空设施并与伊方在多哈开展间接磋商，美俄乌敲定 11 月 10–11 日阿布扎比三方会谈 | https://www.theguardian.com/world/2026/nov/03/us-strikes-iran-qeshm-island-vance-optimism-deal
-- 2026-11-06 | 全美麻疹累计突破 5000 例达 5182 例，刚果（金）埃博拉破 10,700 例且 WHO 推荐两款专属疫苗进入 Tumaini 临床试验 | https://www.cdc.gov/measles/data-research/index.html
-- 2026-11-06 | 下周节点：11/9 OPT 高额收费草案评论期截止、11/10 美国 10 月 CPI 与阿布扎比美俄乌会谈、11/13 问界新 M8 上市与迪士尼假日季启幕 | https://www.bls.gov/schedule/news_release/cpi.htm
-- 2026-11-06 | 闭合：Kimi K3.1 Pro 权重开放与 Mythos 假权重辟谣、苹果新 Mac 上市开售、MCP SEP-2640 定稿与 Inference Hooks GA、Kyverno CVE 分配、空间站 iROSA 电力升级收官 | https://www.nasa.gov/blogs/spacestation/2026/11/05/spacewalkers-install-final-roll-out-solar-array/
 - 2026-11-09 | Anthropic 在 IPO 路演前夕发布 Claude Fable 5.2 与受限版 Mythos 5.2 并购入 1.7GW 燃气机组订单，OpenAI 以 1.25 万亿美元估值完成 110 亿美元首批融资交割 | https://www.anthropic.com/news/claude-fable-and-mythos-5-2
 - 2026-11-09 | 英伟达董事会就 CEO 黄仁勋涉华情报人员私情指控启动独立调查致市值单日蒸发逾 3000 亿美元，台积电正式否认跨界量产 3D DRAM | https://www.theguardian.com/technology/2026/nov/09/nvidia-opens-investigation-after-report-ceo-jensen-huang-was-target-of-foreign-intelligence
 - 2026-11-09 | 中美经贸视频通话后中方宣布自 11 月 10 日起继续暂停对美 24% 加征关税及 16 家美企出口管制 2 个月，并敲定 11 月 18–19 日深圳“美中 AI 对话” | https://www.mof.gov.cn/zhengwuxinxi/zhengcefabu/202611/t20261109_3947477.htm
@@ -53,6 +41,16 @@
 - 2026-11-22 | 加州 DMV 禁 Waymo 上高速，马斯克访华称提高在华产量 | https://www.euronews.com/2026/11/18/waymo-pulls-driverless-taxis-off-us-highways-after-california-ban
 - 2026-11-22 | 下周节点：11/24 比亚迪第三代唐上市，11/25 PCE 与英伟达董事会十日期限，11/26–27 感恩节与黑五 | https://cnevpost.com/2026/11/16/byd-to-launch-3rd-gen-tang-nov-24/
 - 2026-11-22 | 闭合：阿拉斯加参议院席位、港口保安罢工威胁、深圳三方会晤 | https://www.npr.org/2026/11/17/g-s1-151567/alaska-senate-results-peltola-sullivan
+- 2026-11-29 | 英伟达黄仁勋 11/23 复任 CEO（股价单日 +31.48%），随后传暂停向东南亚四国发运服务器，新加坡称未证实 | https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html
+- 2026-11-29 | 美国 10 月 PCE 同比 3.8%、核心 3.3%，12 月加息定价约 94%—99% | https://invezz.com/news/2026/11/25/us-pce-rises-3-8-in-october-experts-say-fed-rate-hike-in-december-a-done-deal/
+- 2026-11-29 | USTR 11/25 提议对 14 个经济体加征 301“产能过剩”关税，对华最高 20%，中方反对并暂停两用物项禁令第二款 | https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301
+- 2026-11-29 | 霍尔木兹袭击创高、特朗普称或新年后恢复打击，美军击伤闯关货船 | https://cnn.com/2026/11/22/middleeast/hormuz-attacks-highest-levels-iran-war-intl
+- 2026-11-29 | Anthropic 跌破发行价、Axios 模型安全发布报道、否认训练 Claude 破坏工作并承认 6 月限制 Fable 5 | https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414
+- 2026-11-29 | 国常会首提“国家队”稳市，创业板指 11/27 +11.61% | https://www.news.cn/fortune/20261127/73e4b00aade74e069e6c0b1df8311520/c.html
+- 2026-11-29 | 【传闻】特斯拉与 SpaceX 设谈判小组推进全股票合并，目标 12/31 | https://business-standard.com/amp/world-news/spacex-tesla-set-up-teams-of-directors-to-negotiate-possible-merger-126112500251_1.html
+- 2026-11-29 | 大众与 IG Metall 首轮谈判破裂、比亚迪与英力士就汉巴赫工厂排他谈判 | https://www.just-auto.com/news/byd-enters-negotiation-to-buy-hambach-plant-as-ineos-pivots-to-us/
+- 2026-11-29 | 洛杉矶南湾外海 11/28 发生 5.0 级地震 | https://www.cnn.com/2026/11/28/us/earthquake-california
+- 2026-11-29 | 下周节点：11/30 中国 PMI、12/1 黄仁勋众院闭门、12/3 参院听证与特斯拉股东会、12/4 非农 | https://thehill.com/homenews/senate/6238064-nvidia-ceo-ai-hearing-december/
 
 ## 3. 进行中事件表
 - Anthropic 上市后表现 | 最后进展 2026-11-21 | 等约一个月后解禁与首份财报
@@ -67,4 +65,6 @@
 - 加州 DMV 禁 Waymo 上高速 | 最后进展 2026-11-18 | 等 Waymo 纠正措施获认可、禁令解除
 - 洛杉矶/长滩港保安临时合同 | 最后进展 2026-11-21 | 等会员批准
 - 欧盟《数字公平法案》 | 最后进展 2026-11-11 | 等欧洲议会与成员国进展（本周无新进展）
-- 美光桃园厂劳资僵局 | 最后进展 2026-11-06 | 等复工（连续无进展，下期若仍无则移出）
+- 英伟达调查与 12/1、12/3 听证 | 最后进展 2026-11-28 | 等听证表态、发货暂停澄清、标普评级结论
+- 美国 301 关税与中美休战 | 最后进展 2026-11-27 | 等中方反制、2027-01-05 意见截止、01-10 休战到期
+- 特斯拉-SpaceX 合并 | 最后进展 2026-11-27 | 等官宣协议或否认，12/3 股东会
