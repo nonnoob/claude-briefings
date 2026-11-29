@@ -1,8 +1,7 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-11-28 11:04 PST（America/Los_Angeles），午前场，侧重今天下午晚间与周日。
-- 实际覆盖窗口：2026-11-27 17:04 PST 至 2026-11-28 11:04 PST（常规）。
-- 补搜：Chubby World 开业日本期未复核；Hollywood Christmas Parade 看台价格两说。
-
+- 运行时刻及检索截止：2026-11-28 17:10 PST（America/Los_Angeles），傍晚场（同日二次运行），侧重今晚与周日。
+- 实际覆盖窗口：2026-11-28 11:04 PST 至 2026-11-28 17:10 PST（常规）。
+- 补搜：Chubby World 开业日本期仍未复核；Elf in Concert 11/29 14:00 加场与 Candide 票价本期未核。
 ## 2. 已报条目清单
 
 2026-11-09 | 百老汇音乐剧《Water for Elephants》（11/10–11/22）与 Orpheus Chamber Orchestra 音乐会（11/10 20:00），Segerstrom Center for the Arts Costa Mesa | https://www.scfta.org/
@@ -186,6 +185,10 @@
 2026-11-28 | Meek Mill Dream Chasers Nights 11/29 20:00 Hollywood Palladium | https://news.pollstar.com/2026/10/27/meek-mill-announces-6-city-dream-chasers-nights-tour/
 2026-11-28 | LA Opera Candide 11/29 14:00 官方票价未核（续报）| https://www.laopera.org/performances/2026-27/candide
 2026-11-28 | U2 2027-10-01/02 SoFi Stadium Inglewood，12/4 开票 | https://www.ticketnews.com/2026/11/u2-2027-north-american-stadium-tour/
+2026-11-28 | Chargers vs Patriots 11/29 13:05 SoFi Stadium Inglewood（已由周日晚场改午后）| https://www.chargers.com/news/patriots-game-preview-justin-herbert-dj-uiagalelei-week-12-2026
+2026-11-28 | Sun & Sea 假日市集 11/29 10:00–15:00 Cabrillo Marine Aquarium San Pedro | https://www.eventbrite.com/e/sun-sea-holiday-pop-up-market-cabrillo-aquarium-tickets-2003739327267
+2026-11-28 | LA Auto Show 11/29 最后一天提醒（续报）| https://laautoshow.com/tickets
+2026-11-28 | Christmas Market OC 11/15–2027-01-03 Old World Village Huntington Beach（单源）| https://www.funwithkidsinla.com/post/christmas-market-oc-old-world-village-huntington-beach-2026
 
 ## 3. 进行中事件表
 - Hollywood Christmas Parade | 最后进展 2026-11-28 | 11 月 29 日 18:00 开游；活动后闭合
@@ -195,3 +198,5 @@
 - Chubby World 美食广场 Irvine | 最后进展 2026-11-25 | 核实实际开业日（OCBJ 称 11 月开业，Wisevoter 称 11/24 已开）
 - LA Opera Candide | 最后进展 2026-11-28 | 11/29 14:00 官方票价待核；演出季至 12/13
 - U2 SoFi Stadium 2027-10-01/02 | 最后进展 2026-11-28 | 11/30 订阅会员预售、12/4 10:00 大众开票，到点提醒一次
+- Orange Christmas Market 与树灯 | 最后进展 2026-11-28 | 12 月 6 日 Old Towne Plaza（市集 10:00 起、17:15 点灯，时间两说）；12 月 6 日前后核官方时间
+- Bowers Xiaoze Xie 展 | 最后进展 2026-11-28 | 12 月 12 日开幕（作者对谈一说 12/17，待核）
