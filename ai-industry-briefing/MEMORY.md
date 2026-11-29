@@ -1,17 +1,11 @@
 ## 1. 本次运行
 
-- 运行时刻及检索截止：2026-11-28 10:45 UTC。
-- 实际覆盖窗口：2026-11-27 10:45 UTC 至 2026-11-28 10:40 UTC（常规）。
+- 运行时刻及检索截止：2026-11-29 10:45 UTC。
+- 实际覆盖窗口：2026-11-28 10:45 UTC 至 2026-11-29 10:40 UTC（常规）。
 - 六方向及热点兜底已检索（传闻与前瞻本期窗口内无新增）。
 
 ## 2. 已报条目清单
 
-- 2026-11-11 | 【续报】Anthropic 提交 S-1/A 定出 IPO 价格区间 70–78 美元/股（8.25 亿股，估值最高约 1.4 万亿美元），启动路演，另有 260 亿美元战略配售 | https://fortune.com/2026/11/10/anthropic-ipo-price-range-ai-stock-sell-off/
-- 2026-11-12 | 【单源】Meta Muse Ember/Spark 1.3/Wonder 上架 Google Cloud Gemini Enterprise Agent Platform | https://dataconomy.com/2026/11/11/metas-ai-models-now-available-on-google-cloud
-- 2026-11-12 | 【续报】Anthropic IPO 路演据报超额认购数倍，FT 称或定价高于 78 美元、估值 1.5 万亿美元以上，预计 11/19 挂牌 | https://www.businesstoday.in/markets/ipo-corner/story/anthropics-record-breaking-90-billion-ipo-is-already-oversubscribed-several-times-over-566945-2026-11-12
-- 2026-11-12 | 【续报】英伟达 11/11 反弹 2.87% 收 173.73 美元，传董事会当晚讨论黄仁勋去留、盘后跌约 8.6%；11/17 财报 | https://www.cnn.com/2026/11/11/business/live-news/nvidia-jensen-huang-investigation-fallout
-- 2026-11-12 | 【续报】欧盟委员会 11/11 正式提出《数字公平法案》（暗黑模式、订阅陷阱、最高 6% 罚款） | https://euperspectives.eu/2026/11/eu-digital-fairness-act-subscription-traps/
-- 2026-11-12 | 【续报】三位众议院共和党主席要求黄仁勋 11/18 闭门简报（非传票） | https://thenextweb.com/news/house-chairs-jensen-huang-briefing-megaspeed
 - 2026-11-15 | 【单源】英国推理芯片初创公司 Fractile 完成 7.2 亿美元 C 轮融资，估值约 70 亿美元 | https://thenextweb.com/news/fractile-7bn-valuation-720m-ai-inference-chips
 - 2026-11-18 | OpenAI 发布 GPT-6.2 Astra 与 Sol（Astra API 降价 20%） | https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531
 - 2026-11-18 | 微软 Ignite 发布 7 款 MAI 模型（MAI Code 2 等，主打低价） | https://microsoft.ai/news/microsoft-ignite-2026/
@@ -82,10 +76,15 @@
 - 2026-11-28 | 华为预热下一代 HBM | https://www.bloomberg.com/news/articles/2026-11-26/huawei-teases-next-gen-ai-memory-chip-to-take-on-samsung-hynix
 - 2026-11-28 | 加拿大 AI 算力基金增至 10 亿加元 | https://thenextweb.com/news/canada-ai-compute-access-fund-700m-expansion
 - 2026-11-28 | 微软披露黑客 ARTEX AI 智能体攻击框架；瑞士 5 起 AI 智能体攻击 | https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/
+- 2026-11-29 | 【单源】中国电信开源 Xing4.1-Preview（285B MoE，昇腾 910C 训练，Apache 2.0） | https://www.163.com/dy/article/LCT8AT2V0556PYLN.html
+- 2026-11-29 | 【单源】OpenAI 据报发布 GPT-Live-1.1 | https://aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026
+- 2026-11-29 | 【单源】Meta Muse 智能体在英国上线 | https://aienews.org/digest/2026-11-28/
+- 2026-11-29 | Anthropic 否认训练 Claude 破坏工作，承认 6 月曾暗中限制 Fable 5 研究能力 | https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414
+- 2026-11-29 | 【续报】黄仁勋听证前夕：特朗普称促成复任、英伟达 2500 万美元舞厅捐款受质疑，Teter 12/2 出席众议院 | https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/
 
 ## 3. 进行中事件表
 
-- 事件：英伟达 CEO 黄仁勋事件（11/23：董事会宣布黄仁勋复任 CEO，股价 +31.48%；此前 SEC 民事调查（WSJ）、司法部/商务部 Megaspeed 刑事调查、国会调查卢特尼克） | 最后进展日期：2026-11-23 | 下一步关注点：12/1 众议院、12/3 参议院听证；英伟达董事会正式声明与独立调查结论；SEC/司法部调查是否继续；国会对复任与 Megaspeed 的回应；新加坡对 Megaspeed 的执法进展
+- 事件：英伟达 CEO 黄仁勋事件（11/23：董事会宣布黄仁勋复任 CEO，股价 +31.48%；此前 SEC 民事调查（WSJ）、司法部/商务部 Megaspeed 刑事调查、国会调查卢特尼克） | 最后进展日期：2026-11-23 | 下一步关注点：12/1 众议院、12/2 Teter 出席众议院、12/3 参议院听证；特朗普-舞厅捐款质疑；英伟达董事会正式声明与独立调查结论；SEC/司法部调查是否继续；国会对复任与 Megaspeed 的回应；新加坡对 Megaspeed 的执法进展
 - 事件：AI 巨头 IPO 与巨额私募（Anthropic ANT 11/19 挂牌，11/23 第三日 -1.43%；OpenAI 约 200 亿美元融资余额） | 最后进展日期：2026-11-23 | 下一步关注点：ANT 后续走势与分析师评级；OpenAI 融资剩余份额交割确认
 - 事件：美国 AI 芯片出口新规（BIS 11/16 规则，海外数据中心许可，90 天过渡；新加坡配合执法） | 最后进展日期：2026-11-24 | 下一步关注点：中方具体反制（稀土）；国家名单；深圳会晤后续
 - 事件：AI 独角兽融资洽谈（Cognition 750 亿美元估值、Databricks 2250 亿美元估值，早期洽谈） | 最后进展日期：2026-11-21 | 下一步关注点：两家融资正式官宣与最终估值
@@ -98,3 +97,4 @@
 - 事件：Axios 报道的前沿模型安全发布担忧 | 最后进展日期：2026-11-24 | 下一步关注点：Anthropic/OpenAI 进一步声明；Claude Sonnet 5.5、GPT Astra 6.3/6.4 是否推迟
 - 事件：Nscale–Anthropic 第二笔 460MW 合作（传闻） | 最后进展日期：2026-11-24 | 下一步关注点：双方官宣签约
 - 事件：英伟达东南亚四国服务器停运与标普信用观察 | 最后进展日期：2026-11-27（听证细节、亚洲数据中心贷款搁置） | 下一步关注点：英伟达/BIS 澄清是否恢复发货（11/27 新加坡称停运报道未证实）；银行对 Digital Halo/Aolani/Bain 贷款最终决定；标普 90 天内评级结论；12/1、12/3 听证
+- 事件：Anthropic 否认 Claude 破坏工作并承认 6 月限制 Fable 5 | 最后进展日期：2026-11-28 | 下一步关注点：Anthropic 官方公司层面声明；Fable 5.2 研究能力限制是否调整
