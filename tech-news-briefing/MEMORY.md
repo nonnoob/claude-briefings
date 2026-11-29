@@ -1,9 +1,9 @@
 ## 1. 本次运行
 
-- 本次运行时刻及检索截止：2026-11-28 10:10 UTC。
-- 上次运行：2026-11-27 10:10 UTC。
-- 覆盖窗口：2026-11-27 10:10 UTC 至 2026-11-28 10:10 UTC（常规）。
-- 本期未收录：谷歌/安卓、系统更新、新品发布、开源、政策方向窗口内未检索到新的未报内容。下期可留意：黄仁勋12/1国会闭门问询与12/3参议院公开作证；特斯拉/SpaceX合并谈判（目标12/31前）；Tesla 12/3股东大会；华为Mate X8 12/4开售；iOS 27.3正式版（预计12月）；英伟达东南亚暂停发运后续。
+- 本次运行时刻及检索截止：2026-11-29 10:10 UTC。
+- 上次运行：2026-11-28 10:10 UTC。
+- 覆盖窗口：2026-11-28 10:10 UTC 至 2026-11-29 10:10 UTC（常规）。
+- 本期未收录：谷歌/安卓、系统更新、芯片、投融资、开源方向窗口内未检索到新的未报内容；英伟达东南亚暂停发运无新进展。下期可留意：黄仁勋12/1国会闭门问询与12/3参议院公开作证；特斯拉/SpaceX合并谈判（目标12/31前）；Tesla 12/3股东大会；华为Mate X8 12/4开售；iOS 27.3正式版（预计12月）；英伟达东南亚暂停发运后续。
 
 ## 2. 已报条目清单
 
@@ -74,6 +74,10 @@
 - 2026-11-28 | 马斯克称谷歌有意向SpaceX租更多算力（单源） | https://www.investing.com/news/company-news/musk-says-google-interested-in-renting-more-computing-capacity-from-spacex-5054245
 - 2026-11-28 | 马斯克称每年向美国儿童赠送SpaceX股份 | https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html
 - 2026-11-28 | CISA将GeoServer CVE-2026-120705与CVE-2026-129243列入KEV | https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog
+- 2026-11-29 | 三星董事会批准首款自研人形机器人2027年1月CES亮相 | https://www.koreatimes.co.kr/business/20261129/samsung-to-debut-its-1st-humanoid-robot-at-ces-2027
+- 2026-11-29 | Bloomberg称SAP考虑至少裁员1万人（单源） | https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html
+- 2026-11-29 | Q-Dir与DesktopOK官方下载被植入Python远控木马 | https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/
+- 2026-11-29 | OpenAI在联邦法院对苹果提起反诉，指控滥用诉讼与向供应商施压 | https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit
 
 ## 3. 进行中事件表
 
@@ -82,7 +86,7 @@
 3. 事件：美满电子（Marvell）1150亿美元全股票收购Lumentum｜最后进展：2026-11-02，Marvell宣布达成最终协议以隐含企业价值约1150亿美元全股票交易收购光通信厂商Lumentum（含32亿美元反向分手费条款，预计2028年上半年交割）｜下一步关注：双方股东大会表决及中美欧反垄断监管审查进展
 4. 事件：特斯拉与SpaceX董事会特别委员会评估合并及关停Cybertruck产线｜最后进展：2026-11-27，谈判董事名单披露；11/26，报道称目标12/31前达成协议、换股比例未定；11/24，特斯拉与SpaceX各自设立独立董事特别谈判小组，摩根士丹利、高盛、Evercore任顾问，尚无协议；此前11/18马斯克在DealBook称两家公司"可能合并更好"但反对合并单独触发其薪酬奖励，Bloomberg称最早12月可能公告；此前11/09马斯克确认得州工厂Cybertruck产线将于2027年年中关停并向无法交付的预订者退还定金，同时双方董事会特别委员会持续评估合并方案｜下一步关注：特别委员会正式合并方案、国会与监管机构反垄断审查进展
 5. 事件：国行版Apple Intelligence开发者测试与正式上线｜最后进展：2026-11-04，苹果在iOS 27.3测试版中开启集成阿里通义千问（Qwen）模型的国行Apple Intelligence开发者测试，计划12月随iOS 27.3正式版向公众推送｜下一步关注：iOS 27.3正式版推送及iPadOS/macOS国行版监管审批进展
-6. 事件：马斯克诉OpenAI反垄断案与苹果诉OpenAI商业机密案｜最后进展：2026-11-05，OpenAI向联邦法官申请简易判决驳回马斯克反垄断诉讼剩余指控；苹果诉OpenAI及前高管Tang Tan商业机密盗窃案已排期2027年7月19日开庭｜下一步关注：法庭对OpenAI简易判决动议的裁定、商业机密案取证进展
+6. 事件：马斯克诉OpenAI反垄断案与苹果诉OpenAI商业机密案｜最后进展：2026-11-27，OpenAI对苹果提起反诉，指控向供应商施压；11-05，OpenAI向联邦法官申请简易判决驳回马斯克反垄断诉讼剩余指控；苹果诉OpenAI及前高管Tang Tan商业机密盗窃案已排期2027年7月19日开庭｜下一步关注：法庭对OpenAI简易判决动议的裁定、商业机密案取证进展、苹果对反诉的回应
 7. 事件：澳大利亚联邦法院责令苹果2027年3月1日开放iOS生态｜最后进展：2026-10-22澳洲联邦法院裁定苹果须自2027/3/1起开放第三方应用商店、侧载与替代支付，苹果宣布申请暂缓执行并上诉｜下一步关注：苹果上诉与暂缓执行申请裁定、Epic《堡垒之夜》重返澳洲App Store具体时间
 8. 事件：欧盟对谷歌DMA执法与美国搜索反垄断上诉｜最后进展：欧委会持续评估谷歌针对8.9亿欧元罚单的搜索与Google Play整改方案；谷歌与美国司法部围绕美国搜索反垄断案在D.C.巡回上诉法院交叉上诉｜下一步关注：欧委会对谷歌DMA合规方案的最终裁定、D.C.巡回法院庭审排期
 9. 事件：FTC对OpenAI、Anthropic、METR的AI安全与消费者保护调查｜最后进展：10月中旬FTC向OpenAI、Anthropic与METR发出民事调查令（传票），要求提交自主智能体安全事故与营销材料｜下一步关注：各机构文件提交与高管听证时间表
