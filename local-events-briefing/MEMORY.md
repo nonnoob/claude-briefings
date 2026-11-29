@@ -1,7 +1,7 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-11-28 17:10 PST（America/Los_Angeles），傍晚场（同日二次运行），侧重今晚与周日。
-- 实际覆盖窗口：2026-11-28 11:04 PST 至 2026-11-28 17:10 PST（常规）。
-- 补搜：Chubby World 开业日本期仍未复核；Elf in Concert 11/29 14:00 加场与 Candide 票价本期未核。
+- 运行时刻及检索截止：2026-11-29 11:20 PST（America/Los_Angeles），上午场，侧重今天下午与下周初。
+- 实际覆盖窗口：2026-11-28 17:10 PST 至 2026-11-29 11:20 PST（常规）。
+- 补搜：Elf in Concert 11/29 14:00 加场仍仅转售站可见、官方未证；Candide 票价、Eater LA 新店本期索引无果未覆盖。
 ## 2. 已报条目清单
 
 2026-11-09 | 百老汇音乐剧《Water for Elephants》（11/10–11/22）与 Orpheus Chamber Orchestra 音乐会（11/10 20:00），Segerstrom Center for the Arts Costa Mesa | https://www.scfta.org/
@@ -189,6 +189,15 @@
 2026-11-28 | Sun & Sea 假日市集 11/29 10:00–15:00 Cabrillo Marine Aquarium San Pedro | https://www.eventbrite.com/e/sun-sea-holiday-pop-up-market-cabrillo-aquarium-tickets-2003739327267
 2026-11-28 | LA Auto Show 11/29 最后一天提醒（续报）| https://laautoshow.com/tickets
 2026-11-28 | Christmas Market OC 11/15–2027-01-03 Old World Village Huntington Beach（单源）| https://www.funwithkidsinla.com/post/christmas-market-oc-old-world-village-huntington-beach-2026
+2026-11-29 | Smorgasburg LA 假日市集 11/29 起连开四周 Row DTLA（单源）| https://www.welikela.com/10-things-to-do-for-this-sunday-in-l-a-11-29-2026/
+2026-11-29 | Prime Pizza Huntington Beach Warner Ave 新店 12/7 开业（单源）| https://www.diningandcooking.com/2907771/3-new-orange-county-spots-for-ice-cream-onigiri-and-pizza-orange-county-register/
+2026-11-29 | Chubby World Irvine 开业日两说（续报）| https://wisevoter.com/world/us/ca/irvine/2026/11/24/chubby-group-opens-chubby-world-irvine
+2026-11-29 | Thundercat 12/5 20:00 Hollywood Palladium | https://www.livenation.com/event/vvG10Z_Cx1RV1Y/thundercat-distracted-af-tour
+2026-11-29 | Pacific Symphony Handel's Messiah 12/6 15:00 Segerstrom Concert Hall Costa Mesa | https://www.pacificsymphony.org/
+2026-11-29 | Sherman Gardens Merry & Bright Nights 12/3–12/22 Corona del Mar，$65/$45 | https://experience.thesherman.org/merry-and-bright-nights
+2026-11-29 | Laguna Beach Hospitality Night 12/4 17:00–21:00 | https://www.lagunabeachcity.net/government/departments/parks-recreation/special-events-programs/hospitality-night
+2026-11-29 | Brea 圣诞树点灯 12/3 18:30（单源）| https://enjoyorangecounty.com/whats-happening/
+2026-11-29 | La Habra Tamale Festival 12/5 10:00–20:00（单源）| https://enjoyorangecounty.com/whats-happening/
 
 ## 3. 进行中事件表
 - Hollywood Christmas Parade | 最后进展 2026-11-28 | 11 月 29 日 18:00 开游；活动后闭合
@@ -200,3 +209,5 @@
 - U2 SoFi Stadium 2027-10-01/02 | 最后进展 2026-11-28 | 11/30 订阅会员预售、12/4 10:00 大众开票，到点提醒一次
 - Orange Christmas Market 与树灯 | 最后进展 2026-11-28 | 12 月 6 日 Old Towne Plaza（市集 10:00 起、17:15 点灯，时间两说）；12 月 6 日前后核官方时间
 - Bowers Xiaoze Xie 展 | 最后进展 2026-11-28 | 12 月 12 日开幕（作者对谈一说 12/17，待核）
+- Sherman Merry & Bright Nights | 最后进展 2026-11-29 | 12/3 首晚前核首晚是 12/3 还是 12/4（两说）与是否售罄
+- Pacific Symphony Messiah 12/6 | 最后进展 2026-11-29 | 核官方票价
