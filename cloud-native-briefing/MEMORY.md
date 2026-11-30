@@ -2,11 +2,11 @@
 
 ## 1. 本次运行时刻与实际覆盖窗口
 
-- 运行时刻及检索截止：2026-11-23 10:51 UTC。
-- 实际覆盖窗口：2026-11-16 10:50 UTC 至 2026-11-23 10:50 UTC（常规）。
-- 方向 A 通过 GitHub Releases 核查：Flux v2.10.1（11-20，常规补丁，无 CVE/破坏性变更，仅入栈位差）；Kubernetes 仍 1.37.2，Istio 无 1.32 之后新版，Kyverno 无 1.20.1，LBC、Helm、Kustomize、SOPS 无新版。
-- 本期未覆盖：kubernetes.io、aws.amazon.com 等官方站点未直接核查，AWS/EKS 公告仅靠 WebSearch；Istio ISTIO-SECURITY-2026-009 的 CVE 编号仍未能确认；方向 B/C 无达标事件。
-- 版本清单确认日（2026-08-14）距本期 101 天，已超 90 天，简报已附提示；第 4 节原样保留。
+- 运行时刻及检索截止：2026-11-30 10:55 UTC。
+- 实际覆盖窗口：2026-11-23 10:50 UTC 至 2026-11-30 10:50 UTC（常规）。
+- 方向 A：Kubernetes 1.37.3（11-25，CVE 未能确认）、LBC v3.7.0（11-24）为新版；Flux 仍 v2.10.1，Kyverno 仍 v1.20.0（1.20.1 里程碑 12-18），Istio 无 1.32 后新版。
+- 本期未覆盖：gh 对上游仓库无访问权限，Releases 与官方站点未直接核查，全部依赖 WebSearch；Kustomize、Helm、SOPS 版本沿用上期值未重新核实；方向 B/C 无达标事件；Istio ISTIO-SECURITY-2026-009 完整 CVE 编号仍未确认（仅见 Google 公告映射 CVE-2026-31836，单源）。
+- 版本清单确认日（2026-08-14）距本期 108 天，已超 90 天，简报已附提示；第 4 节原样保留。
 
 ## 2. 已报条目清单（最近 21 天）
 2026-10-31 | Flux v2.10.0 聚合版本正式发布，落实 Notification v1 与默认 token RBAC 变更，最低 Kubernetes 补丁为 1.35.2/1.36.1/1.37.0 | https://github.com/fluxcd/flux2/releases/tag/v2.10.0
@@ -20,11 +20,13 @@
 2026-11-23 | Kyverno v1.20.0 下游出现升级破坏报告（Gardener 等，续报） | https://github.com/kyverno/kyverno/issues/17701
 2026-11-12 | Kyverno 发布 v1.20.0，删除旧版 kyverno.io 策略引擎、拒绝旧版策略创建与更新，并含多项 CVE 依赖修复 | https://github.com/kyverno/kyverno/releases/tag/v1.20.0
 
+2026-11-24 | AWS Load Balancer Controller 发布 v3.7.0，新增 ec2:ValidateSecurityGroupQuotasForInterface 权限、GENEVE 目标组支持 | https://github.com/kubernetes-sigs/aws-load-balancer-controller/pull/4975
+
 ## 3. 进行中事件表
 
 - 事件：Istio GCP 制品托管退役（gcr.io/istio-release 等旧地址断供）| 最后进展日期：2026-11-23（确认 11-17 第三轮 6 小时 scream test 已执行，正式停服 2026-12-16 15:00 UTC）| 下一步关注点：关注 2026-12-08/09 的 24 小时 scream test 与 12-16 停服执行；另有一处文章称 2027-01-01，以官方博客 12-16 为准，留意是否更正。
 - 事件：Istio ISTIO-SECURITY-2026-009（8 项 GHSA）正式 CVE 编号分配 | 最后进展日期：2026-11-06（安全公告与 GHSA 发布）| 下一步关注点：关注 GHSA-rr2c-p22p-6r9r、GHSA-635j-qv98-9275、GHSA-cxwg-46mx-q8hf、GHSA-7m6f-j3gp-2r53 等 8 项安全公告在 NVD 与 GitHub Security Advisories 的正式 CVE 编号分配（本期未能核查）。
-- 事件：Kyverno v1.20.0 移除旧版策略引擎 | 最后进展日期：2026-11-23（下游升级破坏报告）| 下一步关注点：关注 v1.20.x 首个补丁版本（本期尚无 1.20.1）及升级路径问题反馈。
+- 事件：Kyverno v1.20.0 移除旧版策略引擎 | 最后进展日期：2026-11-23（下游升级破坏报告）| 下一步关注点：关注 v1.20.1（GitHub 里程碑到期 2026-12-18，本期尚未发布）及升级路径问题反馈。
 
 ## 4. 读者在用的版本清单
 
