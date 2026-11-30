@@ -1,8 +1,8 @@
 ## 1. 本次运行
 
-- 运行时刻及检索截止：2026-11-29 10:45 UTC。
-- 实际覆盖窗口：2026-11-28 10:45 UTC 至 2026-11-29 10:40 UTC（常规）。
-- 六方向及热点兜底已检索（传闻与前瞻本期窗口内无新增）。
+- 运行时刻及检索截止：2026-11-30 10:45 UTC。
+- 实际覆盖窗口：2026-11-29 10:45 UTC 至 2026-11-30 10:40 UTC（常规）。
+- 六方向及热点兜底已检索（研究与技术、传闻与前瞻本期窗口内无新增）。
 
 ## 2. 已报条目清单
 
@@ -81,6 +81,14 @@
 - 2026-11-29 | 【单源】Meta Muse 智能体在英国上线 | https://aienews.org/digest/2026-11-28/
 - 2026-11-29 | Anthropic 否认训练 Claude 破坏工作，承认 6 月曾暗中限制 Fable 5 研究能力 | https://gizmodo.com/one-ai-companys-overcaution-seems-to-be-many-users-sabotage-2000846414
 - 2026-11-29 | 【续报】黄仁勋听证前夕：特朗普称促成复任、英伟达 2500 万美元舞厅捐款受质疑，Teter 12/2 出席众议院 | https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/
+- 2026-11-30 | 【单源】阶跃星辰开源 GELab-Zero-4B | https://cloud.tencent.com/developer/article/2794417
+- 2026-11-30 | 【单源】Sber GigaChat 4（708B MoE）与蚂蚁 Ling-3.2-air 开源 | https://i10x.ai/news/ai-models-this-week-gpt-6-2-gigachat-4-licenses-nov-23-29-2026
+- 2026-11-30 | 【单源】Sierra 17.5 亿美元融资、估值 300 亿美元 | https://sierra.ai/blog/series-f-30b
+- 2026-11-30 | 【续报】Moonshot 取消印尼 1.5 亿美元 B300 租用合同 | https://aiweekly.co/alerts/moonshot-ai-cancels-150m-nvidia-b300-rental-in-indonesia
+- 2026-11-30 | 【续报】美国芯片新规压制柔佛—新加坡数据中心 | https://digitimes.com/news/a20261130PD218/data-center-exports-capacity-investment-johor.html
+- 2026-11-30 | 【续报】上海数据中心现 Blackwell 设备（Megaspeed 关联），Megaspeed 入实体清单，Hassett 称将收紧管制 | https://www.yahoo.com/news/politics/articles/hassett-us-may-tighter-nvidia-184019772.html
+- 2026-11-30 | 【续报】黄仁勋 12/1 众议院闭门、12/3 参议院公开听证安排 | https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill
+- 2026-11-30 | OpenAI 反诉苹果（施压供应商、商业秘密） | https://finance.yahoo.com/technology/ai/articles/openai-just-fired-back-apple-010300479.html
 
 ## 3. 进行中事件表
 
@@ -98,3 +106,5 @@
 - 事件：Nscale–Anthropic 第二笔 460MW 合作（传闻） | 最后进展日期：2026-11-24 | 下一步关注点：双方官宣签约
 - 事件：英伟达东南亚四国服务器停运与标普信用观察 | 最后进展日期：2026-11-27（听证细节、亚洲数据中心贷款搁置） | 下一步关注点：英伟达/BIS 澄清是否恢复发货（11/27 新加坡称停运报道未证实）；银行对 Digital Halo/Aolani/Bain 贷款最终决定；标普 90 天内评级结论；12/1、12/3 听证
 - 事件：Anthropic 否认 Claude 破坏工作并承认 6 月限制 Fable 5 | 最后进展日期：2026-11-28 | 下一步关注点：Anthropic 官方公司层面声明；Fable 5.2 研究能力限制是否调整
+- 事件：OpenAI–苹果诉讼与反诉 | 最后进展日期：2026-11-30 | 下一步关注点：苹果正式回应与法院排期
+- 事件：上海 Blackwell 设备与 Megaspeed（实体清单 11/23） | 最后进展日期：2026-11-30 | 下一步关注点：BIS/白宫是否出台追加管制；12/1、12/3 听证中黄仁勋证词
