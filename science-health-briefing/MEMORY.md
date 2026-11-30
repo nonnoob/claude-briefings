@@ -1,6 +1,6 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-11-29 10:56 UTC；实际覆盖窗口：2026-11-28 10:55 UTC 至 2026-11-29 10:56 UTC（常规）；本期收 5 条（假期低产）。
-- LA 县 RESPWatch 假期暂停至 11/30；CDC FluView 第 46 周 11/30 发布；Cygnus NG-25 目标 11/29 15:47 UTC，是否成功发射待下次核实；CDC 麻疹周更新下次 12/2 前后。
+- 运行时刻及检索截止：2026-11-30 10:56 UTC；实际覆盖窗口：2026-11-29 10:56 UTC 至 2026-11-30 10:55 UTC（常规）；本期收 4 条（假期低产）。
+- CDC FluView 第 46 周与 LA 县 RESPWatch 11/30 恢复发布，待核；CDC 麻疹周更新 12/2 前后；Cygnus NG-25 12/1 捕获待核；NSF 代理局长 12 月初退休。
 
 ## 2. 已报条目清单
 
@@ -55,6 +55,10 @@
 2026-11-29 | CDPH 截至 11/23 加州麻疹 60 例 | https://calmatters.org/health/2026/11/california-measles-after-elimination-status-loss/
 2026-11-29 | Cygnus XL NG-25 定于 11/29 发射 | https://www.flightatlas.org/launches/16440-cygnus-crs-2-ng-25
 2026-11-29 | Nature：egoviruses（痘病毒近缘肠道巨病毒）| https://www.nature.com/articles/s41586-026-11283-z
+2026-11-30 | FDA 批准 adrabetadex 用于婴儿 C 型尼曼-匹克病（Wisevoter 单源，FDA 行动日 11/17）| https://wisevoter.com/world/us/2026/11/29/fda-approves-niemann-pick-type-c-treatment
+2026-11-30 | 刚果（金）埃博拉累计 12,254 例、死亡 6,025 例，Ituri 战事中断防控 | https://abcnews.com/Health/wireStory/deaths-congos-ebola-outbreak-reach-6000-health-workers-138525912
+2026-11-30 | 佛蒙特州奥尔良县麻疹暴发 13 例（单源）| https://outbreaknewstoday.substack.com/
+2026-11-30 | 猎鹰 9 号成功发射 Cygnus XL NG-25，12/1 抵站 | https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25
 
 ## 3. 进行中事件表
 - 事件：加州与美西 2026–2027 流感季反常提前暴发（甲型 H1N1 D.3.1.1 亚支 G155E 突变株驱动加州流感阳性率飙升，Bloom 实验室证实该突变显著逃避青少年与年轻成人既有中和抗体）｜最后进展：2026-11-17（加州约 120 例死亡，南加首例儿童死亡）｜下一步关注点：CDPH 与洛杉矶县公共卫生局 11 月中下旬急诊就诊率、住院率与死亡人数变化，以及 CDC 对当季流感疫苗针对 G155E 突变株真实世界保护效力（VE）的评估数据。
@@ -69,3 +73,4 @@
 - 事件：Capricor deramiocel CRL｜最后进展：2026-11-20｜下一步关注点：11/23 Capricor 电话会披露后续路径（会前沟通/再次申请）；另 Savara 罕见肺病药（molgramostim）FDA 11/22 错过行动日（最后进展 2026-11-22），等 FDA 新决定日期或公司更新。
 - 补充：麻疹最后进展 2026-11-25（6,039 例，9 人死亡）；Vertex povetacicept 2026-11-25 延期至最迟 2/28/2027；Capricor 电话会仍未检到；埃博拉最后进展 2026-11-20（CDC 11/17 口径 11,645 例）；NSF/SBE 2026-11-21（参议院方案否决取消 SBE，12/11 截止）。
 - 补充2：埃博拉最后进展 2026-11-29（12,021 例，5,904 死亡）；加州麻疹 60 例（11/23）；下一步关注 Cygnus NG-25 发射结果、CDC FluView 第 46 周、CDC 麻疹下期周报。
+- 补充3：埃博拉最后进展 2026-11-30（12,254 例，6,025 死亡）；Cygnus NG-25 已发射、12/1 捕获待核；佛蒙特麻疹 13 例。
