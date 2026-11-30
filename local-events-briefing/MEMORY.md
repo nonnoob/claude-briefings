@@ -1,7 +1,7 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-11-29 17:05 PST（America/Los_Angeles），傍晚场，侧重周一、周二与下周末。
-- 实际覆盖窗口：2026-11-29 11:20 PST 至 2026-11-29 17:05 PST（常规）。
-- 补搜：美食饮品本期无新店（索引仅返回已报条目）；展览艺术、全国范围无未报新内容，未单独成节。
+- 运行时刻及检索截止：2026-11-30 11:04 PST（America/Los_Angeles），上午场，侧重今晚、周二与下周末。
+- 实际覆盖窗口：2026-11-29 17:05 PST 至 2026-11-30 11:04 PST（常规）。
+- 补搜：美食饮品、全国范围本期无未报新内容（均未单独成节）；演出方向无新官宣。
 ## 2. 已报条目清单
 
 2026-11-09 | 百老汇音乐剧《Water for Elephants》（11/10–11/22）与 Orpheus Chamber Orchestra 音乐会（11/10 20:00），Segerstrom Center for the Arts Costa Mesa | https://www.scfta.org/
@@ -206,6 +206,12 @@
 2026-11-29 | Downtown Anaheim Nutcracker 树灯与 Holiday Village 12/6 12:00–19:00 | https://www.anaheim.net/2767/Nutcracker-Holiday-Village-Tree-Lighting
 2026-11-29 | Universal Studios Hollywood 假日季 11/21–2027-01-03（Merry Minions 新增）| https://socalthrills.com/universal-studios-hollywood-holidays-2026/
 2026-11-29 | Knott's Merry Farm 至 2027-01-03（Snoopy 冰上秀新增）| https://www.themeparkinsider.com/flume/202611/12781/
+2026-11-30 | AHF World AIDS Day 公益音乐会 11/30 19:00 Kia Forum Inglewood（单源）| https://dolosangeles.com/events/concerts-music-festivals/2026/11/30
+2026-11-30 | Babe Haven 11/30 19:00 The Observatory Santa Ana（单源）| https://www.rockonla.com/shows/orange-county-shows
+2026-11-30 | LA Phil Holiday Brass 12/1 Walt Disney Concert Hall（单源）| https://www.discoverlosangeles.com/things-to-do/coming-soon-the-best-of-los-angeles
+2026-11-30 | The Broad 摄影新展厅《On View》12/12–2027-04-04 Downtown LA，免费（单源）| https://gsmglobalnews.com/article/d20261127-sub7246-broadphoto1.html
+2026-11-30 | Holidayz at the Park 12/5–2027-01-03 Great Park Irvine，免费（单源）| https://funorangecountyparks.com/christmas-orange-county.html
+2026-11-30 | Skirball Hanukkah Festival 与 San Pedro Spirit of the Holidays Parade 12/6（单源）| https://www.funwithkidsinla.com/post/things-to-do-with-kids-in-los-angeles-in-december
 
 ## 3. 进行中事件表
 - Newport Beach Christmas Boat Parade | 最后进展 2026-11-16 | 12 月 16–20 日；12 月初可做开票/临近提醒
@@ -219,3 +225,5 @@
 - Elf The Musical Pantages | 最后进展 2026-11-29 | 12/1–12/13；核官方票价与 12/13 场次时间（18:30 或 13:00 两说）
 - Illuminate Irvine 12/5 | 最后进展 2026-11-29 | 核结束时间（19:00 或 20:00 两说）
 - Anaheim Nutcracker 树灯 12/6 | 最后进展 2026-11-29 | 核点灯位置（City Hall 或 Feldhaus Circle 两说）
+- The Broad 摄影新展厅 | 最后进展 2026-11-30 | 12/12 开放前核官方页面确认
+- Holidayz at the Park Irvine | 最后进展 2026-11-30 | 12/5 前核 cityofirvine.org 官方日期与时间
