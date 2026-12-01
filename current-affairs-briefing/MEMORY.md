@@ -1,7 +1,7 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-11-30 03:05 PST（2026-11-30 11:05 UTC）。
-- 实际覆盖窗口：2026-11-29 03:05 PST 至 2026-11-30 03:05 PST（常规）。
-- 本期未覆盖/较薄：美国政治、经济与市场（周一盘面未开）、俄乌、OPEC+ 会议结果窗口内无可核实新内容。
+- 运行时刻及检索截止：2026-12-01 03:05 PST（2026-12-01 11:05 UTC）。
+- 实际覆盖窗口：2026-11-30 03:05 PST 至 2026-12-01 03:05 PST（常规）。
+- 本期较薄：美国政治（最高法院/移民无窗口内新增）、中国人事与外交部新增表态、俄乌战场、加州州政府。
 
 ## 2. 已报条目清单
 2026-11-16 | 伊朗革命卫队称霍尔木兹海峡南侧航道多艘油轮触雷、海峡已关闭，路透社无法核实，UKMTO 将威胁级别升至严重 | https://www.arabnews.com/middle-east/iran-says-supertanker-with-2-million-barrels-of-oil-sank-in-gulf-3012053
@@ -109,6 +109,14 @@
 2026-11-30 | 阿拉格奇称重开海峡“两天方案”仍在，陆军总司令称海峡保持关闭 | https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says
 2026-11-30 | 曼哈顿海滩 5.0 级地震余震逾 140 次，最大 4.5 级 | https://www.nbcnews.com/science/earthquakes/aftershocks-continue-california-magnitude-5-earthquake-rcna611937
 2026-11-30 | 南加周二强降雨“高风险”，烧痕区周一晚至周三撤离警告 | https://www.yahoo.com/news/weather-news/articles/cal-faces-life-threatening-floods-044942556.html
+2026-12-01 | 国会返回距 12 月 11 日拨款到期 11 天，1.1 万亿国防拨款案分歧未解，民主党团 12-1 领导层投票 | https://www.hngn.com/articles/273999/20261130/congress-returns-dec-11-shutdown-deadline-iran-war-fight.htm
+2026-12-01 | 【单源】伊朗海军称两油轮在穆桑达姆以东触雷爆炸 | https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-1-2026
+2026-12-01 | 伊朗欢迎俄方霍尔木兹安全倡议，两天方案仍在 | https://archyde.com/iran-says-strait-proposal-still-on-table-if-us-meets-demands-navy-reports-tanker-explosions
+2026-12-01 | 乌方称部分换俘数日内可能进行 | https://www.newsminimalist.com/articles/ukraine-prioritizes-long-held-and-wounded-prisoners-in-exchange-62c6ef6c
+2026-12-01 | 11 月制造业 PMI 49.4%（前值 49.3%），综合 PMI 50.0% | https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html
+2026-12-01 | 美股 11-30 小涨，纳指 +1.45%，11 月标普 -3.1%，WTI 82.80 | https://www.bozemandailychronicle.com/wire/business/how-major-us-stock-indexes-fared-monday-11-30-2026/article_3388d67c-f67a-5353-80ef-ca9cae266286.html
+2026-12-01 | 南加强风暴：洛杉矶 4/4 级洪水高风险、本地紧急状态、约 500 户强制撤离 | https://www.nbcnews.com/weather/storms/live-blog/live-updates-los-angeles-storm-flooding-weather-california-rcna612109
+2026-12-01 | 曼哈顿海滩地震余震逾 150 次，部分建筑被贴标 | https://abc7.com/live-updates/live-50-magnitude-earthquake-rattles-manhattan-beach-area-least-40-aftershocks-recorded-seismologists-say/20096437/
 
 ## 3. 进行中事件表
 - 跛脚鸭国会：国防协调法案与 12 月政府拨款 | 最后进展 2026-11-28 | 两党谈判继续、停摆风险上升、无协议；此前：柯林斯/凯恩拟限制伊朗进攻性经费，民主党对是否接受停摆分歧；此前：图恩、柯林斯愿谈限制伊朗战争经费措辞，凯恩起草条款； 共和党人对切断伊朗战争经费持开放态度、民主党分歧；此前：参院共和党转向与民主党商谈约 1.07 万亿国防拨款法案，称协调法案票数不足，部分民主党人要求加入伊朗战争限制；等参院表决安排（11 月 23 日：民主党在伊朗限制条款上分歧）与 12 月 11 日前的拨款/CR 方案
