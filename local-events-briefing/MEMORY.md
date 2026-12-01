@@ -1,7 +1,7 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-11-30 11:04 PST（America/Los_Angeles），上午场，侧重今晚、周二与下周末。
-- 实际覆盖窗口：2026-11-29 17:05 PST 至 2026-11-30 11:04 PST（常规）。
-- 补搜：美食饮品、全国范围本期无未报新内容（均未单独成节）；演出方向无新官宣。
+- 运行时刻及检索截止：2026-11-30 17:04 PST（America/Los_Angeles），傍晚场，侧重周二与本周末。
+- 实际覆盖窗口：2026-11-30 11:04 PST 至 2026-11-30 17:04 PST（常规）。
+- 补搜：全国范围、展览艺术本期无未报新内容；今明速览无新增已核实活动。
 ## 2. 已报条目清单
 
 2026-11-09 | 百老汇音乐剧《Water for Elephants》（11/10–11/22）与 Orpheus Chamber Orchestra 音乐会（11/10 20:00），Segerstrom Center for the Arts Costa Mesa | https://www.scfta.org/
@@ -213,6 +213,12 @@
 2026-11-30 | Holidayz at the Park 12/5–2027-01-03 Great Park Irvine，免费（单源）| https://funorangecountyparks.com/christmas-orange-county.html
 2026-11-30 | Skirball Hanukkah Festival 与 San Pedro Spirit of the Holidays Parade 12/6（单源）| https://www.funwithkidsinla.com/post/things-to-do-with-kids-in-los-angeles-in-december
 
+2026-11-30 | KIIS FM Jingle Ball 12/4 19:30 Intuit Dome Inglewood（疑售罄）| https://kiisfm.iheart.com/featured/kiisfm-jingle-ball/content/2026-1027-kiis-fms-jingle-ball-lineup-is-here/
+2026-11-30 | The Neighbourhood 12/4–12/5 Kia Forum Inglewood（单源）| https://en.wikipedia.org/wiki/Wourld_Tour
+2026-11-30 | Uchi Newport Beach 12/9 开业，Mariners' Mile（单源）| https://ocfoodies.com/f/uchi-newport-beach-opens-december-9-%E2%80%94-reservations-are-now-live
+2026-11-30 | Winter in the Grove 12/5 15:00–19:00 Village Green Park Garden Grove | https://ggcity.org/community-services/winter-in-the-grove
+2026-11-30 | Brentwood Concours 12/5 San Vicente Blvd Los Angeles，免费（单源）| https://www.welikela.com/things-to-do-this-week-in-los-angeles-11-30-2026-to-12-4-2026/
+2026-11-30 | L.A. County Holiday Celebration 12/20 Dorothy Chandler Pavilion，免费 | https://www.artsbeatla.com/2026/11/l-a-county-holiday-celebration-2026/
 ## 3. 进行中事件表
 - Newport Beach Christmas Boat Parade | 最后进展 2026-11-16 | 12 月 16–20 日；12 月初可做开票/临近提醒
 - Disneyland 糖果手杖 | 最后进展 2026-11-28 | Trolley Treats 12/1、6、8、13、15、20、22、24 续售（12/25 是否有售两说）；核 Trolley Treats 价格
@@ -227,3 +233,5 @@
 - Anaheim Nutcracker 树灯 12/6 | 最后进展 2026-11-29 | 核点灯位置（City Hall 或 Feldhaus Circle 两说）
 - The Broad 摄影新展厅 | 最后进展 2026-11-30 | 12/12 开放前核官方页面确认
 - Holidayz at the Park Irvine | 最后进展 2026-11-30 | 12/5 前核 cityofirvine.org 官方日期与时间
+- Uchi Newport Beach | 最后进展 2026-11-30 | 12/9 开业，开业前核官方确认日期
+- Jingle Ball 12/4 | 最后进展 2026-11-30 | 核是否确认售罄
