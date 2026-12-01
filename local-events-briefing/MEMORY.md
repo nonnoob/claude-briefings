@@ -1,7 +1,7 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-11-30 17:16 PST（America/Los_Angeles），同日二次运行，只报增量，本次主要完成大型活动日历首次全面扫描。
-- 实际覆盖窗口：2026-11-30 17:04 PST 至 2026-11-30 17:16 PST（常规）。
-- 本期未做方向 1–6 的本地补搜（窗口仅 12 分钟）。
+- 运行时刻及检索截止：2026-11-30 17:20 PST（America/Los_Angeles），同日第三次运行，只报增量；本次扫描大型活动日历"赛车与大型体育赛事"类别。
+- 实际覆盖窗口：2026-11-30 17:16 PST 至 2026-11-30 17:20 PST（常规）。
+- 本期方向 1–6 本地补搜仅做了橙县当周与洛杉矶新店各一组（窗口仅 4 分钟），无新增。
 ## 2. 已报条目清单
 
 2026-11-09 | 百老汇音乐剧《Water for Elephants》（11/10–11/22）与 Orpheus Chamber Orchestra 音乐会（11/10 20:00），Segerstrom Center for the Arts Costa Mesa | https://www.scfta.org/
@@ -223,6 +223,13 @@
 2026-11-30 | Coachella 2027 两周末 4/9–4/11、4/16–4/18 Indio，通票 11/13 已开售 | https://consequence.net/2026/11/coachella-2027-how-to-buy-tickets/
 2026-11-30 | BNP Paribas Open 2027-02-28–03-14 Indian Wells | https://bnpparibasopen.com/
 2026-11-30 | Geminids 双子座流星雨 12/13–12/14 极大期 | https://www.telescopeadvisor.com/geminids-2026-guide/
+2026-11-30 | Elf The Musical 12/1 起开演 Pantages（续报提醒）| https://www.broadwayworld.com/los-angeles/regional/ELF-THE-MUSICAL-4399970
+2026-11-30 | Disneyland Trolley Treats 12/1 续售（续报提醒）| https://mickeyblog.com/2026/11/27/hand-made-candy-canes-are-back-at-disneyland-resort
+2026-11-30 | Rose Parade 2027-01-01 8:00 Pasadena | https://www.visitpasadena.com/events/annual-events/rose-parade-guide/
+2026-11-30 | NBA All-Star 2027 2/19–2/21 Phoenix | https://www.nba.com/news/2027-nba-all-star-tickets-sale
+2026-11-30 | F1 Miami GP 2027 4/30–5/2 Miami Gardens | https://f1miamigp.com/news/press-release/tickets-on-sale-2027/
+2026-11-30 | 2027 U.S. Open 高尔夫 6/17–6/20 Pebble Beach | https://www.ksbw.com/article/pebble-beach-2027-us-open-att-pro-am-tickets-on-sale/74417422
+
 ## 3. 进行中事件表
 - Newport Beach Christmas Boat Parade | 最后进展 2026-11-16 | 12 月 16–20 日；12 月初可做开票/临近提醒
 - Disneyland 糖果手杖 | 最后进展 2026-11-28 | Trolley Treats 12/1、6、8、13、15、20、22、24 续售（12/25 是否有售两说）；核 Trolley Treats 价格
@@ -240,12 +247,16 @@
 - Uchi Newport Beach | 最后进展 2026-11-30 | 12/9 开业，开业前核官方确认日期
 - Jingle Ball 12/4 | 最后进展 2026-11-30 | 核是否确认售罄
 ## 4. 大型活动日历
-上次全面扫描：2026-11-30
+上次扫描：2026-11-30 赛车与大型体育赛事
 Geminids 双子座流星雨 | 2026-12-13（极大期 12/13–12/14） | 加州沙漠或山区（美国） | 自然与天象 | — | 首报、30天 | https://www.telescopeadvisor.com/geminids-2026-guide/
+NBA All-Star 2027 | 2027-02-19–02-21 | Phoenix, AZ | 赛车与大型体育赛事 | 球迷活动已开票 | 首报 | https://www.nba.com/news/2027-nba-all-star-tickets-sale
 Super Bowl LXI | 2027-02-14 | Inglewood, CA（本地） | 赛车与大型体育赛事 | 官方未公布，仅转售 | 首报 | https://seatgeek.com/super-bowl-tickets/2-14-2027-inglewood-california-sofi-stadium/nfl/18067463
 BNP Paribas Open | 2027-02-28 至 2027-03-14 | Indian Wells, CA | 赛车与大型体育赛事 | 已开票（官方状态两说） | 首报、开票 | https://bnpparibasopen.com/
 Coachella Weekend 1/2 | 2027-04-09–04-11、2027-04-16–04-18 | Indio, CA | 音乐节与驻唱 | 已开票 | 首报、开票 | https://consequence.net/2026/11/coachella-2027-how-to-buy-tickets/
 Stagecoach | 2027-04-23–04-25 | Indio, CA | 音乐节与驻唱 | 已开票 | 未报 | https://rodeosusa.com/country-music-festivals/stagecoach/
+F1 Miami Grand Prix | 2027-04-30–05-02 | Miami Gardens, FL | 赛车与大型体育赛事 | 已开票 | 首报、开票 | https://f1miamigp.com/news/press-release/tickets-on-sale-2027/
+Rose Parade 与 Rose Bowl Game | 2027-01-01 | Pasadena, CA（本地） | 节庆与文化 | 看台票已开售 | 首报、30天 | https://www.visitpasadena.com/events/annual-events/rose-parade-guide/
+2027 U.S. Open 高尔夫 | 2027-06-17–06-20 | Pebble Beach, CA | 赛车与大型体育赛事 | 已开票 | 首报、开票 | https://www.ksbw.com/article/pebble-beach-2027-us-open-att-pro-am-tickets-on-sale/74417422
 EDC Las Vegas（Dusk 5/14–16、Dawn 5/21–23） | 2027-05-14 | Las Vegas, NV | 音乐节与驻唱 | 已开票 | 未报 | https://www.fox5vegas.com/2026/05/20/edc-las-vegas-announces-dusk-till-dawn-2027-spanning-2-weekends/
 Anime Expo | 2027-07-02–07-05 | Los Angeles, CA（本地） | 面向公众的展会与粉丝盛会 | — | 未报（6 个月以外） | https://www.anime-expo.org/
 U2 SoFi Stadium | 2027-10-01–10-02 | Inglewood, CA（本地） | 音乐节与驻唱 | 12/4 大众开票 | 首报（已在进行中事件表追踪） | https://www.ticketnews.com/2026/11/u2-2027-north-american-stadium-tour/
