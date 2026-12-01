@@ -1,7 +1,7 @@
 ## 1. 本次运行
 
-- 运行时刻及检索截止：2026-11-30 10:45 UTC。
-- 实际覆盖窗口：2026-11-29 10:45 UTC 至 2026-11-30 10:40 UTC（常规）。
+- 运行时刻及检索截止：2026-12-01 10:45 UTC。
+- 实际覆盖窗口：2026-11-30 10:40 UTC 至 2026-12-01 10:40 UTC（常规）。
 - 六方向及热点兜底已检索（研究与技术、传闻与前瞻本期窗口内无新增）。
 
 ## 2. 已报条目清单
@@ -89,6 +89,13 @@
 - 2026-11-30 | 【续报】上海数据中心现 Blackwell 设备（Megaspeed 关联），Megaspeed 入实体清单，Hassett 称将收紧管制 | https://www.yahoo.com/news/politics/articles/hassett-us-may-tighter-nvidia-184019772.html
 - 2026-11-30 | 【续报】黄仁勋 12/1 众议院闭门、12/3 参议院公开听证安排 | https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill
 - 2026-11-30 | OpenAI 反诉苹果（施压供应商、商业秘密） | https://finance.yahoo.com/technology/ai/articles/openai-just-fired-back-apple-010300479.html
+- 2026-12-01 | 英伟达发布 Nemotron 4 开源模型系列（Super 2027 初） | https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html
+- 2026-12-01 | 【单源】阶跃星辰发布旗舰 Step 5 | https://x.com/StepFun_ai/status/2127593712020799889
+- 2026-12-01 | 【续报】Anthropic ANT 周一涨 15.9% 收 106.45 美元 | https://www.fool.com/investing/2026/11/30/why-anthropic-stock-is-up-today/
+- 2026-12-01 | 【续报】技嘉称上海 Blackwell 服务器为出给马来西亚客户的样机 | https://wccftech.com/gigabyte-says-banned-nvidia-blackwell-server-found-in-shanghai-data-center-was-shipped-to-a-malaysian-customer-in-december-2025/
+- 2026-12-01 | Anthropic 推迟下一代模型预训练至少六周并呼吁强制安全立法 | https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns
+- 2026-12-01 | OpenAI Altman/Brockman 提出超级智能能力上限设想 | https://www.itechpost.com/articles/237934/20261201/openai-backs-anthropics-ai-development-slowdown-call-offers-few-safety-agreement-details.htm
+- 2026-12-01 | 【续报】黄仁勋国会周众议院闭门问询开场 | https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings
 
 ## 3. 进行中事件表
 
@@ -107,3 +114,5 @@
 - 事件：Anthropic 否认 Claude 破坏工作并承认 6 月限制 Fable 5 | 最后进展日期：2026-11-28 | 下一步关注点：Anthropic 官方公司层面声明；Fable 5.2 研究能力限制是否调整
 - 事件：OpenAI–苹果诉讼与反诉 | 最后进展日期：2026-11-30 | 下一步关注点：苹果正式回应与法院排期
 - 事件：上海 Blackwell 设备与 Megaspeed（实体清单 11/23） | 最后进展日期：2026-11-30 | 下一步关注点：BIS/白宫是否出台追加管制；12/1、12/3 听证中黄仁勋证词
+- 事件：Anthropic 推迟下一代模型六周与强制安全立法呼吁（OpenAI 同步提超级智能上限） | 最后进展日期：2026-12-01 | 下一步关注点：国会/白宫对立法与临时叫停权的回应；Google、xAI 等是否跟进；Sonnet 5.5 等发布是否受影响
+- 事件：阶跃星辰 Step 5 开源权重（承诺未定期） | 最后进展日期：2026-12-01 | 下一步关注点：Step 5 权重上线 Hugging Face
