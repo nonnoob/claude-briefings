@@ -1,17 +1,11 @@
 ## 1. 本次运行时刻与实际覆盖窗口
 
-- 运行时刻及检索截止：2026-11-30 10:21 UTC。
-- 覆盖窗口：2026-11-29 10:21 UTC 至 2026-11-30 10:21 UTC（常规）。
-- 本期以新浪汽车小时报转载内容为主；Waymo、GM召回、蔚来Q3财报等进行中事件未检得新进展。
+- 运行时刻及检索截止：2026-12-01 10:21 UTC。
+- 覆盖窗口：2026-11-30 10:21 UTC 至 2026-12-01 10:21 UTC（常规）。
+- 本期以11月交付数据为主；比亚迪11月产销快报、蔚来Q3财报、比亚迪汉巴赫等进行中事件未检得新进展。
 
 ## 2. 已报条目清单（最近 14 天）
 
-- 2026-11-17 | 比亚迪第三代唐纯电SUV定于11月24日上市（预售22.5万起，续航最高850公里） | https://cnevpost.com/2026/11/16/byd-to-launch-3rd-gen-tang-nov-24/
-- 2026-11-17 | 一汽丰田新亚洲龙上市，7款，指导价17.88万-23.68万元 | https://k.sina.com.cn/article_7857201856_1d45362c001908v1vq.html
-- 2026-11-17 | 理想辟谣"动力电池召回赔偿4000元"系诈骗假通知，蔚来等同步防诈 | https://finance.sina.com.cn/wm/2026-11-16/doc-iniyxuez5927333.shtml
-- 2026-11-17 | 中汽协核查17家车企供应商账期，1月31日前向工信部报送2026及Q4账期报告 | https://cnevpost.com/2026/11/16/china-steps-up-supplier-payment-oversight/
-- 2026-11-17 | 蔚来就财务谣言报警，港股近历史低点 | https://cnevpost.com/2026/11/17/nio-reports-financial-rumors-to-police/
-- 2026-11-17 | 小鹏港交所公告2026Q4交付指引16.9万-17.4万辆（单源） | https://k.sina.cn/article_7857201856_1d45362c001908v1oy.html
 - 2026-11-18 | 捷豹路虎确认2027年推纯电Defender系SUV，Evoque 2027年停产 | https://www.autonews.com/jaguar-land-rover/ane-jlr-defender-ev-evoque-exit-1117/
 - 2026-11-18 | 雷诺拟2028年前在法国工厂增2000人、削减最多1000个白领岗位（单源） | https://k.sina.com.cn/article_7857201856_1d45362c001908v9vs.html
 - 2026-11-18 | 小马智行Q3营收2.99亿元（+75.2%），Robotaxi收入+165.4%，车队2768辆 | https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-third-quarter-2026-financial-results-total-revenues-up-75-2-yoy-to-us-44-6-million-with-robotaxi-services-revenues-growing-by-165-4-yoy
@@ -114,6 +108,12 @@
 - 2026-11-30 | 乐道L60黑骑士版上市，21.08万元起（单源） | http://k.sina.com.cn/article_5953190046_162d6789e06703ygi6.html
 - 2026-11-30 | 欧盟拟将插混二氧化碳核算新规推迟至2030年1月1日（单源） | http://finance.sina.com.cn/tech/roll/2026-11-30/doc-inkanhcv0112279.shtml
 - 2026-11-30 | 特斯拉Cybertruck美国销量逐年下滑，停产定于明年夏天（单源） | http://k.sina.com.cn/article_5953466437_162dab0450670bj21v.html
+- 2026-12-01 | 零跑11月交付111,823辆（+59%），距百万年度目标12月需约115,511辆 | https://cnevpost.com/2026/12/01/leapmotor-deliveries-nov-2026/
+- 2026-12-01 | 小鹏11月交付60,041辆首破6万；理想45,250辆（+36.37%）；小米超5万辆 | https://cnevpost.com/2026/12/01/roundup-nov-2026-deliveries-automakers-china/
+- 2026-12-01 | 蔚来集团11月交付34,323辆（-5.38%），萤火虫首破万台 | https://www.ithome.com/1/034/939.htm
+- 2026-12-01 | 吉利11月销量312,237辆（+0.58%）；鸿蒙智行38,343辆（-53.16%）；极氪32,879辆 | https://cnevpost.com/2026/12/01/roundup-nov-2026-deliveries-automakers-china/
+- 2026-12-01 | 特斯拉Cybercab在达拉斯公开载客（单源） | https://finance.yahoo.com/technology/articles/zero-sixty-tesla-expands-cybercab-004541551.html
+- 2026-12-01 | 零跑发布"4800元召回补偿"防诈声明（单源） | https://www.163.com/dy/article/LD2UK9LO0514R9OJ.html
 
 ## 3. 进行中事件表
 
@@ -136,3 +136,5 @@
 - 事件：美国301新关税提案与《网联汽车安全法案》 | 最后进展日期：2026-11-28 | 下一步关注点：意见截止2027-01-05、听证01-25；关注参议院12月表决及中美休战1月10日到期。
 - 事件：特斯拉辅助驾驶欧盟批准 | 最后进展日期：2026-11-28 | 下一步关注点：欧盟12月15日表决（单源），关注结果及FSD V15 12月广泛推送。
 - 事件：通用制动软件召回 | 最后进展日期：2026-11-29 | 下一步关注点：关注NHTSA正式召回文件及是否扩大车型范围。
+- 事件：比亚迪11月产销快报 | 最后进展日期：2026-12-01 | 下一步关注点：尚未检得2026年11月数据（10月49.02万辆、海外170,194辆），关注是否破50万辆及海外销量。
+- 事件：蔚来Q3财报 | 最后进展日期：2026-12-01 | 下一步关注点：11月交付34,323辆（-5.38%）；Q3财报披露与Q4指引尚未检得，关注披露。
