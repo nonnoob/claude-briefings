@@ -1,9 +1,9 @@
 ## 1. 本次运行
 
-- 本次运行时刻及检索截止：2026-11-30 10:11 UTC。
-- 上次运行：2026-11-29 10:10 UTC。
-- 覆盖窗口：2026-11-29 10:10 UTC 至 2026-11-30 10:11 UTC（常规）。
-- 本期未收录：谷歌/安卓、系统更新、新品发布、投融资、安全、开源方向窗口内未检索到新的未报内容（周末索引稀薄）。下期可留意：黄仁勋12/1国会闭门问询与12/3参议院公开作证；特斯拉/SpaceX合并谈判（目标12/31前）；Tesla 12/3股东大会；华为Mate X8 12/4开售；iOS 27.3正式版（预计12月）；英伟达东南亚暂停发运后续及技嘉/马来西亚客户调查。
+- 本次运行时刻及检索截止：2026-12-01 10:15 UTC。
+- 上次运行：2026-11-30 10:11 UTC。
+- 覆盖窗口：2026-11-30 10:11 UTC 至 2026-12-01 10:11 UTC（常规）。
+- 本期未收录：谷歌/安卓、投融资（仅AI公司融资/IPO，属AI简报范围）、政策监管方向窗口内未检索到新的未报内容。下期可留意：黄仁勋12/1国会闭门问询与12/3参议院公开作证；特斯拉/SpaceX合并谈判（目标12/31前）；Tesla 12/3股东大会；华为Mate X8 12/4开售；iOS 27.3正式版（预计12月）；英伟达东南亚暂停发运后续及技嘉/马来西亚客户调查。
 
 ## 2. 已报条目清单
 
@@ -81,13 +81,23 @@
 - 2026-11-30 | WSJ称SpaceX与特斯拉最快年底前后达成约3.4万亿美元全股票合并，马斯克不参与谈判、换股比例未定 | https://www.investing.com/news/stock-market-news/spacex-and-tesla-near-allstock-merger-deal-wsj-reports-5054864
 - 2026-11-30 | 技嘉称上海数据中心Blackwell服务器追溯到马来西亚客户，股价跌约6%（单源） | https://invezz.com/news/2026/11/30/nvidia-stock-could-a-fresh-china-controversy-derail-its-recovery/
 - 2026-11-30 | 议员Fitzpatrick称黄仁勋风波为"反间谍的难堪"，要求FBI说明中国情报风险 | https://www.benzinga.com/news/politics/26/11/63692148/counterintelligence-embarrassment-jensen-huang-controversy-puts-fbi-under-spotlight-as-gop-rep-demands-answers-on-china-intelligence-risks-ahead-of-nvidia-ceos-testimony
+- 2026-12-01 | macOS 27.3 beta 3与27.2.1发布 | https://macrumors.com/2026/11/30/apple-releases-macos-27-3-beta-3
+- 2026-12-01 | Windows 11 27H2被曝确认，约2027年10月（单源） | https://windowslatest.com/2026/11/30/microsoft-quietly-confirms-windows-11s-biggest-update-in-years-version-27h2-and-heres-when-to-expect-it
+- 2026-12-01 | 华为12/10伊斯坦布尔全球发布会（Pura X Max等8款）；iQOO 16预热 | https://www.prnewswire.com/news-releases/huawei-global-innovative-product-launch-set-for-december-10-featuring-eight-new-products-across-all-scenarios-302953725.html
+- 2026-12-01 | 技嘉称上海GB300服务器序列号对应2025年底发往马来西亚客户 | https://wccftech.com/gigabyte-says-banned-nvidia-blackwell-server-found-in-shanghai-data-center-was-shipped-to-a-malaysian-customer-in-december-2025/
+- 2026-12-01 | 出口新规后英伟达算力租赁价跌20%以上（单源） | https://unbiasedheadlines.com/article/nvidia-chip-rental-prices-fall-20-to-40-in-weeks-after-nov-19-export-rule-server
+- 2026-12-01 | 黄仁勋12/1众议院闭门作证，众院情报委被排除 | https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings
+- 2026-12-01 | Kimbal Musk支持特斯拉-SpaceX合并，WSJ称马斯克望年底前完成 | https://keeptrack.space/x-report/spacex-brief-2026-12-01
+- 2026-12-01 | CISA将Rejetto HFS CVE-2026-61500与TYPO3 CVE-2026-125160列入KEV | https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog
+- 2026-12-01 | Wine 11.23支持原生Apple Silicon | https://appleinsider.com/articles/26/11/30/wines-native-runtime-update-leaves-rosetta-2-behind
+
 
 ## 3. 进行中事件表
 
-1. 事件：英伟达CEO更替、涉外情报调查与出口管制问询｜最后进展：2026-11-30，技嘉称上海Blackwell服务器追溯至马来西亚客户、议员要求FBI说明情报风险；11-28，FT称英伟达暂停向东南亚四国发运服务器、Bloomberg称Blackwell现身上海、黄仁勋12/1闭门与12/3参议院公开作证；11/26，标普将英伟达评级列负面观察、贝森特期限届满无公开答复；11/23，英伟达宣布黄仁勋复任CEO（此前特朗普公开呼吁重聘）；此前：特朗普公开呼吁董事会重聘黄仁勋、贝森特称需要答案但未排除复任；11/20，贝森特称H200政策不变；11/18，黄仁勋定于12/1接受国会闭门问询、Teter 12/2；贝森特11/15限董事会10天答复Megaspeed转运问题；SEC被曝民事调查（单源）；董事会被曝接触Rene Haas｜下一步关注：英伟达东南亚暂停发运时长与官方回应；12/1、12/3听证；三星/台积电对华出货许可获批进展（三星被曝暂停百度昆仑芯、字节出货）与台股走势；贝森特与国会对复任的反应；H200对华停货是否恢复；董事会对贝森特限期（约11/25）的回应；SEC调查是否获官方证实
+1. 事件：英伟达CEO更替、涉外情报调查与出口管制问询｜最后进展：2026-12-01，黄仁勋闭门作证、众院情报委被排除，技嘉称序列号对应马来西亚客户、算力租赁价跌20%；11-30，技嘉称上海Blackwell服务器追溯至马来西亚客户、议员要求FBI说明情报风险；11-28，FT称英伟达暂停向东南亚四国发运服务器、Bloomberg称Blackwell现身上海、黄仁勋12/1闭门与12/3参议院公开作证；11/26，标普将英伟达评级列负面观察、贝森特期限届满无公开答复；11/23，英伟达宣布黄仁勋复任CEO（此前特朗普公开呼吁重聘）；此前：特朗普公开呼吁董事会重聘黄仁勋、贝森特称需要答案但未排除复任；11/20，贝森特称H200政策不变；11/18，黄仁勋定于12/1接受国会闭门问询、Teter 12/2；贝森特11/15限董事会10天答复Megaspeed转运问题；SEC被曝民事调查（单源）；董事会被曝接触Rene Haas｜下一步关注：英伟达东南亚暂停发运时长与官方回应；12/1、12/3听证；三星/台积电对华出货许可获批进展（三星被曝暂停百度昆仑芯、字节出货）与台股走势；贝森特与国会对复任的反应；H200对华停货是否恢复；董事会对贝森特限期（约11/25）的回应；SEC调查是否获官方证实
 2. 事件：美光台湾桃园厂劳资争议与暂停新晶圆厂建设｜最后进展：2026-11-06，因桃园厂工会要求将营业利润15%用于员工分红的谈判陷入僵局及抗议台中厂协议透明度问题，美光被曝暂停总投资30亿至45亿美元的桃园新晶圆厂（Fab 11E）建设｜下一步关注：桃园厂劳资调解是否达成协议、Fab 11E何时复工
 3. 事件：美满电子（Marvell）1150亿美元全股票收购Lumentum｜最后进展：2026-11-02，Marvell宣布达成最终协议以隐含企业价值约1150亿美元全股票交易收购光通信厂商Lumentum（含32亿美元反向分手费条款，预计2028年上半年交割）｜下一步关注：双方股东大会表决及中美欧反垄断监管审查进展
-4. 事件：特斯拉与SpaceX董事会特别委员会评估合并及关停Cybertruck产线｜最后进展：2026-11-29，WSJ称最快年底前后达成全股票合并、马斯克不参与谈判、概率与时间表仍不确定；11-27，谈判董事名单披露；11/26，报道称目标12/31前达成协议、换股比例未定；11/24，特斯拉与SpaceX各自设立独立董事特别谈判小组，摩根士丹利、高盛、Evercore任顾问，尚无协议；此前11/18马斯克在DealBook称两家公司"可能合并更好"但反对合并单独触发其薪酬奖励，Bloomberg称最早12月可能公告；此前11/09马斯克确认得州工厂Cybertruck产线将于2027年年中关停并向无法交付的预订者退还定金，同时双方董事会特别委员会持续评估合并方案｜下一步关注：特别委员会正式合并方案、国会与监管机构反垄断审查进展
+4. 事件：特斯拉与SpaceX董事会特别委员会评估合并及关停Cybertruck产线｜最后进展：2026-12-01，Kimbal Musk支持合并；11-29，WSJ称最快年底前后达成全股票合并、马斯克不参与谈判、概率与时间表仍不确定；11-27，谈判董事名单披露；11/26，报道称目标12/31前达成协议、换股比例未定；11/24，特斯拉与SpaceX各自设立独立董事特别谈判小组，摩根士丹利、高盛、Evercore任顾问，尚无协议；此前11/18马斯克在DealBook称两家公司"可能合并更好"但反对合并单独触发其薪酬奖励，Bloomberg称最早12月可能公告；此前11/09马斯克确认得州工厂Cybertruck产线将于2027年年中关停并向无法交付的预订者退还定金，同时双方董事会特别委员会持续评估合并方案｜下一步关注：特别委员会正式合并方案、国会与监管机构反垄断审查进展
 5. 事件：国行版Apple Intelligence开发者测试与正式上线｜最后进展：2026-11-04，苹果在iOS 27.3测试版中开启集成阿里通义千问（Qwen）模型的国行Apple Intelligence开发者测试，计划12月随iOS 27.3正式版向公众推送｜下一步关注：iOS 27.3正式版推送及iPadOS/macOS国行版监管审批进展
 6. 事件：马斯克诉OpenAI反垄断案与苹果诉OpenAI商业机密案｜最后进展：2026-11-27，OpenAI对苹果提起反诉，指控向供应商施压；11-05，OpenAI向联邦法官申请简易判决驳回马斯克反垄断诉讼剩余指控；苹果诉OpenAI及前高管Tang Tan商业机密盗窃案已排期2027年7月19日开庭｜下一步关注：法庭对OpenAI简易判决动议的裁定、商业机密案取证进展、苹果对反诉的回应
 7. 事件：澳大利亚联邦法院责令苹果2027年3月1日开放iOS生态｜最后进展：2026-10-22澳洲联邦法院裁定苹果须自2027/3/1起开放第三方应用商店、侧载与替代支付，苹果宣布申请暂缓执行并上诉｜下一步关注：苹果上诉与暂缓执行申请裁定、Epic《堡垒之夜》重返澳洲App Store具体时间
