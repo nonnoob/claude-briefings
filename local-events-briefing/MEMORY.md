@@ -1,7 +1,6 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-11-30 17:20 PST（America/Los_Angeles），同日第三次运行，只报增量；本次扫描大型活动日历"赛车与大型体育赛事"类别。
-- 实际覆盖窗口：2026-11-30 17:16 PST 至 2026-11-30 17:20 PST（常规）。
-- 本期方向 1–6 本地补搜仅做了橙县当周与洛杉矶新店各一组（窗口仅 4 分钟），无新增。
+- 运行时刻及检索截止：2026-12-01 11:04 PST（America/Los_Angeles）；本次扫描大型活动日历"音乐节与驻唱"类别（检索 3 组：音乐节、Las Vegas 驻唱、Stagecoach）。
+- 实际覆盖窗口：2026-11-30 17:20 PST 至 2026-12-01 11:04 PST（常规）。
 ## 2. 已报条目清单
 
 2026-11-09 | 百老汇音乐剧《Water for Elephants》（11/10–11/22）与 Orpheus Chamber Orchestra 音乐会（11/10 20:00），Segerstrom Center for the Arts Costa Mesa | https://www.scfta.org/
@@ -229,7 +228,14 @@
 2026-11-30 | NBA All-Star 2027 2/19–2/21 Phoenix | https://www.nba.com/news/2027-nba-all-star-tickets-sale
 2026-11-30 | F1 Miami GP 2027 4/30–5/2 Miami Gardens | https://f1miamigp.com/news/press-release/tickets-on-sale-2027/
 2026-11-30 | 2027 U.S. Open 高尔夫 6/17–6/20 Pebble Beach | https://www.ksbw.com/article/pebble-beach-2027-us-open-att-pro-am-tickets-on-sale/74417422
-
+2026-12-01 | Huntington Beach 圣诞树点灯 12/2 18:00–20:00 Paséa Hotel & Spa（单源）| https://enjoyorangecounty.com/whats-happening/
+2026-12-01 | Angine de Poitrine 12/4–12/5 The Wiltern Los Angeles（单源）| https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend
+2026-12-01 | 第 47 届 Corona del Mar Christmas Walk 12/6 11:00–17:00 Newport Beach | https://visitnewportbeach.com/events/corona-del-mar-christmas-walk
+2026-12-01 | LA Harbor Holiday Afloat Parade 12/5 18:00–20:00 San Pedro（单源）| https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend
+2026-12-01 | Altadena Christmas Tree Lane Winterfest 12/5 15:00–21:00，免费（单源）| https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend
+2026-12-01 | Eagles Sphere 加场 2027-03-26/27 Las Vegas，12/11 大众开票 | https://news.pollstar.com/2026/11/30/eagles-set-new-record-at-sphere-add-two-more-2027-dates/
+2026-12-01 | Rush Sphere 十场 2027-05-21–06-26 Las Vegas，已开票 | https://www.livenation.com/event/1A9Zk4xGkdgO-1b/rush-elevate-from-the-norm
+2026-12-01 | Stagecoach 2027-04-23–25 Indio（单源）| https://enjoyorangecounty.com/stagecoach-festival/
 ## 3. 进行中事件表
 - Newport Beach Christmas Boat Parade | 最后进展 2026-11-16 | 12 月 16–20 日；12 月初可做开票/临近提醒
 - Disneyland 糖果手杖 | 最后进展 2026-11-28 | Trolley Treats 12/1、6、8、13、15、20、22、24 续售（12/25 是否有售两说）；核 Trolley Treats 价格
@@ -239,6 +245,7 @@
 - Bowers Xiaoze Xie 展 | 最后进展 2026-11-28 | 12 月 12 日开幕（作者对谈一说 12/17，待核）
 - Sherman Merry & Bright Nights | 最后进展 2026-11-29 | 12/3 首晚前核首晚是 12/3 还是 12/4（两说）与是否售罄
 - Pacific Symphony Messiah 12/6 | 最后进展 2026-11-29 | 核官方票价
+- Eagles Sphere 3/26–27 | 最后进展 2026-12-01 | 12/9 艺人预售、12/11 10:00 PT 大众开票当天提醒一次
 - Elf The Musical Pantages | 最后进展 2026-11-29 | 12/1–12/13；核官方票价与 12/13 场次时间（18:30 或 13:00 两说）
 - Illuminate Irvine 12/5 | 最后进展 2026-11-29 | 核结束时间（19:00 或 20:00 两说）
 - Anaheim Nutcracker 树灯 12/6 | 最后进展 2026-11-29 | 核点灯位置（City Hall 或 Feldhaus Circle 两说）
@@ -247,13 +254,13 @@
 - Uchi Newport Beach | 最后进展 2026-11-30 | 12/9 开业，开业前核官方确认日期
 - Jingle Ball 12/4 | 最后进展 2026-11-30 | 核是否确认售罄
 ## 4. 大型活动日历
-上次扫描：2026-11-30 赛车与大型体育赛事
+上次扫描：2026-12-01 音乐节与驻唱
 Geminids 双子座流星雨 | 2026-12-13（极大期 12/13–12/14） | 加州沙漠或山区（美国） | 自然与天象 | — | 首报、30天 | https://www.telescopeadvisor.com/geminids-2026-guide/
 NBA All-Star 2027 | 2027-02-19–02-21 | Phoenix, AZ | 赛车与大型体育赛事 | 球迷活动已开票 | 首报 | https://www.nba.com/news/2027-nba-all-star-tickets-sale
 Super Bowl LXI | 2027-02-14 | Inglewood, CA（本地） | 赛车与大型体育赛事 | 官方未公布，仅转售 | 首报 | https://seatgeek.com/super-bowl-tickets/2-14-2027-inglewood-california-sofi-stadium/nfl/18067463
 BNP Paribas Open | 2027-02-28 至 2027-03-14 | Indian Wells, CA | 赛车与大型体育赛事 | 已开票（官方状态两说） | 首报、开票 | https://bnpparibasopen.com/
 Coachella Weekend 1/2 | 2027-04-09–04-11、2027-04-16–04-18 | Indio, CA | 音乐节与驻唱 | 已开票 | 首报、开票 | https://consequence.net/2026/11/coachella-2027-how-to-buy-tickets/
-Stagecoach | 2027-04-23–04-25 | Indio, CA | 音乐节与驻唱 | 已开票 | 未报 | https://rodeosusa.com/country-music-festivals/stagecoach/
+Stagecoach | 2027-04-23–04-25 | Indio, CA | 音乐节与驻唱 | 已开票 | 首报、开票 | https://rodeosusa.com/country-music-festivals/stagecoach/
 F1 Miami Grand Prix | 2027-04-30–05-02 | Miami Gardens, FL | 赛车与大型体育赛事 | 已开票 | 首报、开票 | https://f1miamigp.com/news/press-release/tickets-on-sale-2027/
 Rose Parade 与 Rose Bowl Game | 2027-01-01 | Pasadena, CA（本地） | 节庆与文化 | 看台票已开售 | 首报、30天 | https://www.visitpasadena.com/events/annual-events/rose-parade-guide/
 2027 U.S. Open 高尔夫 | 2027-06-17–06-20 | Pebble Beach, CA | 赛车与大型体育赛事 | 已开票 | 首报、开票 | https://www.ksbw.com/article/pebble-beach-2027-us-open-att-pro-am-tickets-on-sale/74417422
@@ -262,4 +269,8 @@ Anime Expo | 2027-07-02–07-05 | Los Angeles, CA（本地） | 面向公众的�
 U2 SoFi Stadium | 2027-10-01–10-02 | Inglewood, CA（本地） | 音乐节与驻唱 | 12/4 大众开票 | 首报（已在进行中事件表追踪） | https://www.ticketnews.com/2026/11/u2-2027-north-american-stadium-tour/
 P!NK Sphere 驻唱 | 2027-09-29 起九场 | Las Vegas, NV | 音乐节与驻唱 | 已开票 | 未报 | https://www.fox5vegas.com/2026/11/09/pnk-announces-2027-las-vegas-sphere-residency/
 F1 Las Vegas Grand Prix | 2027-11-18–11-20 | Las Vegas, NV | 赛车与大型体育赛事 | — | 未报（6 个月以外） | https://ticketing.formula1.com/las-vegas/
+Rush Sphere 驻唱 | 2027-05-21–06-26 | Las Vegas, NV | 音乐节与驻唱 | 已开票 | 首报、开票 | https://www.livenation.com/event/1A9Zk4xGkdgO-1b/rush-elevate-from-the-norm
+Eagles Sphere 加场 | 2027-03-26–03-27 | Las Vegas, NV | 音乐节与驻唱 | 12/11 大众开票 | 首报 | https://news.pollstar.com/2026/11/30/eagles-set-new-record-at-sphere-add-two-more-2027-dates/
+Mary J. Blige Dolby Live 收官五场 | 2027-02-12–02-20 | Las Vegas, NV | 音乐节与驻唱 | — | 未报 | https://www.lavishvegas.com/news/list-of-las-vegas-residency-artists-in-2019-12272.html
+LL Cool J Rock the Bells 驻唱 | 2027-05-15 起十一场 | Las Vegas, NV | 音乐节与驻唱 | 已开票 | 未报 | https://www.billboard.com/music/rb-hip-hop/ll-cool-j-2027-rock-the-bells-residency-las-vegas-1236370508/
 - 备注：2027-08-02 日全食（北非、直布罗陀、埃及）超出读者可达范围，未登记。
