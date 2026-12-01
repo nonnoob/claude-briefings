@@ -1,5 +1,5 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-11-30 10:56 UTC；实际覆盖窗口：2026-11-29 10:56 UTC 至 2026-11-30 10:55 UTC（常规）；本期收 4 条（假期低产）。
+- 运行时刻及检索截止：2026-12-01 10:56 UTC；实际覆盖窗口：2026-11-30 10:56 UTC 至 2026-12-01 10:56 UTC（常规）；本期收 3 条。
 - CDC FluView 第 46 周与 LA 县 RESPWatch 11/30 恢复发布，待核；CDC 麻疹周更新 12/2 前后；Cygnus NG-25 12/1 捕获待核；NSF 代理局长 12 月初退休。
 
 ## 2. 已报条目清单
@@ -60,6 +60,10 @@
 2026-11-30 | 佛蒙特州奥尔良县麻疹暴发 13 例（单源）| https://outbreaknewstoday.substack.com/
 2026-11-30 | 猎鹰 9 号成功发射 Cygnus XL NG-25，12/1 抵站 | https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25
 
+2026-12-01 | 美敦力 Symplicity Spyral+ 桡动脉入路肾去神经导管获 FDA 批准 | https://www.prnewswire.com/news-releases/medtronic-announces-fda-approval-for-symplicity-spyral-renal-denervation-catheter-optimized-for-radial-access-for-patients-with-uncontrolled-hypertension-302953043.html
+2026-12-01 | 强生 Varipulse Pro 脉冲场消融平台获 FDA 批准（单源）| https://cardiovascularbusiness.com/topics/clinical/heart-rhythm/fda-approves-johnson-johnsons-faster-pfa-platform
+2026-12-01 | CEPI：布本迪布约专属疫苗在刚果（金）进入有效性试验（单源）| https://latintimes.com/dr-congo-ebola-outbreak-6000-deaths-vaccine-trials-602001
+
 ## 3. 进行中事件表
 - 事件：加州与美西 2026–2027 流感季反常提前暴发（甲型 H1N1 D.3.1.1 亚支 G155E 突变株驱动加州流感阳性率飙升，Bloom 实验室证实该突变显著逃避青少年与年轻成人既有中和抗体）｜最后进展：2026-11-17（加州约 120 例死亡，南加首例儿童死亡）｜下一步关注点：CDPH 与洛杉矶县公共卫生局 11 月中下旬急诊就诊率、住院率与死亡人数变化，以及 CDC 对当季流感疫苗针对 G155E 突变株真实世界保护效力（VE）的评估数据。
 - 事件：美国麻疹疫情与消除状态风险（CDC 截至 11/5 累计确诊升至 5182 例、43 起暴发，连续 13 周三位数增长，美国面临丧失 2000 年以来麻疹消除地位风险）｜最后进展：2026-11-17（PAHO 已正式宣布美国丧失消除地位；CDC 累计 5,412 例）｜下一步关注点：美国恢复消除地位的路径与 CDC/HHS 后续举措、CDC 下一期周报病例与死亡数（死亡数各方 6 与 10 不一）、肯塔基疫情增长。
@@ -74,3 +78,5 @@
 - 补充：麻疹最后进展 2026-11-25（6,039 例，9 人死亡）；Vertex povetacicept 2026-11-25 延期至最迟 2/28/2027；Capricor 电话会仍未检到；埃博拉最后进展 2026-11-20（CDC 11/17 口径 11,645 例）；NSF/SBE 2026-11-21（参议院方案否决取消 SBE，12/11 截止）。
 - 补充2：埃博拉最后进展 2026-11-29（12,021 例，5,904 死亡）；加州麻疹 60 例（11/23）；下一步关注 Cygnus NG-25 发射结果、CDC FluView 第 46 周、CDC 麻疹下期周报。
 - 补充3：埃博拉最后进展 2026-11-30（12,254 例，6,025 死亡）；Cygnus NG-25 已发射、12/1 捕获待核；佛蒙特麻疹 13 例。
+
+- 补充4：埃博拉疫苗试验 2026-12-01 启动（待 WHO/CEPI 官方确认）；Cygnus NG-25 12/1 捕获仍待核；CDC 麻疹下期更新 12/4；参议院 Labor-HHS NIH 增幅口径（+2.74 亿对 +5 亿）不一，待核；12/11 拨款截止。
