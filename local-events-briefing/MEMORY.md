@@ -1,30 +1,9 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-12-01 15:49 PST（America/Los_Angeles）；本次扫描大型活动日历"面向公众的展会与粉丝盛会"类别（检索 3 组：SDCC、全国粉丝展、Anime Expo/D23/WonderCon；D23 2027 未检到）。
-- 实际覆盖窗口：2026-12-01 11:04 PST 至 2026-12-01 15:49 PST（常规，同日增量）。
-- 日历：本次新建 4 个读者日历活动日程（Geminids、Rose Parade、Super Bowl LXI、NBA All-Star）。
+- 运行时刻及检索截止：2026-12-01 17:05 PST（America/Los_Angeles）；本次扫描大型活动日历"节庆与文化"类别（检索 3 组：全美节庆、Mardi Gras、Lunar New Year/樱花节；每个新登记活动单独核官网）。
+- 实际覆盖窗口：2026-12-01 15:49 PST 至 2026-12-01 17:05 PST（常规，同日增量）。
+- 日历：本次新建 5 个读者日历日程（开票：U2、Eagles；活动：Mardi Gras、Golden Dragon Parade、BNP Paribas Open）。
 ## 2. 已报条目清单
 
-2026-11-09 | 百老汇音乐剧《Water for Elephants》（11/10–11/22）与 Orpheus Chamber Orchestra 音乐会（11/10 20:00），Segerstrom Center for the Arts Costa Mesa | https://www.scfta.org/
-2026-11-09 | Daughtry 20 Years Unplugged Tour（City National Grove of Anaheim）与 Periphery 演唱会（House of Blues Anaheim），11/10，Anaheim | https://www.ticketmaster.com/
-2026-11-09 | Jessie Reyez A Little Vengeance Tour，11/9 20:00，Kia Forum Inglewood | https://thekiaforum.com/
-2026-11-09 | 百老汇黑色喜剧《Oh, Mary!》（11/10–12/6 Ahmanson Theatre）与 David Sedaris 专场（11/10 Pasadena Civic Auditorium）| https://www.centertheatregroup.org/
-2026-11-09 | Simply Ina: An Evening Conversation with Ina Garten，11/11 20:00，Renée and Henry Segerstrom Concert Hall Costa Mesa | https://www.scfta.org/
-2026-11-09 | 墨西哥城传奇吉事果老字号 Churrería El Moro 橙县新店营业，每日 08:00–23:00，La Habra Towne Center | https://elmoro.mx/
-2026-11-09 | 2026 Japanese Food Expo（11/13–11/14 Ovation Hollywood）与 Smorgasburg LA East LA Living 特别场（11/14–11/15 ROW DTLA）| https://www.ovationhollywood.com/
-2026-11-09 | Blue Öyster Cult（11/13 Grove of Anaheim）、DragonForce（11/14 House of Blues Anaheim）、The Damned（11/15 The Observatory Santa Ana）与 Anaheim Ducks 主场赛（11/11、11/14 Honda Center）| https://www.livenation.com/
-2026-11-09 | 2026 Rock & Roll Hall of Fame Induction Ceremony，11/14 19:00，Peacock Theater Downtown LA | https://www.peacocktheater.com/
-2026-11-09 | Slayer Reign In Blood 40 周年专场（11/13 Kia Forum）与 LA Phil 柴可夫斯基《第四交响曲》音乐会（11/13–11/15 Walt Disney Concert Hall）| https://thekiaforum.com/
-2026-11-09 | Fall Out Boy Twilight of the Punks 2027 巡演官宣（2027/8/21 Dodger Stadium），11/11 预售、11/12 10:00 公售 | https://www.livenationentertainment.com/
-2026-11-09 | Hilbert Museum 十周年读者最爱展在展及《The Art of the Simpsons》《Otherworldly》双新展（11/18 开展），Orange | https://hilbertmuseum.org/
-2026-11-09 | LACMA《Paul R. Williams: Architect for Living》建筑大展，11/15–2027-05-31，LACMA Resnick Pavilion Los Angeles | https://www.lacma.org/
-2026-11-09 | MOCA Grand Avenue《Julian Charrière: Deep End》与《Cecilia Vicuña: The Dream of Water》双新展，11/15–2027-06-06，Downtown LA | https://www.moca.org/
-2026-11-09 | 橙县多城 Veterans Day 纪念活动（Irvine Colonel Bill Barber Park、Yorba Linda Nixon Library、Anaheim Veterans Monument、Orange Field of Valor），11/11 | https://www.cityofirvine.gov/
-2026-11-09 | Heroes Hall Veterans Day Celebration 暨《Courageous Companions》新展揭幕，11/14 12:00–15:00，OC Fair & Event Center Costa Mesa | https://ocfair.com/
-2026-11-09 | Long Beach Queen Mary Veterans Day Celebration（11/11）与 Old Pasadena Jackalope Indie Artisan Fair（11/14–11/15 Central Park）| https://www.jackalopeartfair.com/
-2026-11-09 | Veterans Day 全美连锁餐厅军人免费正餐与甜点福利汇总（Applebee's、Chili's、Red Robin、Buffalo Wild Wings、Denny's、Golden Corral、BJ's 等），11/11 | https://www.restaurantnews.com/
-2026-11-09 | Kings of Leon 与 Marc Anthony 2027 北美及世界巡演官宣，11/13 全美公售 | https://www.livenationentertainment.com/
-2026-11-09 | 2026 Los Angeles Auto Show，11/20–11/29，Los Angeles Convention Center | https://laautoshow.com/tickets
-2026-11-09 | Winter Fest OC 2026 季，11/27–2027-01-03，OC Fair & Event Center Costa Mesa | https://enjoyorangecounty.com/winter-fest-oc/
 2026-11-10 | The Grove 第 25 届圣诞树点灯，11/16 晚，Los Angeles | https://resident.com/los-angeles/2026/11/03/las-holiday-season-begins-with-these-15-things-to-do-in-november-2026
 2026-11-10 | South Coast Botanic Garden 假日灯光漫步，11/13–2027-01-03，Palos Verdes（单源）| https://resident.com/los-angeles/2026/11/03/las-holiday-season-begins-with-these-15-things-to-do-in-november-2026
 2026-11-10 | L.A. Zoo Lights: Animals Aglow，11/20–2027-01-10，Los Angeles Zoo | https://lazoo.org/?p=3867
@@ -240,16 +219,21 @@
 2026-12-01 | WonderCon Anaheim 2027-03-26–28 Anaheim Convention Center，早鸟票发售中 | https://www.comic-con.org/wc/
 2026-12-01 | Sawdust Winter Fantasy 11/20–12/20 周五至周日 Laguna Beach，年票 $49.50 | https://www.visitlagunabeach.com/events/annual-events/sawdust-art-winter-fantasy/
 2026-12-01 | San Diego Comic-Con 2027-07-22–25 参会证已售罄，2028 年证 2027 秋季 | https://www.comic-con.org/cc/badges/
+2026-12-01 | Laguna Beach First Thursdays Art Walk 12/3 18:00–21:00，免费 | https://www.lagunabeachchamber.org/events/details/first-thursdays-art-walk-12-03-2026-65736
+2026-12-01 | Aliso Viejo All Is Bright 圣诞树点灯 12/3 17:00–20:00 Town Center，免费 | https://avcity.org/m/newsflash/home/detail/294
+2026-12-01 | 第 128 届 Golden Dragon Parade 2027-02-13 13:00–16:00 LA Chinatown | https://www.lachinesechamber.org/events/2027/golde-dragon-parade
+2026-12-01 | 新奥尔良 Mardi Gras 2027（Fat Tuesday 2/9，游行 2/4–2/9）| https://www.mardigrasneworleans.com/parades/
+2026-12-01 | 华盛顿 DC 全国樱花节 2027 百年 3/20–4/11（游行 4/10）| https://nationalcherryblossomfestival.org/
 ## 3. 进行中事件表
 - Newport Beach Christmas Boat Parade | 最后进展 2026-11-16 | 12 月 16–20 日；12 月初可做开票/临近提醒
 - Disneyland 糖果手杖 | 最后进展 2026-11-28 | Trolley Treats 12/1、6、8、13、15、20、22、24 续售（12/25 是否有售两说）；核 Trolley Treats 价格
 - Chubby World 美食广场 Irvine | 最后进展 2026-11-25 | 核实实际开业日（OCBJ 称 11 月开业，Wisevoter 称 11/24 已开）
-- U2 SoFi Stadium 2027-10-01/02 | 最后进展 2026-11-29 | 11/30 10:00 订阅预售已提醒；12/4 10:00 大众开票当天可再提醒一次
+- U2 SoFi Stadium 2027-10-01/02 | 最后进展 2026-11-29 | 11/30 10:00 订阅预售已提醒；12/4 10:00 大众开票当天可再提醒一次（已建开票日程）
 - Orange Christmas Market 与树灯 | 最后进展 2026-11-28 | 12 月 6 日 Old Towne Plaza（市集 10:00 起、17:15 点灯，时间两说）；12 月 6 日前后核官方时间
 - Bowers Xiaoze Xie 展 | 最后进展 2026-11-28 | 12 月 12 日开幕（作者对谈一说 12/17，待核）
 - Sherman Merry & Bright Nights | 最后进展 2026-11-29 | 12/3 首晚前核首晚是 12/3 还是 12/4（两说）与是否售罄
 - Pacific Symphony Messiah 12/6 | 最后进展 2026-11-29 | 核官方票价
-- Eagles Sphere 3/26–27 | 最后进展 2026-12-01 | 12/9 艺人预售、12/11 10:00 PT 大众开票当天提醒一次
+- Eagles Sphere 3/26–27 | 最后进展 2026-12-01 | 12/9 艺人预售、12/11 10:00 PT 大众开票当天提醒一次（已建开票日程）
 - Elf The Musical Pantages | 最后进展 2026-11-29 | 12/1–12/13；核官方票价与 12/13 场次时间（18:30 或 13:00 两说）
 - Illuminate Irvine 12/5 | 最后进展 2026-11-29 | 核结束时间（19:00 或 20:00 两说）
 - Anaheim Nutcracker 树灯 12/6 | 最后进展 2026-11-29 | 核点灯位置（City Hall 或 Feldhaus Circle 两说）
@@ -258,11 +242,11 @@
 - Uchi Newport Beach | 最后进展 2026-11-30 | 12/9 开业，开业前核官方确认日期
 - Jingle Ball 12/4 | 最后进展 2026-11-30 | 核是否确认售罄
 ## 4. 大型活动日历
-上次扫描：2026-12-01 面向公众的展会与粉丝盛会
+上次扫描：2026-12-01 节庆与文化
 Geminids 双子座流星雨 | 2026-12-13（极大期 12/13–12/14） | 加州沙漠或山区（美国） | 自然与天象 | — | 首报、30天 | 活动 | https://www.telescopeadvisor.com/geminids-2026-guide/
 NBA All-Star 2027 | 2027-02-19–02-21 | Phoenix, AZ | 赛车与大型体育赛事 | 球迷活动已开票 | 首报 | 活动 | https://www.nba.com/news/2027-nba-all-star-tickets-sale
 Super Bowl LXI | 2027-02-14 | Inglewood, CA（本地） | 赛车与大型体育赛事 | 官方未公布，仅转售 | 首报 | 活动 | https://seatgeek.com/super-bowl-tickets/2-14-2027-inglewood-california-sofi-stadium/nfl/18067463
-BNP Paribas Open | 2027-02-28 至 2027-03-14 | Indian Wells, CA | 赛车与大型体育赛事 | 已开票（官方状态两说） | 首报、开票 | https://bnpparibasopen.com/
+BNP Paribas Open | 2027-02-28 至 2027-03-14 | Indian Wells, CA | 赛车与大型体育赛事 | 已开票（官方状态两说） | 首报、开票 | 活动 | https://bnpparibasopen.com/
 Coachella Weekend 1/2 | 2027-04-09–04-11、2027-04-16–04-18 | Indio, CA | 音乐节与驻唱 | 已开票 | 首报、开票 | https://consequence.net/2026/11/coachella-2027-how-to-buy-tickets/
 Stagecoach | 2027-04-23–04-25 | Indio, CA | 音乐节与驻唱 | 已开票 | 首报、开票 | https://rodeosusa.com/country-music-festivals/stagecoach/
 F1 Miami Grand Prix | 2027-04-30–05-02 | Miami Gardens, FL | 赛车与大型体育赛事 | 已开票 | 首报、开票 | https://f1miamigp.com/news/press-release/tickets-on-sale-2027/
@@ -279,4 +263,7 @@ Mary J. Blige Dolby Live 收官五场 | 2027-02-12–02-20 | Las Vegas, NV | 音
 LL Cool J Rock the Bells 驻唱 | 2027-05-15 起十一场 | Las Vegas, NV | 音乐节与驻唱 | 已开票 | 未报 | https://www.billboard.com/music/rb-hip-hop/ll-cool-j-2027-rock-the-bells-residency-las-vegas-1236370508/
 WonderCon Anaheim | 2027-03-26–03-28 | Anaheim, CA（本地） | 面向公众的展会与粉丝盛会 | 已开票（早鸟） | 首报、开票 | — | https://www.comic-con.org/wc/
 San Diego Comic-Con | 2027-07-22–07-25 | San Diego, CA | 面向公众的展会与粉丝盛会 | 官方已售罄；2028 年证 2027 秋季 | 首报 | — | https://www.comic-con.org/cc/badges/
+Mardi Gras 新奥尔良 | 2027-02-03–02-09（Fat Tuesday 2/9） | New Orleans, LA | 节庆与文化 | — | 首报 | 活动 | https://www.mardigrasneworleans.com/parades/
+Golden Dragon Parade（LA 唐人街） | 2027-02-13 | Los Angeles, CA（本地） | 节庆与文化 | — | 首报 | 活动 | https://www.lachinesechamber.org/events/2027/golde-dragon-parade
+全国樱花节（DC，百年） | 2027-03-20–04-11（游行 4/10） | Washington, DC | 节庆与文化 | 游行看台票已开售 | 首报 | — | https://nationalcherryblossomfestival.org/
 - 备注：2027-08-02 日全食（北非、直布罗陀、埃及）超出读者可达范围，未登记。
