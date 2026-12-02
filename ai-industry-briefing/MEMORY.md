@@ -1,12 +1,11 @@
 ## 1. 本次运行
 
-- 运行时刻及检索截止：2026-12-01 10:45 UTC。
-- 实际覆盖窗口：2026-11-30 10:40 UTC 至 2026-12-01 10:40 UTC（常规）。
+- 运行时刻及检索截止：2026-12-02 10:50 UTC。
+- 实际覆盖窗口：2026-12-01 10:40 UTC 至 2026-12-02 10:40 UTC（常规）。
 - 六方向及热点兜底已检索（研究与技术、传闻与前瞻本期窗口内无新增）。
 
 ## 2. 已报条目清单
 
-- 2026-11-15 | 【单源】英国推理芯片初创公司 Fractile 完成 7.2 亿美元 C 轮融资，估值约 70 亿美元 | https://thenextweb.com/news/fractile-7bn-valuation-720m-ai-inference-chips
 - 2026-11-18 | OpenAI 发布 GPT-6.2 Astra 与 Sol（Astra API 降价 20%） | https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531
 - 2026-11-18 | 微软 Ignite 发布 7 款 MAI 模型（MAI Code 2 等，主打低价） | https://microsoft.ai/news/microsoft-ignite-2026/
 - 2026-11-18 | 【续报】英伟达董事会宣布不让黄仁勋复任 CEO（11/12 辞任，Kress 临时 CEO），传 SEC 调查（单源） | https://www.axios.com/2026/11/17/nvidia-earnings-jensen-huang-colette-kress
@@ -96,10 +95,17 @@
 - 2026-12-01 | Anthropic 推迟下一代模型预训练至少六周并呼吁强制安全立法 | https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns
 - 2026-12-01 | OpenAI Altman/Brockman 提出超级智能能力上限设想 | https://www.itechpost.com/articles/237934/20261201/openai-backs-anthropics-ai-development-slowdown-call-offers-few-safety-agreement-details.htm
 - 2026-12-01 | 【续报】黄仁勋国会周众议院闭门问询开场 | https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings
+- 2026-12-02 | 亚马逊发布 1.1 万亿参数开源权重 Ergo 与 Trainium3SR 芯片 | https://tbreak.com/amazon-ergo-open-weight-ai-model-trainium3sr/
+- 2026-12-02 | 【单源】谷歌 CellGemma、Ai2 DR Tulu 2、Claude Managed Agents 上 Bedrock | https://aienews.org/digest/2026-12-02/
+- 2026-12-02 | 【单源】Aries Global 5 亿美元、TerraFirma 2.9 亿美元、KERNEL 6000 万美元融资 | https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses
+- 2026-12-02 | 【单源】OpenAI 2026 年预计烧钱 450 亿美元 | https://mezha.net/eng/news/mezha-5f58d85f85d27f08e402a491_openai_on_track/
+- 2026-12-02 | 【续报】黄仁勋 12/1 众议院闭门问询，被指"故意视而不见"，称白宫索要舞厅捐款 | https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/
+- 2026-12-02 | 【续报】Anthropic/OpenAI 呼吁后国会暂无正式回应 | https://www.washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai/
+- 2026-12-02 | 【单源】英国 AISI：GPT-6 Astra 攻破网络模拟（防护关闭） | https://mezha.net/eng/news/mezha-f754f24da7dd4e7f98725b48_openai_models_breached/
 
 ## 3. 进行中事件表
 
-- 事件：英伟达 CEO 黄仁勋事件（11/23：董事会宣布黄仁勋复任 CEO，股价 +31.48%；此前 SEC 民事调查（WSJ）、司法部/商务部 Megaspeed 刑事调查、国会调查卢特尼克） | 最后进展日期：2026-11-23 | 下一步关注点：12/1 众议院、12/2 Teter 出席众议院、12/3 参议院听证；特朗普-舞厅捐款质疑；英伟达董事会正式声明与独立调查结论；SEC/司法部调查是否继续；国会对复任与 Megaspeed 的回应；新加坡对 Megaspeed 的执法进展
+- 事件：英伟达 CEO 黄仁勋事件（11/23：董事会宣布黄仁勋复任 CEO，股价 +31.48%；此前 SEC 民事调查（WSJ）、司法部/商务部 Megaspeed 刑事调查、国会调查卢特尼克） | 最后进展日期：2026-12-01 | 下一步关注点：12/1 众议院已闭门；Teter（12/2 或 12/3，来源说法不一）、12/3 参议院公开听证；Meeks 所称白宫舞厅捐款索要；NDAA 是否附带芯片法案。原：12/2 Teter 出席众议院、12/3 参议院听证；特朗普-舞厅捐款质疑；英伟达董事会正式声明与独立调查结论；SEC/司法部调查是否继续；国会对复任与 Megaspeed 的回应；新加坡对 Megaspeed 的执法进展
 - 事件：AI 巨头 IPO 与巨额私募（Anthropic ANT 11/19 挂牌，11/23 第三日 -1.43%；OpenAI 约 200 亿美元融资余额） | 最后进展日期：2026-11-23 | 下一步关注点：ANT 后续走势与分析师评级；OpenAI 融资剩余份额交割确认
 - 事件：美国 AI 芯片出口新规（BIS 11/16 规则，海外数据中心许可，90 天过渡；新加坡配合执法） | 最后进展日期：2026-11-24 | 下一步关注点：中方具体反制（稀土）；国家名单；深圳会晤后续
 - 事件：AI 独角兽融资洽谈（Cognition 750 亿美元估值、Databricks 2250 亿美元估值，早期洽谈） | 最后进展日期：2026-11-21 | 下一步关注点：两家融资正式官宣与最终估值
