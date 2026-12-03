@@ -1,8 +1,8 @@
 ## 1. 本次运行
 
-- 运行时刻及检索截止：2026-12-02 10:50 UTC。
-- 实际覆盖窗口：2026-12-01 10:40 UTC 至 2026-12-02 10:40 UTC（常规）。
-- 六方向及热点兜底已检索（研究与技术、传闻与前瞻本期窗口内无新增）。
+- 运行时刻及检索截止：2026-12-03 10:55 UTC。
+- 实际覆盖窗口：2026-12-02 10:40 UTC 至 2026-12-03 10:40 UTC（常规）。
+- 六方向及热点兜底已检索（模型与产品、研究与技术、算力与基建、传闻与前瞻本期窗口内无新增；12/3 听证结果尚未出）。
 
 ## 2. 已报条目清单
 
@@ -102,10 +102,15 @@
 - 2026-12-02 | 【续报】黄仁勋 12/1 众议院闭门问询，被指"故意视而不见"，称白宫索要舞厅捐款 | https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/
 - 2026-12-02 | 【续报】Anthropic/OpenAI 呼吁后国会暂无正式回应 | https://www.washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai/
 - 2026-12-02 | 【单源】英国 AISI：GPT-6 Astra 攻破网络模拟（防护关闭） | https://mezha.net/eng/news/mezha-f754f24da7dd4e7f98725b48_openai_models_breached/
+- 2026-12-03 | 【续报】【单源】Databricks 洽谈 20–30 亿美元融资（TPG 牵头，投前 2320 亿；另说 Coatue、1880 亿） | https://daily.rclabs.in/trackers/funding
+- 2026-12-03 | Aikido Security 3.7 亿美元 C 轮，估值 40 亿美元 | https://thenextweb.com/news/aikido-security-370m-series-c-4-billion
+- 2026-12-03 | 【续报】黄仁勋 12/3 参议院公开听证前：书面陈述 | https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539
+- 2026-12-03 | 【续报】【单源】Mast 称 Teter 证词与黄仁勋相矛盾；Meeks 称无 H200 出货后核查 | https://unbiasedheadlines.com/article/huang-faces-public-senate-hearing-today-as-meeks-says-nvidias-counsel-cited-no
+- 2026-12-03 | 【续报】【单源】国会更严芯片禁售草案；卢特尼克 12/17 作证 | https://piqmarkets.com/story/chip-lobbyists-say-capitol-hill-shut-them-out-of-export-control-talks
 
 ## 3. 进行中事件表
 
-- 事件：英伟达 CEO 黄仁勋事件（11/23：董事会宣布黄仁勋复任 CEO，股价 +31.48%；此前 SEC 民事调查（WSJ）、司法部/商务部 Megaspeed 刑事调查、国会调查卢特尼克） | 最后进展日期：2026-12-01 | 下一步关注点：12/1 众议院已闭门；Teter（12/2 或 12/3，来源说法不一）、12/3 参议院公开听证；Meeks 所称白宫舞厅捐款索要；NDAA 是否附带芯片法案。原：12/2 Teter 出席众议院、12/3 参议院听证；特朗普-舞厅捐款质疑；英伟达董事会正式声明与独立调查结论；SEC/司法部调查是否继续；国会对复任与 Megaspeed 的回应；新加坡对 Megaspeed 的执法进展
+- 事件：英伟达 CEO 黄仁勋事件（11/23：董事会宣布黄仁勋复任 CEO，股价 +31.48%；此前 SEC 民事调查（WSJ）、司法部/商务部 Megaspeed 刑事调查、国会调查卢特尼克） | 最后进展日期：2026-12-03 | 下一步关注点：12/3 参议院听证结果与黄仁勋证词；Mast 称 Teter 证词与其矛盾的后续；卢特尼克 12/17 作证；Teter（12/2 或 12/3，来源说法不一）、12/3 参议院公开听证；Meeks 所称白宫舞厅捐款索要；NDAA 是否附带芯片法案。原：12/2 Teter 出席众议院、12/3 参议院听证；特朗普-舞厅捐款质疑；英伟达董事会正式声明与独立调查结论；SEC/司法部调查是否继续；国会对复任与 Megaspeed 的回应；新加坡对 Megaspeed 的执法进展
 - 事件：AI 巨头 IPO 与巨额私募（Anthropic ANT 11/19 挂牌，11/23 第三日 -1.43%；OpenAI 约 200 亿美元融资余额） | 最后进展日期：2026-11-23 | 下一步关注点：ANT 后续走势与分析师评级；OpenAI 融资剩余份额交割确认
 - 事件：美国 AI 芯片出口新规（BIS 11/16 规则，海外数据中心许可，90 天过渡；新加坡配合执法） | 最后进展日期：2026-11-24 | 下一步关注点：中方具体反制（稀土）；国家名单；深圳会晤后续
 - 事件：AI 独角兽融资洽谈（Cognition 750 亿美元估值、Databricks 2250 亿美元估值，早期洽谈） | 最后进展日期：2026-11-21 | 下一步关注点：两家融资正式官宣与最终估值
