@@ -256,10 +256,10 @@ NBA All-Star 2027 | 2027-02-19–02-21 | Phoenix, AZ | 赛车与大型体育赛�
 Super Bowl LXI | 2027-02-14 | Inglewood, CA（本地） | 赛车与大型体育赛事 | 官方未公布，仅转售 | 首报 | 活动 | https://seatgeek.com/super-bowl-tickets/2-14-2027-inglewood-california-sofi-stadium/nfl/18067463
 BNP Paribas Open | 2027-02-28 至 2027-03-14 | Indian Wells, CA | 赛车与大型体育赛事 | 已开票（官方状态两说） | 首报、开票 | 活动 | https://bnpparibasopen.com/
 Coachella Weekend 1/2 | 2027-04-09–04-11、2027-04-16–04-18 | Indio, CA | 音乐节与驻唱 | 已开票 | 首报、开票 | 活动 | https://consequence.net/2026/11/coachella-2027-how-to-buy-tickets/
-Stagecoach | 2027-04-23–04-25 | Indio, CA | 音乐节与驻唱 | 已开票 | 首报、开票 | 活动
-F1 Miami Grand Prix | 2027-04-30–05-02 | Miami Gardens, FL | 赛车与大型体育赛事 | 已开票 | 首报、开票 | 活动
+Stagecoach | 2027-04-23–04-25 | Indio, CA | 音乐节与驻唱 | 已开票 | 首报、开票 | 活动 | https://rodeosusa.com/country-music-festivals/stagecoach/
+F1 Miami Grand Prix | 2027-04-30–05-02 | Miami Gardens, FL | 赛车与大型体育赛事 | 已开票 | 首报、开票 | 活动 | https://f1miamigp.com/news/press-release/tickets-on-sale-2027/
 Rose Parade 与 Rose Bowl Game | 2027-01-01 | Pasadena, CA（本地） | 节庆与文化 | 看台票已开售 | 首报、30天 | 活动 | https://www.visitpasadena.com/events/annual-events/rose-parade-guide/
-2027 U.S. Open 高尔夫 | 2027-06-17–06-20 | Pebble Beach, CA | 赛车与大型体育赛事 | 已开票 | 首报、开票 | 活动
+2027 U.S. Open 高尔夫 | 2027-06-17–06-20 | Pebble Beach, CA | 赛车与大型体育赛事 | 已开票 | 首报、开票 | 活动 | https://www.ksbw.com/article/pebble-beach-2027-us-open-att-pro-am-tickets-on-sale/74417422
 EDC Las Vegas（Dusk 5/14–16、Dawn 5/21–23） | 2027-05-14 | Las Vegas, NV | 音乐节与驻唱 | 已开票 | 未报 | https://www.fox5vegas.com/2026/05/20/edc-las-vegas-announces-dusk-till-dawn-2027-spanning-2-weekends/
 Anime Expo | 2027-07-02–07-05 | Los Angeles, CA（本地） | 面向公众的展会与粉丝盛会 | — | 未报（6 个月以外） | https://www.anime-expo.org/
 U2 SoFi Stadium | 2027-10-01–10-02 | Inglewood, CA（本地） | 音乐节与驻唱 | 12/4 大众开票 | 首报（已在进行中事件表追踪） | https://www.ticketnews.com/2026/11/u2-2027-north-american-stadium-tour/
