@@ -1,19 +1,9 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-12-02 17:04 PST（America/Los_Angeles）；本次扫描大型活动日历"海外的世界级活动"类别（检索 3 组：日本节庆、哈尔滨/札幌冰雪节、F1 2027 亚洲分站；Suzuka 与 Sapporo 另做定向核实）。本地活动方向本期仅补搜一轮，无未报新内容。
-- 实际覆盖窗口：2026-12-02 11:10 PST 至 2026-12-02 17:04 PST（常规，同日二次运行）。
-- 日历：本次新建 7 个读者日历日程（活动：WonderCon、Coachella 第一周末、Suzuka F1、Stagecoach、F1 Miami、U.S. Open 高尔夫、San Diego Comic-Con）。
+- 运行时刻及检索截止：2026-12-03 11:10 PST（America/Los_Angeles）；本次扫描大型活动日历"赛车与大型体育赛事"类别（检索 3 组：美国 2027 年 2–4 月大型赛事、F1 2027 日历、MotoGP/Indy/UFC/拳击；Daytona 500、Masters、UFC 335 另做定向核实）。美食饮品方向本期仅有无日期的开业线索（HeyTea South Coast Plaza、Zov's Costa Mesa），未收。
+- 实际覆盖窗口：2026-12-02 17:04 PST 至 2026-12-03 11:10 PST（常规）。
+- 日历：本次新建 5 个读者日历日程（开票：F1 日本大奖赛周四票 12/19 18:00 PST；活动：UFC 335、Daytona 500、U2 SoFi、Rush Sphere）。
 ## 2. 已报条目清单
 
-2026-11-10 | The Grove 第 25 届圣诞树点灯，11/16 晚，Los Angeles | https://resident.com/los-angeles/2026/11/03/las-holiday-season-begins-with-these-15-things-to-do-in-november-2026
-2026-11-10 | South Coast Botanic Garden 假日灯光漫步，11/13–2027-01-03，Palos Verdes（单源）| https://resident.com/los-angeles/2026/11/03/las-holiday-season-begins-with-these-15-things-to-do-in-november-2026
-2026-11-10 | L.A. Zoo Lights: Animals Aglow，11/20–2027-01-10，Los Angeles Zoo | https://lazoo.org/?p=3867
-2026-11-10 | Alanis Morissette「Butterfly with a Machete」洛杉矶驻唱收官场，11/11 20:00，YouTube Theater Inglewood | https://www.youtubetheater.com/events/detail/alanis-morissette
-2026-11-10 | The Smashing Pumpkins Rats In A Cage Tour 收官场，11/12 20:00，Kia Forum Inglewood | https://blabbermouth.net/news/the-smashing-pumpkins-announce-fall-2026-the-rats-in-a-cage-tour
-2026-11-10 | Knott's Merry Farm 假日季，11/20–2027-01-03，Knott's Berry Farm Buena Park（单源）| https://thrillzing.com/seasonal-events/knotts-merry-farm-2026-knotts-berry-farm/
-2026-11-11 | Journey Final Frontier Tour，11/24 19:30，Honda Center Anaheim | https://www.jambase.com/show/journey-honda-center-20261124
-2026-11-11 | Knott's Merry Farm 官方页确认 11/20 起，select dates（续报）| https://www.sixflags.com/knotts/events/merry-farm
-2026-11-11 | 《The Who's Tommy》最后周末提醒，11/12–11/15，Hollywood Pantages Theatre（续报）| https://www.broadwayinhollywood.com/events/detail/the-whos-tommy
-2026-11-11 | Enchant Christmas 圣诞灯光迷宫，11/20–12/27，Santa Anita Park Arcadia | https://www.visitpasadena.com/events/enchant-christmas-los-angeles/
 2026-11-12 | Holidays at the Disneyland Resort 11/13 启幕提醒（续报）| https://www.visitanaheim.org/articles/post/disneyland-resort-reveals-holiday-season-festivities-including-disney-festival-of-holidays/
 2026-11-12 | OCMA《Hello Again》11/13 开展提醒（续报）| https://www.artrabbit.com/events/hello-again-2026
 2026-11-12 | Smashing Pumpkins 11/12 收官场今晚提醒（续报）| https://blabbermouth.net/news/the-smashing-pumpkins-announce-fall-2026-the-rats-in-a-cage-tour
@@ -232,14 +222,20 @@
 2026-12-02 | F1 日本大奖赛 2027-04-09–11 Suzuka，全部座位 11/15 已开售，周四票 12/20 开售 | https://www.suzukacircuit.jp/eng/f1/
 2026-12-02 | 札幌雪祭 2027-02-04–02-11 札幌（单源）| https://japan-event.info/en/articles/sapporo-snow-festival-2027
 2026-12-02 | 哈尔滨冰雪节 2027-01-05 开幕 哈尔滨（单源）| https://www.easytourchina.com/blog-v1448-harbin-ice-and-snow-festival-dates-activities-venues
+2026-12-03 | U2 SoFi 2027-10-01/02 12/4 10:00 PT 大众开票提醒（续报）| https://www.sofistadium.com/events/detail/u2-october-2-2027
+2026-12-03 | Sherman Merry & Bright Nights 12/3 首夜，14 晚，成人 $65（续报）| https://visitnewportbeach.com/events/merry-bright-nights-at-sherman-gardens/
+2026-12-03 | LA Phil Dudamel 贝多芬协奏曲系列 12/4 20:00、12/5 20:00、12/6 14:00 Walt Disney Concert Hall，$90 起 | https://www.laphil.com/events/instances/f9b5t07p/2026-12-04/simply-beethoven-eroica-and-piano-concerto-no-1-with-dudamel
+2026-12-03 | 《Oh, Mary!》Ahmanson Theatre 12/6 收官，Downtown LA | https://www.centertheatregroup.org/shows-tickets/ahmanson/2026-27/oh-mary/
+2026-12-03 | Wiener Wonderland Cup 12/6 10:00 开门，Old World Village Huntington Beach | https://events.oldworldhb.com/event/wiener-dog-race-december-6/
+2026-12-03 | Los Alamitos Winter Wonderland 12/5 16:00–19:30 St. Isidore Historical Plaza，免费 | https://kidsguidemagazine.com/event/winter-wonderland-at-st-isidore-historical-plaza-in-los-alamitos/
+2026-12-03 | UFC 335 12/12 T-Mobile Arena Las Vegas | https://www.ufc.com/event/ufc-335
+2026-12-03 | Daytona 500 2027-02-21 Daytona Beach，已开售 | https://www.daytonainternationalspeedway.com/2026/06/10/tickets-now-on-sale-for-the-2027-daytona-500/
 ## 3. 进行中事件表
 - Newport Beach Christmas Boat Parade | 最后进展 2026-11-16 | 12 月 16–20 日；12 月初可做开票/临近提醒
 - Disneyland 糖果手杖 | 最后进展 2026-11-28 | Trolley Treats 12/1、6、8、13、15、20、22、24 续售（12/25 是否有售两说）；核 Trolley Treats 价格
 - Chubby World 美食广场 Irvine | 最后进展 2026-11-25 | 核实实际开业日（OCBJ 称 11 月开业，Wisevoter 称 11/24 已开）
-- U2 SoFi Stadium 2027-10-01/02 | 最后进展 2026-11-29 | 11/30 10:00 订阅预售已提醒；12/4 10:00 大众开票当天可再提醒一次（已建开票日程）
 - Orange Christmas Market 与树灯 | 最后进展 2026-11-28 | 12 月 6 日 Old Towne Plaza（市集 10:00 起、17:15 点灯，时间两说）；12 月 6 日前后核官方时间
 - Bowers Xiaoze Xie 展 | 最后进展 2026-11-28 | 12 月 12 日开幕（作者对谈一说 12/17，待核）
-- Sherman Merry & Bright Nights | 最后进展 2026-11-29 | 12/3 首晚前核首晚是 12/3 还是 12/4（两说）与是否售罄
 - Pacific Symphony Messiah 12/6 | 最后进展 2026-11-29 | 核官方票价
 - Eagles Sphere 3/26–27 | 最后进展 2026-12-01 | 12/9 艺人预售、12/11 10:00 PT 大众开票当天提醒一次（已建开票日程）
 - Elf The Musical Pantages | 最后进展 2026-11-29 | 12/1–12/13；核官方票价与 12/13 场次时间（18:30 或 13:00 两说）
@@ -250,34 +246,37 @@
 - Uchi Newport Beach | 最后进展 2026-11-30 | 12/9 开业，开业前核官方确认日期
 - Jingle Ball 12/4 | 最后进展 2026-11-30 | 核是否确认售罄
 ## 4. 大型活动日历
-上次扫描：2026-12-02 海外的世界级活动
+上次扫描：2026-12-03 赛车与大型体育赛事
 Geminids 双子座流星雨 | 2026-12-13（极大期 12/13–12/14） | 加州沙漠或山区（美国） | 自然与天象 | — | 首报、30天 | 活动 | https://www.telescopeadvisor.com/geminids-2026-guide/
 NBA All-Star 2027 | 2027-02-19–02-21 | Phoenix, AZ | 赛车与大型体育赛事 | 球迷活动已开票 | 首报 | 活动 | https://www.nba.com/news/2027-nba-all-star-tickets-sale
+UFC 335（Oliveira vs Lopes） | 2026-12-12 | Las Vegas, NV | 赛车与大型体育赛事 | 官方未核实，转售约 $80 起 | 首报 | 活动 | https://www.ufc.com/event/ufc-335
 Super Bowl LXI | 2027-02-14 | Inglewood, CA（本地） | 赛车与大型体育赛事 | 官方未公布，仅转售 | 首报 | 活动 | https://seatgeek.com/super-bowl-tickets/2-14-2027-inglewood-california-sofi-stadium/nfl/18067463
 BNP Paribas Open | 2027-02-28 至 2027-03-14 | Indian Wells, CA | 赛车与大型体育赛事 | 已开票（官方状态两说） | 首报、开票 | 活动 | https://bnpparibasopen.com/
 Coachella Weekend 1/2 | 2027-04-09–04-11、2027-04-16–04-18 | Indio, CA | 音乐节与驻唱 | 已开票 | 首报、开票 | 活动 | https://consequence.net/2026/11/coachella-2027-how-to-buy-tickets/
 Stagecoach | 2027-04-23–04-25 | Indio, CA | 音乐节与驻唱 | 已开票 | 首报、开票 | 活动 | https://rodeosusa.com/country-music-festivals/stagecoach/
+The Masters | 2027-04-08–04-11（一说 4/5 起练习轮） | Augusta, GA | 赛车与大型体育赛事 | 官方抽签 2026 年 6 月已截止，仅余官方指定渠道 | 未报 | — | https://www.masters.com/
 F1 Miami Grand Prix | 2027-04-30–05-02 | Miami Gardens, FL | 赛车与大型体育赛事 | 已开票 | 首报、开票 | 活动 | https://f1miamigp.com/news/press-release/tickets-on-sale-2027/
 Rose Parade 与 Rose Bowl Game | 2027-01-01 | Pasadena, CA（本地） | 节庆与文化 | 看台票已开售 | 首报、30天 | 活动 | https://www.visitpasadena.com/events/annual-events/rose-parade-guide/
 2027 U.S. Open 高尔夫 | 2027-06-17–06-20 | Pebble Beach, CA | 赛车与大型体育赛事 | 已开票 | 首报、开票 | 活动 | https://www.ksbw.com/article/pebble-beach-2027-us-open-att-pro-am-tickets-on-sale/74417422
 EDC Las Vegas（Dusk 5/14–16、Dawn 5/21–23） | 2027-05-14 | Las Vegas, NV | 音乐节与驻唱 | 已开票 | 未报 | https://www.fox5vegas.com/2026/05/20/edc-las-vegas-announces-dusk-till-dawn-2027-spanning-2-weekends/
 Anime Expo | 2027-07-02–07-05 | Los Angeles, CA（本地） | 面向公众的展会与粉丝盛会 | — | 未报（6 个月以外） | https://www.anime-expo.org/
-U2 SoFi Stadium | 2027-10-01–10-02 | Inglewood, CA（本地） | 音乐节与驻唱 | 12/4 大众开票 | 首报（已在进行中事件表追踪） | https://www.ticketnews.com/2026/11/u2-2027-north-american-stadium-tour/
+U2 SoFi Stadium | 2027-10-01–10-02 | Inglewood, CA（本地） | 音乐节与驻唱 | 12/4 大众开票 | 首报（12/3 已提醒开票） | 活动 | https://www.ticketnews.com/2026/11/u2-2027-north-american-stadium-tour/
 P!NK Sphere 驻唱 | 2027-09-29 起九场 | Las Vegas, NV | 音乐节与驻唱 | 已开票 | 未报 | https://www.fox5vegas.com/2026/11/09/pnk-announces-2027-las-vegas-sphere-residency/
 F1 Las Vegas Grand Prix | 2027-11-18–11-20 | Las Vegas, NV | 赛车与大型体育赛事 | — | 未报（6 个月以外） | https://ticketing.formula1.com/las-vegas/
-Rush Sphere 驻唱 | 2027-05-21–06-26 | Las Vegas, NV | 音乐节与驻唱 | 已开票 | 首报、开票 | https://www.livenation.com/event/1A9Zk4xGkdgO-1b/rush-elevate-from-the-norm
+Rush Sphere 驻唱 | 2027-05-21–06-26 | Las Vegas, NV | 音乐节与驻唱 | 已开票 | 首报、开票 | 活动 | https://www.livenation.com/event/1A9Zk4xGkdgO-1b/rush-elevate-from-the-norm
 Eagles Sphere 加场 | 2027-03-26–03-27 | Las Vegas, NV | 音乐节与驻唱 | 12/11 大众开票 | 首报 | 活动 | https://news.pollstar.com/2026/11/30/eagles-set-new-record-at-sphere-add-two-more-2027-dates/
 Mary J. Blige Dolby Live 收官五场 | 2027-02-12–02-20 | Las Vegas, NV | 音乐节与驻唱 | — | 未报 | https://www.lavishvegas.com/news/list-of-las-vegas-residency-artists-in-2019-12272.html
 LL Cool J Rock the Bells 驻唱 | 2027-05-15 起十一场 | Las Vegas, NV | 音乐节与驻唱 | 已开票 | 未报 | https://www.billboard.com/music/rb-hip-hop/ll-cool-j-2027-rock-the-bells-residency-las-vegas-1236370508/
 WonderCon Anaheim | 2027-03-26–03-28 | Anaheim, CA（本地） | 面向公众的展会与粉丝盛会 | 已开票（早鸟） | 首报、开票 | 活动 | https://www.comic-con.org/wc/
 San Diego Comic-Con | 2027-07-22–07-25 | San Diego, CA | 面向公众的展会与粉丝盛会 | 官方已售罄；2028 年证 2027 秋季 | 首报 | 活动 | https://www.comic-con.org/cc/badges/
+Daytona 500 | 2027-02-21 | Daytona Beach, FL | 赛车与大型体育赛事 | 已开票（2026-06-10 起） | 首报 | 活动 | https://www.daytonainternationalspeedway.com/2026/06/10/tickets-now-on-sale-for-the-2027-daytona-500/
 Mardi Gras 新奥尔良 | 2027-02-03–02-09（Fat Tuesday 2/9） | New Orleans, LA | 节庆与文化 | — | 首报 | 活动 | https://www.mardigrasneworleans.com/parades/
 Golden Dragon Parade（LA 唐人街） | 2027-02-13 | Los Angeles, CA（本地） | 节庆与文化 | — | 首报 | 活动 | https://www.lachinesechamber.org/events/2027/golde-dragon-parade
 全国樱花节（DC，百年） | 2027-03-20–04-11（游行 4/10） | Washington, DC | 节庆与文化 | 游行看台票已开售 | 首报 | 活动 | https://nationalcherryblossomfestival.org/
 Quadrantids 象限仪座流星雨 | 2027-01-03（极大期 1/3 夜至 1/4 凌晨） | 加州沙漠或山区（美国） | 自然与天象 | — | 首报 | 活动 | https://spaceandtelescope.com/quadrantid-meteor-shower-2027/
 Yosemite Firefall（Horsetail Fall） | 待官宣，往年 2 月中下旬（2026 年 NPS 预计 2/10–2/26） | Yosemite, CA | 自然与天象 | — | 未报 | — | https://www.nps.gov/yose/learn/news/yosemite-national-park-prepares-for-2026-horsetail-fall-viewing.htm
 南加沙漠野花（Death Valley、Anza-Borrego，强厄尔尼诺预期） | 待官宣，往年 2 月下旬–4 月 | CA | 自然与天象 | — | 未报 | — | https://borregowildflowers.org/pages/blooming.html
-F1 日本大奖赛 | 2027-04-09–04-11 | 铃鹿，日本 | 赛车与大型体育赛事 | 已开票；周四票 12/20 11:00 JST | 首报、开票 | 活动 | https://www.suzukacircuit.jp/eng/f1/
+F1 日本大奖赛 | 2027-04-09–04-11 | 铃鹿，日本 | 赛车与大型体育赛事 | 已开票；周四票 12/20 11:00 JST | 首报、开票 | 活动、开票 | https://www.suzukacircuit.jp/eng/f1/
 札幌雪祭 | 2027-02-04–02-11 | 札幌，日本 | 海外的世界级活动 | — | 首报 | — | https://japan-event.info/en/articles/sapporo-snow-festival-2027
 哈尔滨冰雪节 | 2027-01-05 开幕（主会场约 12/20 起） | 哈尔滨，中国 | 海外的世界级活动 | — | 首报 | — | https://www.easytourchina.com/blog-v1448-harbin-ice-and-snow-festival-dates-activities-venues
 - 备注：2027-08-02 日全食（北非、直布罗陀、埃及）超出读者可达范围，未登记。
