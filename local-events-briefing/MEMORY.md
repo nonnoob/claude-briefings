@@ -1,7 +1,7 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-12-03 11:10 PST（America/Los_Angeles）；本次扫描大型活动日历"赛车与大型体育赛事"类别（检索 3 组：美国 2027 年 2–4 月大型赛事、F1 2027 日历、MotoGP/Indy/UFC/拳击；Daytona 500、Masters、UFC 335 另做定向核实）。美食饮品方向本期仅有无日期的开业线索（HeyTea South Coast Plaza、Zov's Costa Mesa），未收。
-- 实际覆盖窗口：2026-12-02 17:04 PST 至 2026-12-03 11:10 PST（常规）。
-- 日历：本次新建 5 个读者日历日程（开票：F1 日本大奖赛周四票 12/19 18:00 PST；活动：UFC 335、Daytona 500、U2 SoFi、Rush Sphere）。
+- 运行时刻及检索截止：2026-12-03 17:05 PST（America/Los_Angeles，同日二次运行）；本次扫描大型活动日历"音乐节与驻唱"类别（检索 3 组：2027 年 2–3 月美国音乐节、Las Vegas 2027 驻唱新公布、橙县本周末；Innings、Ultra、Manilow 另做定向核实）。本地方向无未报新活动。
+- 实际覆盖窗口：2026-12-03 11:10 PST 至 2026-12-03 17:05 PST（常规）。
+- 日历：本次新建 3 个读者日历活动日程（Barry Manilow、Innings Festival、Ultra Miami）。
 ## 2. 已报条目清单
 
 2026-11-12 | Holidays at the Disneyland Resort 11/13 启幕提醒（续报）| https://www.visitanaheim.org/articles/post/disneyland-resort-reveals-holiday-season-festivities-including-disney-festival-of-holidays/
@@ -230,6 +230,9 @@
 2026-12-03 | Los Alamitos Winter Wonderland 12/5 16:00–19:30 St. Isidore Historical Plaza，免费 | https://kidsguidemagazine.com/event/winter-wonderland-at-st-isidore-historical-plaza-in-los-alamitos/
 2026-12-03 | UFC 335 12/12 T-Mobile Arena Las Vegas | https://www.ufc.com/event/ufc-335
 2026-12-03 | Daytona 500 2027-02-21 Daytona Beach，已开售 | https://www.daytonainternationalspeedway.com/2026/06/10/tickets-now-on-sale-for-the-2027-daytona-500/
+2026-12-03 | Barry Manilow Westgate 驻唱新增 2027-05-06–06-19 十二场，12/4 大众开票 Las Vegas | https://news3lv.com/news/local/barry-manilow-2027-concert-dates-las-vegas-residency-westgate-resort-casino-music-entertainment
+2026-12-03 | Innings Festival 2027-02-26–28 Tempe AZ | https://www.inningsfestival.com/tickets
+2026-12-03 | Ultra Music Festival 2027-03-26–28 Miami | https://www.miaminewtimes.com/music/ultra-music-festival-reveals-phase-1-lineup-for-2027-miami-edition-40591702/
 ## 3. 进行中事件表
 - Newport Beach Christmas Boat Parade | 最后进展 2026-11-16 | 12 月 16–20 日；12 月初可做开票/临近提醒
 - Disneyland 糖果手杖 | 最后进展 2026-11-28 | Trolley Treats 12/1、6、8、13、15、20、22、24 续售（12/25 是否有售两说）；核 Trolley Treats 价格
@@ -246,7 +249,10 @@
 - Uchi Newport Beach | 最后进展 2026-11-30 | 12/9 开业，开业前核官方确认日期
 - Jingle Ball 12/4 | 最后进展 2026-11-30 | 核是否确认售罄
 ## 4. 大型活动日历
-上次扫描：2026-12-03 赛车与大型体育赛事
+上次扫描：2026-12-03 音乐节与驻唱
+Barry Manilow Westgate 驻唱（新增十二场） | 2027-05-06–05-08 起，至 06-19 | Las Vegas, NV | 音乐节与驻唱 | 12/4 大众开票（钟点未知） | 首报、开票 | 活动 | https://news3lv.com/news/local/barry-manilow-2027-concert-dates-las-vegas-residency-westgate-resort-casino-music-entertainment
+Innings Festival | 2027-02-26–02-28 | Tempe, AZ | 音乐节与驻唱 | 已开票 | 首报、开票 | 活动 | https://www.inningsfestival.com/tickets
+Ultra Music Festival | 2027-03-26–03-28 | Miami, FL | 音乐节与驻唱 | 已开票 | 首报、开票 | 活动 | https://www.ultramusicfestival.com/
 Geminids 双子座流星雨 | 2026-12-13（极大期 12/13–12/14） | 加州沙漠或山区（美国） | 自然与天象 | — | 首报、30天 | 活动 | https://www.telescopeadvisor.com/geminids-2026-guide/
 NBA All-Star 2027 | 2027-02-19–02-21 | Phoenix, AZ | 赛车与大型体育赛事 | 球迷活动已开票 | 首报 | 活动 | https://www.nba.com/news/2027-nba-all-star-tickets-sale
 UFC 335（Oliveira vs Lopes） | 2026-12-12 | Las Vegas, NV | 赛车与大型体育赛事 | 官方未核实，转售约 $80 起 | 首报 | 活动 | https://www.ufc.com/event/ufc-335
