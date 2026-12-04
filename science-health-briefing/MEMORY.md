@@ -1,5 +1,6 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-12-03 10:56 UTC；实际覆盖窗口：2026-12-02 10:56 UTC 至 2026-12-03 10:56 UTC（常规）；本期收 6 条。
+- 运行时刻及检索截止：2026-12-04 10:56 UTC；实际覆盖窗口：2026-12-03 10:56 UTC 至 2026-12-04 10:56 UTC（常规）；本期收 5 条。
+- 上次运行（供参考）：- 运行时刻及检索截止：2026-12-03 10:56 UTC；实际覆盖窗口：2026-12-02 10:56 UTC 至 2026-12-03 10:56 UTC（常规）；本期收 6 条。
 - CDC FluView 第 46 周与 LA 县 RESPWatch 11/30 恢复发布，待核；CDC 麻疹周更新 12/2 前后；Cygnus NG-25 12/1 捕获待核；NSF 代理局长 12 月初退休。
 
 ## 2. 已报条目清单
@@ -76,6 +77,12 @@
 2026-12-03 | 猎鹰 9 号 12/3 自范登堡发射 NRO NROL-132（单源） | https://lompocrecord.com/news/local/military/vandenberg/spacex-set-to-launch-classified-national-security-mission-thursday-from-vandenberg/article_0170447c-6ae7-5c6e-8438-ed5d13444186.html
 2026-12-03 | 120 人 RCT：替尔泊肽期间抗阻训练减少瘦体重流失（单源） | https://www.sciencedaily.com/releases/2026/11/261128193128.htm
 
+2026-12-04 | FDA 加速批准 Velexbru（tirabrutinib）用于原发性中枢神经系统淋巴瘤（ORR 68%） | https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer
+2026-12-04 | ECDC：刚果（金）埃博拉累计 12,484 例、死亡 6,162 例（截至 12/1，单源） | https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda
+2026-12-04 | SpaceX 目标 12/4 发射 MDA CHORUS（结果未确认） | https://spacecoastdaily.com/2026/12/spacex-set-for-mda-space-mda-chorus-mission-rocket-launch-from-cape-canaveral-on-friday-december-4/
+2026-12-04 | Nature：Bennu 样品检出非生物磷酸化产物（磷酸酯） | https://www.nature.com/articles/s41586-026-11329-2
+2026-12-04 | NIH 12/2 多年期资助数据：预付款近 10%（单源） | https://casrai.org/news/nih-multi-year-funding-expanded-reporting-gold-standard-science-2026
+
 ## 3. 进行中事件表
 - 事件：加州与美西 2026–2027 流感季反常提前暴发（甲型 H1N1 D.3.1.1 亚支 G155E 突变株驱动加州流感阳性率飙升，Bloom 实验室证实该突变显著逃避青少年与年轻成人既有中和抗体）｜最后进展：2026-11-17（加州约 120 例死亡，南加首例儿童死亡）｜下一步关注点：CDPH 与洛杉矶县公共卫生局 11 月中下旬急诊就诊率、住院率与死亡人数变化，以及 CDC 对当季流感疫苗针对 G155E 突变株真实世界保护效力（VE）的评估数据。
 - 事件：美国麻疹疫情与消除状态风险（CDC 截至 11/5 累计确诊升至 5182 例、43 起暴发，连续 13 周三位数增长，美国面临丧失 2000 年以来麻疹消除地位风险）｜最后进展：2026-11-17（PAHO 已正式宣布美国丧失消除地位；CDC 累计 5,412 例）｜下一步关注点：美国恢复消除地位的路径与 CDC/HHS 后续举措、CDC 下一期周报病例与死亡数（死亡数各方 6 与 10 不一）、肯塔基疫情增长。
@@ -96,3 +103,5 @@
 - 补充5：2026-12-02 麻疹 CDC 死亡 12 例（州口径≥14）；埃博拉专属疫苗试验已启动（200 人），下一步关注 mRNA-1469 入组与首批数据；Cygnus NG-25 抵站已有聚合站报道；CDC 麻疹下期更新 12/4；12/11 拨款截止。
 
 - 补充6：2026-12-03 Cygnus NG-25 抵站已核实；NROL-132 12/3 发射待核；CDC 麻疹下期更新 12/4；12/11 拨款截止（评论称多半再续一次临时拨款）；埃博拉 WHO 最新口径 11/17（11,613 例）。
+
+- 补充7：2026-12-04 埃博拉 ECDC 12,484 例/6,162 死亡（12/1）；CDC 麻疹 12/4 更新未检到；MDA CHORUS 12/4 发射结果待核；NROL-132 结果待核；12/11 拨款截止；12/14–18 佛州 DOAH 听证。
