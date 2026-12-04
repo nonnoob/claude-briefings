@@ -2,10 +2,10 @@
 
 ## 1. 本次运行时刻与实际覆盖窗口
 
-- 本次运行时刻及检索截止：2026-11-27 10:45 UTC。
-- 上次运行时刻：2026-11-20（据归档）。
-- 实际覆盖窗口：2026-11-20 至 2026-11-27（常规）。
-- 方向覆盖：VS Code 更新页、Claude Code Releases、新闻检索已覆盖；生态与社区动向本期未单独检索。
+- 本次运行时刻及检索截止：2026-12-04 10:45 UTC。
+- 上次运行时刻：2026-11-27。
+- 实际覆盖窗口：2026-11-27 至 2026-12-04（常规）。
+- 方向覆盖：VS Code 更新页检索、Claude Code Releases、新闻检索、生态检索均已覆盖；Copilot Fusion 优惠截止情况未能核实。
 
 ## 2. 已报条目清单（最近 21 天）
 
@@ -51,6 +51,14 @@
 - 2026-11-25 | Claude Desktop Beta 支持 Artifacts 安装为桌面应用 | https://www.macrumors.com/2026/11/25/claude-install-artifacts-desktop-apps/
 - 2026-11-25 | Claude Code v2.1.330–2.1.332 发布（easel mod、Code Mode 扩展、MCP 技能入菜单、11-30 插件市场默认自动更新） | https://github.com/anthropics/claude-code/releases
 - 2026-11-24 | Claude Desktop 月度回顾转正、/ship 上线 | https://releasebot.io/updates/anthropic/claude
+- 2026-12-02 | VS Code 1.149 发布（PDF 预览、WASM 高亮实验、GPU 渲染实验、Model Routers 预览、Dev Container Agent 会话 Git 凭据） | https://code.visualstudio.com/updates/v1_149
+- 2026-11-30 | Claude Code v2.1.333（REVIEW.md、单 agent 停止、mod API 扩展） | https://github.com/anthropics/claude-code/releases
+- 2026-12-01 | Claude Code v2.1.334（/model 搜索、gateway 配置校验） | https://github.com/anthropics/claude-code/releases
+- 2026-12-03 | Claude Code v2.1.335/336（mcp add --web、Interrupt hook、托管设置含 hooks、多云 Base URL） | https://github.com/anthropics/claude-code/releases
+- 2026-11-30 | Opus 4.8 fast mode 移除，Copilot 同日下线 Opus 4.8 (fast) | https://ai-tldr.dev/releases/anthropic-opus-4-8-fast-mode-removed/
+- 2026-12-01 | Claude 推出首个 Apple Watch 应用 | https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch
+- 2026-12-03 | Personal Finance Beta 扩展至全部美国 Pro/Max/Ultra | https://cryptobriefing.com/anthropic-claude-personal-finance-beta-expands
+- 2026-11-30 | Claude Projects Beta 进入 Team/Enterprise；Managed Agents Beta 登陆 Bedrock（12-02） | https://releasebot.io/updates/anthropic
 
 ## 3. 进行中事件表
 
@@ -58,7 +66,7 @@
 - 事件：VS Code Agent 会话、Canvases、Compare Models 与改动审核；最后进展日期：2026-11-18；下一步关注点：1.145.2 已完成首轮稳定性修复，1.146 Insiders 已支持 Compare Models 分组集合、Agent 自动发起对比与 Spotlight 引导，1.146 清单已核实、1.147（11-18）已发布，Canvases 仍为预览，后续关注 Canvases 何时转 GA、Compare Models 何时支持 Dev Containers、Keep/Undo 实验性工作集何时覆盖终端命令改动。
 - 事件：Claude Enterprise 安全与治理套件（Security Center、父级组织管理控制台、Project Tags、Developer Platform IP Allowlisting）与 Personal Finance Beta；最后进展日期：2026-11-06；下一步关注点：关注 Security Center、`admin.claude.com` 集中管理控制台、Project Tags 成本标签与 IP Allowlisting 何时由 Beta 转 GA，以及 Personal Finance Beta 何时扩展至非美地区或更多订阅计划。
 - 事件：Microsoft Copilot 集成的 Claude 模型纳入欧盟数据边界（EU Data Boundary）；最后进展日期：2026-11-05；下一步关注点：微软计划于 2026 年底前完成落地，关注年底前正式上线公告及区域租户默认启用策略变化。
-- 事件：Opus 4.8 fast mode 移除与 Copilot Fusion 优惠截止；最后进展日期：2026-10-31；下一步关注点：11 月 30 日旧 fast mode 正式移除及 Copilot Fusion 30% 优惠结束前核对模型配置、收费变化与客户端迁移提示。
+- 事件：Copilot Fusion 优惠截止；最后进展日期：2026-11-30（fast mode 移除已闭合）；下一步关注点：核实 Copilot Fusion 30% 优惠是否已结束及收费变化。
 - 事件：Anthropic 开放主动式自主智能体应用 Claude Duet 研究预览（美国 Pro/Max 候补名单）；最后进展日期：2026-10-21；下一步关注点：关注 Claude Duet 何时结束候补名单全量开放或扩展至 Team/Enterprise 与非美地区。
-- 事件：VS Code Local harness 弃用（2027 年 2 月移除）与 Claude/Codex harness 企业放行；最后进展日期：2026-11-18；下一步关注点：关注 1.148 是否新增迁移工具或调整移除日期，以及 `vscode.allowedHarnesses` 的企业落地反馈。
+- 事件：VS Code Local harness 弃用（2027 年 2 月移除）与 Claude/Codex harness 企业放行；最后进展日期：2026-11-18；下一步关注点：1.149 仍维持 2027 年 2 月移除、无迁移工具；关注 1.150 是否新增迁移工具或调整日期，以及 `vscode.allowedHarnesses` 的企业落地反馈。
 - 事件：Claude Ship（PR Steward、Claude Approvals Beta）与 Skills over MCP 公测；最后进展日期：2026-11-24；下一步关注点：关注二者何时转 GA 或扩展到 GitHub 以外平台。
