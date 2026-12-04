@@ -1,8 +1,8 @@
 ## 1. 本次运行
 
-- 运行时刻及检索截止：2026-12-03 10:55 UTC。
-- 实际覆盖窗口：2026-12-02 10:40 UTC 至 2026-12-03 10:40 UTC（常规）。
-- 六方向及热点兜底已检索（模型与产品、研究与技术、算力与基建、传闻与前瞻本期窗口内无新增；12/3 听证结果尚未出）。
+- 运行时刻及检索截止：2026-12-04 10:55 UTC。
+- 实际覆盖窗口：2026-12-03 10:55 UTC 至 2026-12-04 10:40 UTC（常规）。
+- 六方向及热点兜底已检索（模型与产品、研究与技术、算力与基建、传闻与前瞻本期窗口内无可信新增）。
 
 ## 2. 已报条目清单
 
@@ -107,13 +107,20 @@
 - 2026-12-03 | 【续报】黄仁勋 12/3 参议院公开听证前：书面陈述 | https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539
 - 2026-12-03 | 【续报】【单源】Mast 称 Teter 证词与黄仁勋相矛盾；Meeks 称无 H200 出货后核查 | https://unbiasedheadlines.com/article/huang-faces-public-senate-hearing-today-as-meeks-says-nvidias-counsel-cited-no
 - 2026-12-03 | 【续报】【单源】国会更严芯片禁售草案；卢特尼克 12/17 作证 | https://piqmarkets.com/story/chip-lobbyists-say-capitol-hill-shut-them-out-of-export-control-talks
+- 2026-12-04 | 【续报】Cognition 融资逾 30 亿美元、估值 780 亿美元 | https://theinformation.com/briefings/cognition-raises-3-billion-78-billion-valuation
+- 2026-12-04 | Baseten 30 亿美元 G 轮（估值最高 300 亿） | https://www.globenewswire.com/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html
+- 2026-12-04 | 【续报】Anthropic ANT 涨 8.28% 至 121.04 美元，12/21 纳入纳斯达克 100 | https://www.tradingkey.com/analysis/stocks/us-stocks/262334017-chip-stocks-rally-sox-reclaims-10000-sandisk-and-anthropic-jump-tradingkey
+- 2026-12-04 | 【续报】黄仁勋 12/3 参议院听证：称相信芯片曾被走私至中国 | https://abcnews.com/Politics/live-updates/jensen-huang-testimony-nvidia/?id=138611876
+- 2026-12-04 | 【续报】路透：Megaspeed 约 133 亿美元受管制英伟达硬件合同 | https://www.pcgamer.com/hardware/megaspeed-reportedly-had-over-usd13-billion-in-nvidia-contracts-for-export-restricted-ai-hardware-with-some-linked-to-a-subsidiary-of-chinese-firm-alibaba/
+- 2026-12-04 | 【续报】众议院两党 SAFE AI Act 讨论稿；Schiff MONITOR Act | https://www.deseret.com/politics/2026/12/02/jacobs-maloy-beyer-address-ai-safety-legislation/
+- 2026-12-04 | 【单源】NSA/CISA 联合声明称 AI 影响部分密码学，网安股暴涨、比特币大跌 | https://gazewire.com/technology-innovation/cybersecurity/nsa-ai-encryption-warning-sparks-market-moves-industry-calm
 
 ## 3. 进行中事件表
 
-- 事件：英伟达 CEO 黄仁勋事件（11/23：董事会宣布黄仁勋复任 CEO，股价 +31.48%；此前 SEC 民事调查（WSJ）、司法部/商务部 Megaspeed 刑事调查、国会调查卢特尼克） | 最后进展日期：2026-12-03 | 下一步关注点：12/3 参议院听证结果与黄仁勋证词；Mast 称 Teter 证词与其矛盾的后续；卢特尼克 12/17 作证；Teter（12/2 或 12/3，来源说法不一）、12/3 参议院公开听证；Meeks 所称白宫舞厅捐款索要；NDAA 是否附带芯片法案。原：12/2 Teter 出席众议院、12/3 参议院听证；特朗普-舞厅捐款质疑；英伟达董事会正式声明与独立调查结论；SEC/司法部调查是否继续；国会对复任与 Megaspeed 的回应；新加坡对 Megaspeed 的执法进展
+- 事件：英伟达 CEO 黄仁勋事件（11/23：董事会宣布黄仁勋复任 CEO，股价 +31.48%；此前 SEC 民事调查（WSJ）、司法部/商务部 Megaspeed 刑事调查、国会调查卢特尼克） | 最后进展日期：2026-12-04 | 下一步关注点：12/3 听证后英伟达董事会/SEC/司法部反应；Mast 称 Teter 证词与其矛盾的后续；卢特尼克 12/17 作证；Teter（12/2 或 12/3，来源说法不一）、12/3 参议院公开听证；Meeks 所称白宫舞厅捐款索要；NDAA 是否附带芯片法案。原：12/2 Teter 出席众议院、12/3 参议院听证；特朗普-舞厅捐款质疑；英伟达董事会正式声明与独立调查结论；SEC/司法部调查是否继续；国会对复任与 Megaspeed 的回应；新加坡对 Megaspeed 的执法进展
 - 事件：AI 巨头 IPO 与巨额私募（Anthropic ANT 11/19 挂牌，11/23 第三日 -1.43%；OpenAI 约 200 亿美元融资余额） | 最后进展日期：2026-11-23 | 下一步关注点：ANT 后续走势与分析师评级；OpenAI 融资剩余份额交割确认
 - 事件：美国 AI 芯片出口新规（BIS 11/16 规则，海外数据中心许可，90 天过渡；新加坡配合执法） | 最后进展日期：2026-11-24 | 下一步关注点：中方具体反制（稀土）；国家名单；深圳会晤后续
-- 事件：AI 独角兽融资洽谈（Cognition 750 亿美元估值、Databricks 2250 亿美元估值，早期洽谈） | 最后进展日期：2026-11-21 | 下一步关注点：两家融资正式官宣与最终估值
+- 事件：AI 独角兽融资洽谈（Cognition 已于 12/3 官宣 780 亿美元估值；Databricks 洽谈 20–30 亿美元，TPG 牵头） | 最后进展日期：2026-12-03 | 下一步关注点：Databricks 正式官宣与最终估值
 - 事件：特朗普海外数据中心征税设想与加州/非营利组织对 AI 公司诉讼 | 最后进展日期：2026-11-21 | 下一步关注点：白宫税率/实施细则；OpenAI 对加州诉讼回应与法院排期
 - 事件：英伟达收购 Inception（传闻，The Information：至少 5 亿美元，微软亦有意） | 最后进展日期：2026-11-23 | 下一步关注点：英伟达或 Inception 官宣交易与最终价格
 - 事件：智谱 GLM-5.4 API/开源权重与 GLM-5.5（传 12 月约 3 万亿参数） | 最后进展日期：2026-11-23 | 下一步关注点：GLM-5.4 技术报告、API 与开源权重；12 月 GLM-5.5 发布
@@ -127,3 +134,5 @@
 - 事件：上海 Blackwell 设备与 Megaspeed（实体清单 11/23） | 最后进展日期：2026-11-30 | 下一步关注点：BIS/白宫是否出台追加管制；12/1、12/3 听证中黄仁勋证词
 - 事件：Anthropic 推迟下一代模型六周与强制安全立法呼吁（OpenAI 同步提超级智能上限） | 最后进展日期：2026-12-01 | 下一步关注点：国会/白宫对立法与临时叫停权的回应；Google、xAI 等是否跟进；Sonnet 5.5 等发布是否受影响
 - 事件：阶跃星辰 Step 5 开源权重（承诺未定期） | 最后进展日期：2026-12-01 | 下一步关注点：Step 5 权重上线 Hugging Face
+- 事件：NSA/CISA 关于 AI 影响密码学的联合声明（Anthropic 格密码论文） | 最后进展日期：2026-12-04 | 下一步关注点：声明原文与 Anthropic 回应；密码学界对 RSA/格方案影响的评估
+- 事件：国会 AI 安全立法（SAFE AI Act 讨论稿、MONITOR Act；白宫 2027 年 2 月建议） | 最后进展日期：2026-12-02 | 下一步关注点：Anthropic/OpenAI 对法案表态；法案正式提交
