@@ -1,13 +1,9 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-12-03 17:05 PST（America/Los_Angeles，同日二次运行）；本次扫描大型活动日历"音乐节与驻唱"类别（检索 3 组：2027 年 2–3 月美国音乐节、Las Vegas 2027 驻唱新公布、橙县本周末；Innings、Ultra、Manilow 另做定向核实）。本地方向无未报新活动。
-- 实际覆盖窗口：2026-12-03 11:10 PST 至 2026-12-03 17:05 PST（常规）。
-- 日历：本次新建 3 个读者日历活动日程（Barry Manilow、Innings Festival、Ultra Miami）。
+- 运行时刻及检索截止：2026-12-04 11:30 PST（America/Los_Angeles）；本次扫描大型活动日历"面向公众的展会与粉丝盛会"类别（检索 5 组：fan convention 2027、Anime Expo/D23/BlizzCon、Art Basel/车展/航展、Fan Expo Anaheim、Star Wars Celebration 等；SWC 与 ECCC 做了定向核实）。
+- 实际覆盖窗口：2026-12-03 17:05 PST 至 2026-12-04 11:30 PST（常规）。
+- 日历：本次新建 3 个读者日历活动日程（Star Wars Celebration、札幌雪祭、哈尔滨冰雪节第一天）。
 ## 2. 已报条目清单
 
-2026-11-12 | Holidays at the Disneyland Resort 11/13 启幕提醒（续报）| https://www.visitanaheim.org/articles/post/disneyland-resort-reveals-holiday-season-festivities-including-disney-festival-of-holidays/
-2026-11-12 | OCMA《Hello Again》11/13 开展提醒（续报）| https://www.artrabbit.com/events/hello-again-2026
-2026-11-12 | Smashing Pumpkins 11/12 收官场今晚提醒（续报）| https://blabbermouth.net/news/the-smashing-pumpkins-announce-fall-2026-the-rats-in-a-cage-tour
-2026-11-12 | Fall Out Boy 2027 巡演 11/12 10:00 公售提醒（续报）| https://www.ticketnews.com/2026/11/fall-out-boy-announces-36-date-twilight-of-the-punks-world-tour-for-2027/
 2026-11-14 | Anaheim Ducks vs. Calgary Flames 11/15 17:00，Honda Center Anaheim（单源）| https://www.tickpick.com/buy-anaheim-ducks-vs-calgary-flames-tickets-honda-center-11-15-26-5pm/8139280/
 2026-11-14 | Los Angeles Autumn Market & Food Truck Festival 11/13–11/15，Los Angeles State Historic Park（单源）| https://happeningnext.com/event/los-angeles-autumn-market-andamp-food-truck-festival-eid1ef0l20x03cr
 2026-11-14 | Jonas Brothers 两晚（11/18、11/19 19:30）Hollywood Bowl Los Angeles | https://www.hollywoodbowl.com/events/performances/4902/2026-11-18/jonas-brothers
@@ -233,23 +229,31 @@
 2026-12-03 | Barry Manilow Westgate 驻唱新增 2027-05-06–06-19 十二场，12/4 大众开票 Las Vegas | https://news3lv.com/news/local/barry-manilow-2027-concert-dates-las-vegas-residency-westgate-resort-casino-music-entertainment
 2026-12-03 | Innings Festival 2027-02-26–28 Tempe AZ | https://www.inningsfestival.com/tickets
 2026-12-03 | Ultra Music Festival 2027-03-26–28 Miami | https://www.miaminewtimes.com/music/ultra-music-festival-reveals-phase-1-lineup-for-2027-miami-edition-40591702/
+2026-12-04 | Fullerton 圣诞树点灯 12/4 17:00–21:00 City Hall，免费 | https://www.cityoffullerton.com/government/departments/parks-recreation/city-events/tree-lighting-ceremony
+2026-12-04 | Placentia 百年生日派对 12/5 13:00–21:00（另说 16:30–22:00）Champions Sports Complex | https://www.placentia.org/1203/Centennial-Birthday-Bash
+2026-12-04 | Illuminate Irvine 12/5 15:00 起确认（续报）| https://cityofirvine.gov/news-media/calendar-of-events/event/illuminate-irvine
+2026-12-04 | Uchi Newport Beach 12/9 开业确认，订位已开放（续报）| https://www.ocbj.com/food/restaurants/uchi-restaurant-opening-on-dec-9/
+2026-12-04 | KIIS FM Jingle Ball 12/4 19:30 今晚提醒（续报）| https://www.livenation.com/event/vv1AaZkf0GkdEc-fK/102-7-kiis-fm-s-jingle-ball-presented-by-capital-one
+2026-12-04 | Deorro Botas y Rave in the Park 12/5–12/6 Grand Park Downtown LA，18+ | https://www.insomniac.com/events/deorro-2026-12-05-los-angeles-ca/
+2026-12-04 | Star Wars Celebration 2027-04-01–04-04 Los Angeles Convention Center，官方渠道售罄 | https://www.starwarscelebration.com/en-us/tickets-merch/ticket-information.html
+2026-12-04 | Venice Holiday Sign Lighting 12/5 18:00–21:00 Windward Ave，免费 | https://events.venicerising.com/event/15th-annual-venice-holiday-sign-lighting-2026-12-05
 ## 3. 进行中事件表
 - Newport Beach Christmas Boat Parade | 最后进展 2026-11-16 | 12 月 16–20 日；12 月初可做开票/临近提醒
 - Disneyland 糖果手杖 | 最后进展 2026-11-28 | Trolley Treats 12/1、6、8、13、15、20、22、24 续售（12/25 是否有售两说）；核 Trolley Treats 价格
 - Chubby World 美食广场 Irvine | 最后进展 2026-11-25 | 核实实际开业日（OCBJ 称 11 月开业，Wisevoter 称 11/24 已开）
-- Orange Christmas Market 与树灯 | 最后进展 2026-11-28 | 12 月 6 日 Old Towne Plaza（市集 10:00 起、17:15 点灯，时间两说）；12 月 6 日前后核官方时间
-- Bowers Xiaoze Xie 展 | 最后进展 2026-11-28 | 12 月 12 日开幕（作者对谈一说 12/17，待核）
+- Orange Christmas Market 与树灯 | 最后进展 2026-12-04 | 12 月 6 日 Plaza Park Old Towne（点灯 17:15–19:00，市集 10:00–18:00/19:00 两说，免费）；12 月 6 日前后核官方时间
+- Bowers Xiaoze Xie 展 | 最后进展 2026-12-04 | 12/12–2027-04-25 开幕，12/12 13:30–15:00 作者对谈（Norma Kershaw Auditorium）；12/11 donor 之夜一说
 - Pacific Symphony Messiah 12/6 | 最后进展 2026-11-29 | 核官方票价
 - Eagles Sphere 3/26–27 | 最后进展 2026-12-01 | 12/9 艺人预售、12/11 10:00 PT 大众开票当天提醒一次（已建开票日程）
 - Elf The Musical Pantages | 最后进展 2026-11-29 | 12/1–12/13；核官方票价与 12/13 场次时间（18:30 或 13:00 两说）
-- Illuminate Irvine 12/5 | 最后进展 2026-11-29 | 核结束时间（19:00 或 20:00 两说）
+- Illuminate Irvine 12/5 | 最后进展 2026-12-04 | 12/5 15:00 开始已确认，结束时间官方未列（19:00 或 20:00 两说），已闭合于 12/5
 - Anaheim Nutcracker 树灯 12/6 | 最后进展 2026-11-29 | 核点灯位置（City Hall 或 Feldhaus Circle 两说）
 - The Broad 摄影新展厅 | 最后进展 2026-11-30 | 12/12 开放前核官方页面确认
 - Holidayz at the Park Irvine | 最后进展 2026-11-30 | 12/5 前核 cityofirvine.org 官方日期与时间
-- Uchi Newport Beach | 最后进展 2026-11-30 | 12/9 开业，开业前核官方确认日期
-- Jingle Ball 12/4 | 最后进展 2026-11-30 | 核是否确认售罄
+- Uchi Newport Beach | 最后进展 2026-12-04 | 12/9 开业已获 OCBJ 确认，订位已开放；12/9 当天可提醒一次
+- Jingle Ball 12/4 | 最后进展 2026-12-04 | 12/4 当晚已提醒；已闭合
 ## 4. 大型活动日历
-上次扫描：2026-12-03 音乐节与驻唱
+上次扫描：2026-12-04 面向公众的展会与粉丝盛会
 Barry Manilow Westgate 驻唱（新增十二场） | 2027-05-06–05-08 起，至 06-19 | Las Vegas, NV | 音乐节与驻唱 | 12/4 大众开票（钟点未知） | 首报、开票 | 活动 | https://news3lv.com/news/local/barry-manilow-2027-concert-dates-las-vegas-residency-westgate-resort-casino-music-entertainment
 Innings Festival | 2027-02-26–02-28 | Tempe, AZ | 音乐节与驻唱 | 已开票 | 首报、开票 | 活动 | https://www.inningsfestival.com/tickets
 Ultra Music Festival | 2027-03-26–03-28 | Miami, FL | 音乐节与驻唱 | 已开票 | 首报、开票 | 活动 | https://www.ultramusicfestival.com/
@@ -273,6 +277,7 @@ Rush Sphere 驻唱 | 2027-05-21–06-26 | Las Vegas, NV | 音乐节与驻唱 | �
 Eagles Sphere 加场 | 2027-03-26–03-27 | Las Vegas, NV | 音乐节与驻唱 | 12/11 大众开票 | 首报 | 活动 | https://news.pollstar.com/2026/11/30/eagles-set-new-record-at-sphere-add-two-more-2027-dates/
 Mary J. Blige Dolby Live 收官五场 | 2027-02-12–02-20 | Las Vegas, NV | 音乐节与驻唱 | — | 未报 | https://www.lavishvegas.com/news/list-of-las-vegas-residency-artists-in-2019-12272.html
 LL Cool J Rock the Bells 驻唱 | 2027-05-15 起十一场 | Las Vegas, NV | 音乐节与驻唱 | 已开票 | 未报 | https://www.billboard.com/music/rb-hip-hop/ll-cool-j-2027-rock-the-bells-residency-las-vegas-1236370508/
+Star Wars Celebration 2027 | 2027-04-01–04-04 | Los Angeles, CA（本地） | 面向公众的展会与粉丝盛会 | 官方渠道已售罄 | 首报 | 活动 | https://www.starwarscelebration.com/en-us/tickets-merch/ticket-information.html
 WonderCon Anaheim | 2027-03-26–03-28 | Anaheim, CA（本地） | 面向公众的展会与粉丝盛会 | 已开票（早鸟） | 首报、开票 | 活动 | https://www.comic-con.org/wc/
 San Diego Comic-Con | 2027-07-22–07-25 | San Diego, CA | 面向公众的展会与粉丝盛会 | 官方已售罄；2028 年证 2027 秋季 | 首报 | 活动 | https://www.comic-con.org/cc/badges/
 Daytona 500 | 2027-02-21 | Daytona Beach, FL | 赛车与大型体育赛事 | 已开票（2026-06-10 起） | 首报 | 活动 | https://www.daytonainternationalspeedway.com/2026/06/10/tickets-now-on-sale-for-the-2027-daytona-500/
