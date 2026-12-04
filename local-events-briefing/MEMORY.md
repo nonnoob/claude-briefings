@@ -288,6 +288,6 @@ Quadrantids 象限仪座流星雨 | 2027-01-03（极大期 1/3 夜至 1/4 凌晨
 Yosemite Firefall（Horsetail Fall） | 待官宣，往年 2 月中下旬（2026 年 NPS 预计 2/10–2/26） | Yosemite, CA | 自然与天象 | — | 未报 | — | https://www.nps.gov/yose/learn/news/yosemite-national-park-prepares-for-2026-horsetail-fall-viewing.htm
 南加沙漠野花（Death Valley、Anza-Borrego，强厄尔尼诺预期） | 待官宣，往年 2 月下旬–4 月 | CA | 自然与天象 | — | 未报 | — | https://borregowildflowers.org/pages/blooming.html
 F1 日本大奖赛 | 2027-04-09–04-11 | 铃鹿，日本 | 赛车与大型体育赛事 | 已开票；周四票 12/20 11:00 JST | 首报、开票 | 活动、开票 | https://www.suzukacircuit.jp/eng/f1/
-札幌雪祭 | 2027-02-04–02-11 | 札幌，日本 | 海外的世界级活动 | — | 首报 | — | https://japan-event.info/en/articles/sapporo-snow-festival-2027
-哈尔滨冰雪节 | 2027-01-05 开幕（主会场约 12/20 起） | 哈尔滨，中国 | 海外的世界级活动 | — | 首报 | — | https://www.easytourchina.com/blog-v1448-harbin-ice-and-snow-festival-dates-activities-venues
+札幌雪祭 | 2027-02-04–02-11 | 札幌，日本 | 海外的世界级活动 | — | 首报 | 活动 | https://japan-event.info/en/articles/sapporo-snow-festival-2027
+哈尔滨冰雪节 | 2027-01-05 开幕（主会场约 12/20 起） | 哈尔滨，中国 | 海外的世界级活动 | — | 首报 | 活动 | https://www.easytourchina.com/blog-v1448-harbin-ice-and-snow-festival-dates-activities-venues
 - 备注：2027-08-02 日全食（北非、直布罗陀、埃及）超出读者可达范围，未登记。
