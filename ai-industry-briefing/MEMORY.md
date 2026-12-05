@@ -1,8 +1,8 @@
 ## 1. 本次运行
 
-- 运行时刻及检索截止：2026-12-04 10:55 UTC。
-- 实际覆盖窗口：2026-12-03 10:55 UTC 至 2026-12-04 10:40 UTC（常规）。
-- 六方向及热点兜底已检索（模型与产品、研究与技术、算力与基建、传闻与前瞻本期窗口内无可信新增）。
+- 运行时刻及检索截止：2026-12-05 10:45 UTC。
+- 实际覆盖窗口：2026-12-04 10:55 UTC 至 2026-12-05 10:40 UTC（常规）。
+- 六方向及热点兜底已检索（研究与技术、商业与资本本期窗口内无可信新增）。
 
 ## 2. 已报条目清单
 
@@ -114,6 +114,14 @@
 - 2026-12-04 | 【续报】路透：Megaspeed 约 133 亿美元受管制英伟达硬件合同 | https://www.pcgamer.com/hardware/megaspeed-reportedly-had-over-usd13-billion-in-nvidia-contracts-for-export-restricted-ai-hardware-with-some-linked-to-a-subsidiary-of-chinese-firm-alibaba/
 - 2026-12-04 | 【续报】众议院两党 SAFE AI Act 讨论稿；Schiff MONITOR Act | https://www.deseret.com/politics/2026/12/02/jacobs-maloy-beyer-address-ai-safety-legislation/
 - 2026-12-04 | 【单源】NSA/CISA 联合声明称 AI 影响部分密码学，网安股暴涨、比特币大跌 | https://gazewire.com/technology-innovation/cybersecurity/nsa-ai-encryption-warning-sparks-market-moves-industry-calm
+- 2026-12-05 | Salesforce 发布开源权重语音推理模型 SOV-Omni-1-Mini（Apache 2.0） | https://www.forbes.com/sites/ronschmelzer/2026/12/04/open-weight-models-from-amazon-and-salesforce-challenge-the-economics-of-ai/
+- 2026-12-05 | 【单源】DeepSeek V4.1 Flash 据报 12/3 发布 | https://llmgateway.io/timeline
+- 2026-12-05 | AWS re:Invent 宣布 Trainium4（10 倍 Trainium3，2027H2） | https://www.investing.com/news/transcripts/aws-at-reinvent-2026-betting-on-faster-ai-infrastructure-93CH-5065213
+- 2026-12-05 | 【续报】黄仁勋听证文字记录：不清楚 Megaspeed 被列黑名单原因 | https://cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html
+- 2026-12-05 | 【续报】【单源】Semafor：有英伟达董事曾敦促黄仁勋辞职 | https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign
+- 2026-12-05 | 盖茨公开信敦促国会推进 AI 立法 | https://axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation
+- 2026-12-05 | 【传闻】【单源】OpenAI 洽谈在 SB Energy 部署 300MW Jalapeño 芯片 | https://finance.yahoo.com/technology/ai/articles/openai-reportedly-talks-deploy-300-111420902.html
+- 2026-12-05 | 【传闻】【单源】Meta 接近租用 Crux AI 375MW TPU 算力 | https://semiengineering.com/chip-industry-week-in-review-166/
 
 ## 3. 进行中事件表
 
@@ -136,3 +144,5 @@
 - 事件：阶跃星辰 Step 5 开源权重（承诺未定期） | 最后进展日期：2026-12-01 | 下一步关注点：Step 5 权重上线 Hugging Face
 - 事件：NSA/CISA 关于 AI 影响密码学的联合声明（Anthropic 格密码论文） | 最后进展日期：2026-12-04 | 下一步关注点：声明原文与 Anthropic 回应；密码学界对 RSA/格方案影响的评估
 - 事件：国会 AI 安全立法（SAFE AI Act 讨论稿、MONITOR Act；白宫 2027 年 2 月建议） | 最后进展日期：2026-12-02 | 下一步关注点：Anthropic/OpenAI 对法案表态；法案正式提交
+- 事件：OpenAI–SB Energy Jalapeño 300MW 与 Meta–Crux TPU 租用（传闻） | 最后进展日期：2026-12-05 | 下一步关注点：双方官宣签约及融资条款；Meta/Crux 官宣
+- 事件：Semafor 称英伟达董事曾促黄仁勋辞职 | 最后进展日期：2026-12-05 | 下一步关注点：英伟达董事会回应；第二信源证实
