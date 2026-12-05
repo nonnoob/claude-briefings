@@ -1,7 +1,7 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-12-04 11:30 PST（America/Los_Angeles）；本次扫描大型活动日历"面向公众的展会与粉丝盛会"类别（检索 5 组：fan convention 2027、Anime Expo/D23/BlizzCon、Art Basel/车展/航展、Fan Expo Anaheim、Star Wars Celebration 等；SWC 与 ECCC 做了定向核实）。
-- 实际覆盖窗口：2026-12-03 17:05 PST 至 2026-12-04 11:30 PST（常规）。
-- 日历：本次新建 3 个读者日历活动日程（Star Wars Celebration、札幌雪祭、哈尔滨冰雪节第一天）。
+- 运行时刻及检索截止：2026-12-04 17:05 PST（America/Los_Angeles）；本次扫描大型活动日历"节庆与文化"类别（检索 3 组：2027 年初文化节庆、Balloon Fiesta/Rose Parade 等、NYE 与农历新年；SF 游行与里约嘉年华做了定向核实）。
+- 实际覆盖窗口：2026-12-04 11:30 PST 至 2026-12-04 17:05 PST（常规，同日二次运行）。
+- 日历：本次新建 2 个读者日历活动日程（旧金山农历新年大游行、里约嘉年华）。
 ## 2. 已报条目清单
 
 2026-11-14 | Anaheim Ducks vs. Calgary Flames 11/15 17:00，Honda Center Anaheim（单源）| https://www.tickpick.com/buy-anaheim-ducks-vs-calgary-flames-tickets-honda-center-11-15-26-5pm/8139280/
@@ -237,6 +237,11 @@
 2026-12-04 | Deorro Botas y Rave in the Park 12/5–12/6 Grand Park Downtown LA，18+ | https://www.insomniac.com/events/deorro-2026-12-05-los-angeles-ca/
 2026-12-04 | Star Wars Celebration 2027-04-01–04-04 Los Angeles Convention Center，官方渠道售罄 | https://www.starwarscelebration.com/en-us/tickets-merch/ticket-information.html
 2026-12-04 | Venice Holiday Sign Lighting 12/5 18:00–21:00 Windward Ave，免费 | https://events.venicerising.com/event/15th-annual-venice-holiday-sign-lighting-2026-12-05
+2026-12-04 | Heisei（Culver City 日式小馆，主厨 Chris Ono）与 Sonico（West Hollywood 餐厅酒吧）12 月新开 | https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings
+2026-12-04 | Laguna Playhouse《Aladdin & Yasmin's Winter Wish》12/4–12/27 与 Fancy Nancy Splendiferous Christmas 12/4 起 Anaheim | https://orangecoast.com/arts-culture/o-c-events/top-things-to-do-in-o-c-this-week-december-2nd-through-8th/
+2026-12-04 | Dana Point 第 51 届 Boat Parade of Lights 12/11–12/13 18:30，Dana Wharf 游船 $65/$49 | https://danawharf.com/cruises-and-events/boat-parade-of-lights/
+2026-12-04 | 旧金山农历新年大游行 2027-02-20 17:15 | https://chineseparade.com/
+2026-12-04 | 里约嘉年华 2027-02-05–02-13（Special Group 02-07–09），余票说法矛盾 | https://www.riotimesonline.com/rio-carnival-2027-dates-tickets-parade-schedule
 ## 3. 进行中事件表
 - Newport Beach Christmas Boat Parade | 最后进展 2026-11-16 | 12 月 16–20 日；12 月初可做开票/临近提醒
 - Disneyland 糖果手杖 | 最后进展 2026-11-28 | Trolley Treats 12/1、6、8、13、15、20、22、24 续售（12/25 是否有售两说）；核 Trolley Treats 价格
@@ -251,9 +256,12 @@
 - The Broad 摄影新展厅 | 最后进展 2026-11-30 | 12/12 开放前核官方页面确认
 - Holidayz at the Park Irvine | 最后进展 2026-11-30 | 12/5 前核 cityofirvine.org 官方日期与时间
 - Uchi Newport Beach | 最后进展 2026-12-04 | 12/9 开业已获 OCBJ 确认，订位已开放；12/9 当天可提醒一次
-- Jingle Ball 12/4 | 最后进展 2026-12-04 | 12/4 当晚已提醒；已闭合
+- Dana Point Boat Parade of Lights | 最后进展 2026-12-04 | 12/11–12/13 18:30；12/10–12/11 可做临近提醒，核 Dana Wharf 余票
 ## 4. 大型活动日历
-上次扫描：2026-12-04 面向公众的展会与粉丝盛会
+上次扫描：2026-12-04 节庆与文化
+旧金山农历新年大游行 | 2027-02-20 | San Francisco, CA | 节庆与文化 | 看台票经 Eventeny 发售（价格未公布） | 首报 | 活动 | https://chineseparade.com/
+里约嘉年华 | 2027-02-05–02-13（Special Group 02-07–02-09） | Rio de Janeiro，巴西 | 节庆与文化 | 官方 Ticketmaster Brasil 已开售，余票说法不一 | 首报 | 活动 | https://www.riotimesonline.com/rio-carnival-2027-dates-tickets-parade-schedule
+Albuquerque Balloon Fiesta 第 55 届 | 2027-10-02–10-10 | Albuquerque, NM | 节庆与文化 | 2027 票价与开票未公布（往年约 4 月） | 未报（6 个月以外） | — | https://www.balloonfiesta.com/
 Barry Manilow Westgate 驻唱（新增十二场） | 2027-05-06–05-08 起，至 06-19 | Las Vegas, NV | 音乐节与驻唱 | 12/4 大众开票（钟点未知） | 首报、开票 | 活动 | https://news3lv.com/news/local/barry-manilow-2027-concert-dates-las-vegas-residency-westgate-resort-casino-music-entertainment
 Innings Festival | 2027-02-26–02-28 | Tempe, AZ | 音乐节与驻唱 | 已开票 | 首报、开票 | 活动 | https://www.inningsfestival.com/tickets
 Ultra Music Festival | 2027-03-26–03-28 | Miami, FL | 音乐节与驻唱 | 已开票 | 首报、开票 | 活动 | https://www.ultramusicfestival.com/
