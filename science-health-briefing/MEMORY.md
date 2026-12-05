@@ -1,7 +1,7 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-12-04 10:56 UTC；实际覆盖窗口：2026-12-03 10:56 UTC 至 2026-12-04 10:56 UTC（常规）；本期收 5 条。
-- 上次运行（供参考）：- 运行时刻及检索截止：2026-12-03 10:56 UTC；实际覆盖窗口：2026-12-02 10:56 UTC 至 2026-12-03 10:56 UTC（常规）；本期收 6 条。
-- CDC FluView 第 46 周与 LA 县 RESPWatch 11/30 恢复发布，待核；CDC 麻疹周更新 12/2 前后；Cygnus NG-25 12/1 捕获待核；NSF 代理局长 12 月初退休。
+- 运行时刻及检索截止：2026-12-05 10:55 UTC；实际覆盖窗口：2026-12-04 10:56 UTC 至 2026-12-05 10:55 UTC（常规）；本期收 5 条。
+- 上次运行（供参考）：2026-12-04 10:56 UTC，收 5 条。
+- 待核：NROL-132 发射结果；埃博拉 WHO/CDC 最新口径；参议院拨款与 12/11 截止；kudzu 提取物 UCSF 试验（12/5，下期核）。
 
 ## 2. 已报条目清单
 
@@ -82,6 +82,11 @@
 2026-12-04 | SpaceX 目标 12/4 发射 MDA CHORUS（结果未确认） | https://spacecoastdaily.com/2026/12/spacex-set-for-mda-space-mda-chorus-mission-rocket-launch-from-cape-canaveral-on-friday-december-4/
 2026-12-04 | Nature：Bennu 样品检出非生物磷酸化产物（磷酸酯） | https://www.nature.com/articles/s41586-026-11329-2
 2026-12-04 | NIH 12/2 多年期资助数据：预付款近 10%（单源） | https://casrai.org/news/nih-multi-year-funding-expanded-reporting-gold-standard-science-2026
+2026-12-05 | Gazyva（obinutuzumab）获 FDA 批准用于中重度系统性红斑狼疮 | https://www.hcplive.com/view/obinutuzumab-receives-fda-approval-for-systemic-lupus-erythematosus
+2026-12-05 | AVT06 以 JYELEI 获 FDA 批准为 Eylea 可互换生物类似药（单源）| https://theintelligent.us/health/2026/fda-approves-interchangeable-biosimilar-jyelei-eylea-retinal-diseases
+2026-12-05 | CDC 麻疹累计 6,943 例（截至 12/3），死亡 12 例，发出麻疹健康警报 | https://www.contagionlive.com/view/measles-update-december-4-2026
+2026-12-05 | 猎鹰 9 号 12/4 发射 MDA CHORUS 成功 | https://space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video
+2026-12-05 | BMJ RCT：结构化运动使房颤负担降 45%（单源）| https://www.archyde.com/rct-structured-exercise-cuts-atrial-fibrillation-burden-by-45-researchers-say/
 
 ## 3. 进行中事件表
 - 事件：加州与美西 2026–2027 流感季反常提前暴发（甲型 H1N1 D.3.1.1 亚支 G155E 突变株驱动加州流感阳性率飙升，Bloom 实验室证实该突变显著逃避青少年与年轻成人既有中和抗体）｜最后进展：2026-11-17（加州约 120 例死亡，南加首例儿童死亡）｜下一步关注点：CDPH 与洛杉矶县公共卫生局 11 月中下旬急诊就诊率、住院率与死亡人数变化，以及 CDC 对当季流感疫苗针对 G155E 突变株真实世界保护效力（VE）的评估数据。
@@ -105,3 +110,5 @@
 - 补充6：2026-12-03 Cygnus NG-25 抵站已核实；NROL-132 12/3 发射待核；CDC 麻疹下期更新 12/4；12/11 拨款截止（评论称多半再续一次临时拨款）；埃博拉 WHO 最新口径 11/17（11,613 例）。
 
 - 补充7：2026-12-04 埃博拉 ECDC 12,484 例/6,162 死亡（12/1）；CDC 麻疹 12/4 更新未检到；MDA CHORUS 12/4 发射结果待核；NROL-132 结果待核；12/11 拨款截止；12/14–18 佛州 DOAH 听证。
+
+- 补充8：2026-12-05 麻疹 CDC 6,943 例/12 死亡（12/3）；MDA CHORUS 已发射；NROL-132 结果仍待核；埃博拉最新仍 ECDC 12/1 口径；12/11 拨款截止；12/14–18 佛州 DOAH 听证。
