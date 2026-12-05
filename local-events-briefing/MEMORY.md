@@ -1,7 +1,7 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-12-04 17:05 PST（America/Los_Angeles）；本次扫描大型活动日历"节庆与文化"类别（检索 3 组：2027 年初文化节庆、Balloon Fiesta/Rose Parade 等、NYE 与农历新年；SF 游行与里约嘉年华做了定向核实）。
-- 实际覆盖窗口：2026-12-04 11:30 PST 至 2026-12-04 17:05 PST（常规，同日二次运行）。
-- 日历：本次新建 2 个读者日历活动日程（旧金山农历新年大游行、里约嘉年华）。
+- 运行时刻及检索截止：2026-12-05 11:30 PST（America/Los_Angeles）；本次扫描大型活动日历"自然与天象"类别（检索 3 组：2027 上半年流星雨与日月食、加州野花大年预测、Yosemite Firefall 2027；无符合标准的新登记）。
+- 实际覆盖窗口：2026-12-04 17:05 PST 至 2026-12-05 11:30 PST（常规）。
+- 日历：本次未新建日程（无新的已确认开票时刻或首报活动）。
 ## 2. 已报条目清单
 
 2026-11-14 | Anaheim Ducks vs. Calgary Flames 11/15 17:00，Honda Center Anaheim（单源）| https://www.tickpick.com/buy-anaheim-ducks-vs-calgary-flames-tickets-honda-center-11-15-26-5pm/8139280/
@@ -242,6 +242,11 @@
 2026-12-04 | Dana Point 第 51 届 Boat Parade of Lights 12/11–12/13 18:30，Dana Wharf 游船 $65/$49 | https://danawharf.com/cruises-and-events/boat-parade-of-lights/
 2026-12-04 | 旧金山农历新年大游行 2027-02-20 17:15 | https://chineseparade.com/
 2026-12-04 | 里约嘉年华 2027-02-05–02-13（Special Group 02-07–09），余票说法矛盾 | https://www.riotimesonline.com/rio-carnival-2027-dates-tickets-parade-schedule
+2026-12-05 | Belmont Shore Christmas Parade 12/5 18:00–21:00 Long Beach，免费 | https://www.visitlongbeach.com/events/annual-events/belmont-shore-christmas-parade/
+2026-12-05 | Bank of America Museums on Us 12/5–12/6 LACMA 与 Skirball 免费（单源）| https://patch.com/california/los-angeles/calendar
+2026-12-05 | Disney On Ice Jump In! 12/11–12/14 Honda Center Anaheim | https://www.ocvibe.com/hondacenter/events/disney-on-ice-2026--1qs9UjMujaHab3FqldA6Hg
+2026-12-05 | Deftones 2027-05-18/19 Hollywood Bowl | https://www.livenation.com/event/vvG1iZ_pEnMg6y/deftones-north-american-tour-2027
+2026-12-05 | Calvin Harris Kia Forum 2027-05-27–30 Inglewood | https://www.axs.com/events/1666614/calvin-harris-tickets
 ## 3. 进行中事件表
 - Newport Beach Christmas Boat Parade | 最后进展 2026-11-16 | 12 月 16–20 日；12 月初可做开票/临近提醒
 - Disneyland 糖果手杖 | 最后进展 2026-11-28 | Trolley Treats 12/1、6、8、13、15、20、22、24 续售（12/25 是否有售两说）；核 Trolley Treats 价格
@@ -258,7 +263,7 @@
 - Uchi Newport Beach | 最后进展 2026-12-04 | 12/9 开业已获 OCBJ 确认，订位已开放；12/9 当天可提醒一次
 - Dana Point Boat Parade of Lights | 最后进展 2026-12-04 | 12/11–12/13 18:30；12/10–12/11 可做临近提醒，核 Dana Wharf 余票
 ## 4. 大型活动日历
-上次扫描：2026-12-04 节庆与文化
+上次扫描：2026-12-05 自然与天象
 旧金山农历新年大游行 | 2027-02-20 | San Francisco, CA | 节庆与文化 | 看台票经 Eventeny 发售（价格未公布） | 首报 | 活动 | https://chineseparade.com/
 里约嘉年华 | 2027-02-05–02-13（Special Group 02-07–02-09） | Rio de Janeiro，巴西 | 节庆与文化 | 官方 Ticketmaster Brasil 已开售，余票说法不一 | 首报 | 活动 | https://www.riotimesonline.com/rio-carnival-2027-dates-tickets-parade-schedule
 Albuquerque Balloon Fiesta 第 55 届 | 2027-10-02–10-10 | Albuquerque, NM | 节庆与文化 | 2027 票价与开票未公布（往年约 4 月） | 未报（6 个月以外） | — | https://www.balloonfiesta.com/
@@ -293,8 +298,8 @@ Mardi Gras 新奥尔良 | 2027-02-03–02-09（Fat Tuesday 2/9） | New Orleans,
 Golden Dragon Parade（LA 唐人街） | 2027-02-13 | Los Angeles, CA（本地） | 节庆与文化 | — | 首报 | 活动 | https://www.lachinesechamber.org/events/2027/golde-dragon-parade
 全国樱花节（DC，百年） | 2027-03-20–04-11（游行 4/10） | Washington, DC | 节庆与文化 | 游行看台票已开售 | 首报 | 活动 | https://nationalcherryblossomfestival.org/
 Quadrantids 象限仪座流星雨 | 2027-01-03（极大期 1/3 夜至 1/4 凌晨） | 加州沙漠或山区（美国） | 自然与天象 | — | 首报 | 活动 | https://spaceandtelescope.com/quadrantid-meteor-shower-2027/
-Yosemite Firefall（Horsetail Fall） | 待官宣，往年 2 月中下旬（2026 年 NPS 预计 2/10–2/26） | Yosemite, CA | 自然与天象 | — | 未报 | — | https://www.nps.gov/yose/learn/news/yosemite-national-park-prepares-for-2026-horsetail-fall-viewing.htm
-南加沙漠野花（Death Valley、Anza-Borrego，强厄尔尼诺预期） | 待官宣，往年 2 月下旬–4 月 | CA | 自然与天象 | — | 未报 | — | https://borregowildflowers.org/pages/blooming.html
+Yosemite Firefall（Horsetail Fall） | 待官宣，往年 2 月中下旬（NPS 尚未发布 2027 信息，非官方说法 2/10–2/25；2026 年无需预约） | Yosemite, CA | 自然与天象 | — | 未报 | — | https://www.nps.gov/yose/learn/news/yosemite-national-park-prepares-for-2026-horsetail-fall-viewing.htm
+南加沙漠野花（Death Valley、Anza-Borrego，强厄尔尼诺预期） | 待官宣，往年 2 月下旬–4 月（12/5 降雨累计：Death Valley 0.70"/2.0"、Anza-Borrego 1.08"/3.5"，尚无定论） | CA | 自然与天象 | — | 未报 | — | https://borregowildflowers.org/pages/blooming.html
 F1 日本大奖赛 | 2027-04-09–04-11 | 铃鹿，日本 | 赛车与大型体育赛事 | 已开票；周四票 12/20 11:00 JST | 首报、开票 | 活动、开票 | https://www.suzukacircuit.jp/eng/f1/
 札幌雪祭 | 2027-02-04–02-11 | 札幌，日本 | 海外的世界级活动 | — | 首报 | 活动 | https://japan-event.info/en/articles/sapporo-snow-festival-2027
 哈尔滨冰雪节 | 2027-01-05 开幕（主会场约 12/20 起） | 哈尔滨，中国 | 海外的世界级活动 | — | 首报 | 活动 | https://www.easytourchina.com/blog-v1448-harbin-ice-and-snow-festival-dates-activities-venues
