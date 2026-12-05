@@ -2,9 +2,9 @@
 
 ## 1. 本次运行
 
-- 运行时刻及检索截止：2026-12-04 10:10 UTC。
-- 实际覆盖窗口：2026-12-03 10:07 UTC 至 2026-12-04 10:07 UTC（常规）。
-- 空期项：案例复盘、社区热议、模型/API 方向无窗口内新内容；Anthropic 工程博客无新文；Copilot CLI 仅见已报的 1.0.118 系列。
+- 运行时刻及检索截止：2026-12-05 10:15 UTC。
+- 实际覆盖窗口：2026-12-04 10:07 UTC 至 2026-12-05 10:06 UTC（常规）。
+- 空期项：设计模式、Prompt/Context、模型/API、案例复盘、社区热议无窗口内新内容；Anthropic 工程博客无新文确认；Codex 仅 0.175.0 alpha 未报。
 
 ## 2. 已报条目清单（保留最近 14 天）
 
@@ -43,10 +43,12 @@
 - 2026-12-03 | 【单源】DEV 帖：先蒸馏结构化事实（约4.7K token）优于塞入37K原始历史 | https://dev.to/yzh317179958/context-engineering-for-ai-agents-distil-facts-first-k3l
 - 2026-12-03 | Claude Code v2.1.336：企业控制台下发 hooks/状态栏、plugin validate 对 bin/ 告警、重试看门狗环境变量 | https://x.com/ClaudeCodeLog/status/2128589424736731315
 - 2026-12-04 | Codex rust-v0.174.0：codex --cloud、Agent Command Center、推理摘要档位、exec 遵守审批 | https://github.com/openai/codex/releases/tag/rust-v0.174.0
+- 2026-12-05 | Claude Code v2.1.337：skill 后台运行、/plugin install git 地址、-p 在 auto 模式无法核查时退出码 1 | https://x.com/ClaudeCodeLog/status/2128938020690645469
+- 2026-12-05 | 【单源】Copilot CLI v1.0.118：工具调用折叠、COPILOTALLOWPROCESSSPAWN=0、/loop 自然语言调度 | https://agihunt.info/en/p/1a2319d501d90223d895bde1f50
 
 ## 3. 进行中事件表
 
-- 事件：Claude Code `.claude/settings.local.json` 内置敏感信息擦除（secret scrubbing）与安全默认保护落地；最后进展日期：2026-11-09（Apiiro 披露「Yes, and don't ask again」将含密钥的明文命令写入 `.claude/settings.local.json` 并在逾 1,100 个公开仓库泄露后，Claude Code 负责人 Boris Cherny 在 HN 回应称正原型验证内置 secret scrubbing 与自动防泄漏机制）；下一步关注点：Claude Code 后续版本（v2.1.323、v2.1.325 摘要均未见此项，v2.1.326 亦未见，v2.1.327–v2.1.332 亦未见（v2.1.332 于 11-24 发布仍无此项；11-27、11-28 检索仍无 v2.1.333），v2.1.333、v2.1.334（12-01）均无此项，v2.1.335、v2.1.336（12-03）摘要亦未见，看 v2.1.337+）变更日志何时上线 `.claude/settings.local.json` 写入前的密钥自动脱敏/拦截及仓库级 `.gitignore` 保护改进。
-- 事件：Claude Code 彻底移除模型上下文中的用户账号邮箱后续版本落地；最后进展日期：2026-11-09（v2.1.319–v2.1.329 均 进一步加固权限与 MCP OAuth 令牌安全，但尚未在变更日志中宣告将登录邮箱彻底移出模型系统上下文）；下一步关注点：Claude Code 后续版本变更日志（v2.1.334 仅加强邮箱作客户端标识的校验、未见彻底剥离，v2.1.335、v2.1.336（12-03）摘要亦未见，看 v2.1.337+）是否兑现从系统上下文中彻底剥离用户邮箱，以及 `@author` 等场景的替代方案。
-- 事件：OpenAI 收购 Pierre 后的 Code Storage 与 Codex 集成及 Pando 开源/上游回馈进展；最后进展日期：2026-11-04（OpenAI 披露内部 Git 后端 Pando 并宣布收购 Pierre，计划将 Pierre 的分布式机器导向 Git 存储层 Code Storage 深度整合进 Codex）；下一步关注点：Codex CLI（0.170.0–0.174.0 稳定版均未见 Pierre 集成，看 0.175+）及云端环境何时开放基于 Pierre Code Storage 的多 Agent 并行分支与内联审查功能，以及 Pando 相关补丁是否回馈上游 Git。
+- 事件：Claude Code `.claude/settings.local.json` 内置敏感信息擦除（secret scrubbing）与安全默认保护落地；最后进展日期：2026-11-09（Apiiro 披露「Yes, and don't ask again」将含密钥的明文命令写入 `.claude/settings.local.json` 并在逾 1,100 个公开仓库泄露后，Claude Code 负责人 Boris Cherny 在 HN 回应称正原型验证内置 secret scrubbing 与自动防泄漏机制）；下一步关注点：Claude Code 后续版本（v2.1.323、v2.1.325 摘要均未见此项，v2.1.326 亦未见，v2.1.327–v2.1.332 亦未见（v2.1.332 于 11-24 发布仍无此项；11-27、11-28 检索仍无 v2.1.333），v2.1.333、v2.1.334（12-01）均无此项，v2.1.335、v2.1.336（12-03）、v2.1.337（12-04）摘要亦未见，看 v2.1.338+）变更日志何时上线 `.claude/settings.local.json` 写入前的密钥自动脱敏/拦截及仓库级 `.gitignore` 保护改进。
+- 事件：Claude Code 彻底移除模型上下文中的用户账号邮箱后续版本落地；最后进展日期：2026-11-09（v2.1.319–v2.1.329 均 进一步加固权限与 MCP OAuth 令牌安全，但尚未在变更日志中宣告将登录邮箱彻底移出模型系统上下文）；下一步关注点：Claude Code 后续版本变更日志（v2.1.334 仅加强邮箱作客户端标识的校验、未见彻底剥离，v2.1.335、v2.1.336（12-03）、v2.1.337（12-04）摘要亦未见，看 v2.1.338+）是否兑现从系统上下文中彻底剥离用户邮箱，以及 `@author` 等场景的替代方案。
+- 事件：OpenAI 收购 Pierre 后的 Code Storage 与 Codex 集成及 Pando 开源/上游回馈进展；最后进展日期：2026-11-04（OpenAI 披露内部 Git 后端 Pando 并宣布收购 Pierre，计划将 Pierre 的分布式机器导向 Git 存储层 Code Storage 深度整合进 Codex）；下一步关注点：Codex CLI（0.170.0–0.174.0 稳定版均未见 Pierre 集成，0.175 仍为 alpha，看 0.175 稳定版）及云端环境何时开放基于 Pierre Code Storage 的多 Agent 并行分支与内联审查功能，以及 Pando 相关补丁是否回馈上游 Git。
 - 事件：OpenAI Agent Builder/Evals/v1 prompts API 11-30 下线（多源二手确认，未核官方页）；最后进展日期：2026-11-30（已于 11-30 下线，ChatKit 后端需自建，导出需重新验证）；下一步关注点：核对 OpenAI 官方 deprecation 页，及下线后迁移踩坑反馈；若 12-07 前无新进展则移出。
