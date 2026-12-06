@@ -1,7 +1,7 @@
 ## 1. 本次运行
 
-- 运行时刻及检索截止：2026-12-05 10:45 UTC。
-- 实际覆盖窗口：2026-12-04 10:55 UTC 至 2026-12-05 10:40 UTC（常规）。
+- 运行时刻及检索截止：2026-12-06 10:45 UTC。
+- 实际覆盖窗口：2026-12-05 10:45 UTC 至 2026-12-06 10:45 UTC（常规）。
 - 六方向及热点兜底已检索（研究与技术、商业与资本本期窗口内无可信新增）。
 
 ## 2. 已报条目清单
@@ -122,6 +122,10 @@
 - 2026-12-05 | 盖茨公开信敦促国会推进 AI 立法 | https://axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation
 - 2026-12-05 | 【传闻】【单源】OpenAI 洽谈在 SB Energy 部署 300MW Jalapeño 芯片 | https://finance.yahoo.com/technology/ai/articles/openai-reportedly-talks-deploy-300-111420902.html
 - 2026-12-05 | 【传闻】【单源】Meta 接近租用 Crux AI 375MW TPU 算力 | https://semiengineering.com/chip-industry-week-in-review-166/
+- 2026-12-06 | 阿里开源 Qwen4-35B-A3B（1M 上下文，Apache-2.0） | https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/
+- 2026-12-06 | 【单源】Mistral 云上线智谱 GLM-5.4 | https://aienews.org/digest/2026-12-05/
+- 2026-12-06 | 【单源】SemiAnalysis：11 月 B300/GB300 租价环比降约 10% | https://investing.com/news/stock-market-news/musk-says-large-ai-chip-rental-prices-are-rising-as-smallcluster-rates-fall-5069000
+- 2026-12-06 | 【续报】黄仁勋众议院闭门听证"不记得"138 次；下周出席情报委员会 | https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html
 
 ## 3. 进行中事件表
 
