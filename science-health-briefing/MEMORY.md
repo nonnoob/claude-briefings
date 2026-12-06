@@ -1,4 +1,6 @@
 ## 1. 本次运行
+- 运行时刻及检索截止：2026-12-06 10:55 UTC；实际覆盖窗口：2026-12-05 10:55 UTC 至 2026-12-06 10:55 UTC（常规）；本期收 4 条。NROL-132 已核实成功。
+- 前次运行：2026-12-05 10:55 UTC。
 - 运行时刻及检索截止：2026-12-05 10:55 UTC；实际覆盖窗口：2026-12-04 10:56 UTC 至 2026-12-05 10:55 UTC（常规）；本期收 5 条。
 - 上次运行（供参考）：2026-12-04 10:56 UTC，收 5 条。
 - 待核：NROL-132 发射结果；埃博拉 WHO/CDC 最新口径；参议院拨款与 12/11 截止；kudzu 提取物 UCSF 试验（12/5，下期核）。
@@ -88,6 +90,11 @@
 2026-12-05 | 猎鹰 9 号 12/4 发射 MDA CHORUS 成功 | https://space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video
 2026-12-05 | BMJ RCT：结构化运动使房颤负担降 45%（单源）| https://www.archyde.com/rct-structured-exercise-cuts-atrial-fibrillation-burden-by-45-researchers-say/
 
+2026-12-06 | FDA 批准 SYBDENSI/FIDONCY（Prolia/Xgeva 生物类似药）（单源）| https://theintelligent.us/health/2026/fda-approves-biosimilar-versions-prolia-and-xgeva-osteoporosis-and-cancer-care
+2026-12-06 | WHO 12/4 通报刚果（金）埃博拉自 11/20 新增 937 确诊、531 死亡，最大规模 | https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632
+2026-12-06 | NRO 确认 NROL-132 12/5 发射成功，助推器第 21 飞回收 | https://www.nro.gov/news-media-featured-stories/news-media-press-releases/Archived-Press-Releases/Press-Release-Article/Article/4669566/nro-successfully-launches-16th-proliferated-architecture-mission-with-nrol-132/
+2026-12-06 | Nature：直立人生活于华南热带森林（发布时间未确认）| https://www.sciencedaily.com/releases/2026/12/261201200721.htm
+
 ## 3. 进行中事件表
 - 事件：加州与美西 2026–2027 流感季反常提前暴发（甲型 H1N1 D.3.1.1 亚支 G155E 突变株驱动加州流感阳性率飙升，Bloom 实验室证实该突变显著逃避青少年与年轻成人既有中和抗体）｜最后进展：2026-11-17（加州约 120 例死亡，南加首例儿童死亡）｜下一步关注点：CDPH 与洛杉矶县公共卫生局 11 月中下旬急诊就诊率、住院率与死亡人数变化，以及 CDC 对当季流感疫苗针对 G155E 突变株真实世界保护效力（VE）的评估数据。
 - 事件：美国麻疹疫情与消除状态风险（CDC 截至 11/5 累计确诊升至 5182 例、43 起暴发，连续 13 周三位数增长，美国面临丧失 2000 年以来麻疹消除地位风险）｜最后进展：2026-11-17（PAHO 已正式宣布美国丧失消除地位；CDC 累计 5,412 例）｜下一步关注点：美国恢复消除地位的路径与 CDC/HHS 后续举措、CDC 下一期周报病例与死亡数（死亡数各方 6 与 10 不一）、肯塔基疫情增长。
@@ -112,3 +119,5 @@
 - 补充7：2026-12-04 埃博拉 ECDC 12,484 例/6,162 死亡（12/1）；CDC 麻疹 12/4 更新未检到；MDA CHORUS 12/4 发射结果待核；NROL-132 结果待核；12/11 拨款截止；12/14–18 佛州 DOAH 听证。
 
 - 补充8：2026-12-05 麻疹 CDC 6,943 例/12 死亡（12/3）；MDA CHORUS 已发射；NROL-132 结果仍待核；埃博拉最新仍 ECDC 12/1 口径；12/11 拨款截止；12/14–18 佛州 DOAH 听证。
+
+- 补充9：2026-12-06 埃博拉 WHO DON 12/4 口径（11/20 后 +937）；NROL-132 已闭合；12/11 拨款截止（多半再续 CR）；12/14–18 佛州 DOAH 听证；kudzu UCSF 试验待核。
