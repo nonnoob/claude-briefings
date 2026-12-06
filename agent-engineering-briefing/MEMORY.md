@@ -2,9 +2,9 @@
 
 ## 1. 本次运行
 
-- 运行时刻及检索截止：2026-12-05 10:15 UTC。
-- 实际覆盖窗口：2026-12-04 10:07 UTC 至 2026-12-05 10:06 UTC（常规）。
-- 空期项：设计模式、Prompt/Context、模型/API、案例复盘、社区热议无窗口内新内容；Anthropic 工程博客无新文确认；Codex 仅 0.175.0 alpha 未报。
+- 运行时刻及检索截止：2026-12-06 10:10 UTC。
+- 实际覆盖窗口：2026-12-05 10:15 UTC 至 2026-12-06 10:06 UTC（常规）。
+- 空期项：设计模式、Prompt/Context、模型/API、案例复盘、社区热议无窗口内新内容；Claude Code 仍止于 v2.1.337（12-04）；Codex 0.175 仍为 alpha；Copilot CLI v1.0.119–1.0.122-1（12-02～12-04）发布于窗口前未收。
 
 ## 2. 已报条目清单（保留最近 14 天）
 
@@ -45,6 +45,7 @@
 - 2026-12-04 | Codex rust-v0.174.0：codex --cloud、Agent Command Center、推理摘要档位、exec 遵守审批 | https://github.com/openai/codex/releases/tag/rust-v0.174.0
 - 2026-12-05 | Claude Code v2.1.337：skill 后台运行、/plugin install git 地址、-p 在 auto 模式无法核查时退出码 1 | https://x.com/ClaudeCodeLog/status/2128938020690645469
 - 2026-12-05 | 【单源】Copilot CLI v1.0.118：工具调用折叠、COPILOTALLOWPROCESSSPAWN=0、/loop 自然语言调度 | https://agihunt.info/en/p/1a2319d501d90223d895bde1f50
+- 2026-12-05 | Simon Willison 发布 Datasette Agent 视频介绍（SQLite 数据分析 agent + Charts 注释） | https://simonwillison.net/2026/Dec/5/datasette-agent/
 
 ## 3. 进行中事件表
 
