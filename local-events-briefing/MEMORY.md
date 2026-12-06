@@ -1,7 +1,7 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-12-05 11:30 PST（America/Los_Angeles）；本次扫描大型活动日历"自然与天象"类别（检索 3 组：2027 上半年流星雨与日月食、加州野花大年预测、Yosemite Firefall 2027；无符合标准的新登记）。
-- 实际覆盖窗口：2026-12-04 17:05 PST 至 2026-12-05 11:30 PST（常规）。
-- 日历：本次未新建日程（无新的已确认开票时刻或首报活动）。
+- 运行时刻及检索截止：2026-12-05 17:04 PST（America/Los_Angeles）；本次扫描大型活动日历"海外的世界级活动"类别（检索：哈尔滨冰雪节、欧洲 5–6 月音乐节、日本节庆与樱花、Glastonbury、Tomorrowland；新登记 Tomorrowland、Glastonbury）。本地方向窗口仅 5.5 小时，今明活动均已报过。
+- 实际覆盖窗口：2026-12-05 11:30 PST 至 2026-12-05 17:04 PST（常规）。
+- 日历：新建 Tomorrowland 2027 活动日程（Weekend 1）。
 ## 2. 已报条目清单
 
 2026-11-14 | Anaheim Ducks vs. Calgary Flames 11/15 17:00，Honda Center Anaheim（单源）| https://www.tickpick.com/buy-anaheim-ducks-vs-calgary-flames-tickets-honda-center-11-15-26-5pm/8139280/
@@ -247,6 +247,9 @@
 2026-12-05 | Disney On Ice Jump In! 12/11–12/14 Honda Center Anaheim | https://www.ocvibe.com/hondacenter/events/disney-on-ice-2026--1qs9UjMujaHab3FqldA6Hg
 2026-12-05 | Deftones 2027-05-18/19 Hollywood Bowl | https://www.livenation.com/event/vvG1iZ_pEnMg6y/deftones-north-american-tour-2027
 2026-12-05 | Calvin Harris Kia Forum 2027-05-27–30 Inglewood | https://www.axs.com/events/1666614/calvin-harris-tickets
+2026-12-05 | Tomorrowland 2027 7/16–7/18、7/23–7/25 Boom 比利时，预注册 12/2 开放 | https://djmag.com/news/tomorrowland-2027-dates-and-ticket-details-announced
+2026-12-05 | UFC 335 12/12 T-Mobile Arena 7 天节点提醒（续报）| https://www.axs.com/events/1583428/ufc-335-tickets
+
 ## 3. 进行中事件表
 - Newport Beach Christmas Boat Parade | 最后进展 2026-11-16 | 12 月 16–20 日；12 月初可做开票/临近提醒
 - Disneyland 糖果手杖 | 最后进展 2026-11-28 | Trolley Treats 12/1、6、8、13、15、20、22、24 续售（12/25 是否有售两说）；核 Trolley Treats 价格
@@ -263,7 +266,7 @@
 - Uchi Newport Beach | 最后进展 2026-12-04 | 12/9 开业已获 OCBJ 确认，订位已开放；12/9 当天可提醒一次
 - Dana Point Boat Parade of Lights | 最后进展 2026-12-04 | 12/11–12/13 18:30；12/10–12/11 可做临近提醒，核 Dana Wharf 余票
 ## 4. 大型活动日历
-上次扫描：2026-12-05 自然与天象
+上次扫描：2026-12-05 海外的世界级活动
 旧金山农历新年大游行 | 2027-02-20 | San Francisco, CA | 节庆与文化 | 看台票经 Eventeny 发售（价格未公布） | 首报 | 活动 | https://chineseparade.com/
 里约嘉年华 | 2027-02-05–02-13（Special Group 02-07–02-09） | Rio de Janeiro，巴西 | 节庆与文化 | 官方 Ticketmaster Brasil 已开售，余票说法不一 | 首报 | 活动 | https://www.riotimesonline.com/rio-carnival-2027-dates-tickets-parade-schedule
 Albuquerque Balloon Fiesta 第 55 届 | 2027-10-02–10-10 | Albuquerque, NM | 节庆与文化 | 2027 票价与开票未公布（往年约 4 月） | 未报（6 个月以外） | — | https://www.balloonfiesta.com/
@@ -272,7 +275,7 @@ Innings Festival | 2027-02-26–02-28 | Tempe, AZ | 音乐节与驻唱 | 已开�
 Ultra Music Festival | 2027-03-26–03-28 | Miami, FL | 音乐节与驻唱 | 已开票 | 首报、开票 | 活动 | https://www.ultramusicfestival.com/
 Geminids 双子座流星雨 | 2026-12-13（极大期 12/13–12/14） | 加州沙漠或山区（美国） | 自然与天象 | — | 首报、30天 | 活动 | https://www.telescopeadvisor.com/geminids-2026-guide/
 NBA All-Star 2027 | 2027-02-19–02-21 | Phoenix, AZ | 赛车与大型体育赛事 | 球迷活动已开票 | 首报 | 活动 | https://www.nba.com/news/2027-nba-all-star-tickets-sale
-UFC 335（Oliveira vs Lopes） | 2026-12-12 | Las Vegas, NV | 赛车与大型体育赛事 | 官方未核实，转售约 $80 起 | 首报 | 活动 | https://www.ufc.com/event/ufc-335
+UFC 335（Oliveira vs Lopes） | 2026-12-12 | Las Vegas, NV | 赛车与大型体育赛事 | AXS 已开售，转售约 $272 起 | 首报、7天 | 活动 | https://www.ufc.com/event/ufc-335
 Super Bowl LXI | 2027-02-14 | Inglewood, CA（本地） | 赛车与大型体育赛事 | 官方未公布，仅转售 | 首报 | 活动 | https://seatgeek.com/super-bowl-tickets/2-14-2027-inglewood-california-sofi-stadium/nfl/18067463
 BNP Paribas Open | 2027-02-28 至 2027-03-14 | Indian Wells, CA | 赛车与大型体育赛事 | 已开票（官方状态两说） | 首报、开票 | 活动 | https://bnpparibasopen.com/
 Coachella Weekend 1/2 | 2027-04-09–04-11、2027-04-16–04-18 | Indio, CA | 音乐节与驻唱 | 已开票 | 首报、开票 | 活动 | https://consequence.net/2026/11/coachella-2027-how-to-buy-tickets/
@@ -303,4 +306,6 @@ Yosemite Firefall（Horsetail Fall） | 待官宣，往年 2 月中下旬（NPS 
 F1 日本大奖赛 | 2027-04-09–04-11 | 铃鹿，日本 | 赛车与大型体育赛事 | 已开票；周四票 12/20 11:00 JST | 首报、开票 | 活动、开票 | https://www.suzukacircuit.jp/eng/f1/
 札幌雪祭 | 2027-02-04–02-11 | 札幌，日本 | 海外的世界级活动 | — | 首报 | 活动 | https://japan-event.info/en/articles/sapporo-snow-festival-2027
 哈尔滨冰雪节 | 2027-01-05 开幕（主会场约 12/20 起） | 哈尔滨，中国 | 海外的世界级活动 | — | 首报 | 活动 | https://www.easytourchina.com/blog-v1448-harbin-ice-and-snow-festival-dates-activities-venues
+Tomorrowland | 2027-07-16–07-18、07-23–07-25 | Boom，比利时 | 海外的世界级活动 | 预注册 12/2 已开；售票两说（2/6 或 2/13，17:00 CET） | 首报、开票 | 活动 | https://belgium.tomorrowland.com/
+Glastonbury 2027 | 2027-06-23–06-27 | Worthy Farm, Pilton，英国 | 海外的世界级活动 | 主售 2026-10 已售完，官方转售 2027 年 4 月（日期待定） | 未报（主售已结束，4 月转售前再提醒） | — | https://glastonbury.seetickets.com/
 - 备注：2027-08-02 日全食（北非、直布罗陀、埃及）超出读者可达范围，未登记。
