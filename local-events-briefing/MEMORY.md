@@ -1,7 +1,7 @@
 ## 1. 本次运行
-- 运行时刻及检索截止：2026-12-05 17:04 PST（America/Los_Angeles）；本次扫描大型活动日历"海外的世界级活动"类别（检索：哈尔滨冰雪节、欧洲 5–6 月音乐节、日本节庆与樱花、Glastonbury、Tomorrowland；新登记 Tomorrowland、Glastonbury）。本地方向窗口仅 5.5 小时，今明活动均已报过。
-- 实际覆盖窗口：2026-12-05 11:30 PST 至 2026-12-05 17:04 PST（常规）。
-- 日历：新建 Tomorrowland 2027 活动日程（Weekend 1）。
+- 运行时刻及检索截止：2026-12-06 11:04 PST（America/Los_Angeles）；本次扫描大型活动日历"赛车与大型体育赛事"类别（检索：2027 大型体育赛事、F1 2027 日历、Indy 500、Kentucky Derby；新登记 Indy 500、Kentucky Derby、F1 美国站 Austin）。
+- 实际覆盖窗口：2026-12-05 17:04 PST 至 2026-12-06 11:04 PST（常规）。
+- 日历：新建 Indy 500、Kentucky Derby 活动日程。
 ## 2. 已报条目清单
 
 2026-11-14 | Anaheim Ducks vs. Calgary Flames 11/15 17:00，Honda Center Anaheim（单源）| https://www.tickpick.com/buy-anaheim-ducks-vs-calgary-flames-tickets-honda-center-11-15-26-5pm/8139280/
@@ -249,24 +249,26 @@
 2026-12-05 | Calvin Harris Kia Forum 2027-05-27–30 Inglewood | https://www.axs.com/events/1666614/calvin-harris-tickets
 2026-12-05 | Tomorrowland 2027 7/16–7/18、7/23–7/25 Boom 比利时，预注册 12/2 开放 | https://djmag.com/news/tomorrowland-2027-dates-and-ticket-details-announced
 2026-12-05 | UFC 335 12/12 T-Mobile Arena 7 天节点提醒（续报）| https://www.axs.com/events/1583428/ufc-335-tickets
+2026-12-06 | Orange Christmas Market 与树灯 12/6 当日提醒，市集 10:00–19:00、点灯 17:15–19:00（续报）| https://www.stayorangecounty.com/post/orange-december-guide-old-towne-hilbert-grinch-tree-lighting-2026
+2026-12-06 | Heritage Hill 第 40 届 Candlelight Walk 12/4–12/6 17:00–21:00 Lake Forest，免费 | https://parks.oc.gov/news/holiday-magic-returns-oc-parks-heritage-hill-historical-park
+2026-12-06 | Kentucky Derby 2027-04-30/05-01 Louisville，已开票 | https://www.kentuckyderby.com/tickets/2027/
+2026-12-06 | Indianapolis 500 2027-05-30 Indianapolis，已开票，$5 服务费 1/4 前免 | https://www.wthr.com/article/sports/motor/indianapolis-500/tickets-for-2027-indianapolis-500-other-ims-events-now-on-sale-indycar/531-792083f7-d84c-43a6-9d31-0aca515e765e
 
 ## 3. 进行中事件表
 - Newport Beach Christmas Boat Parade | 最后进展 2026-11-16 | 12 月 16–20 日；12 月初可做开票/临近提醒
 - Disneyland 糖果手杖 | 最后进展 2026-11-28 | Trolley Treats 12/1、6、8、13、15、20、22、24 续售（12/25 是否有售两说）；核 Trolley Treats 价格
 - Chubby World 美食广场 Irvine | 最后进展 2026-11-25 | 核实实际开业日（OCBJ 称 11 月开业，Wisevoter 称 11/24 已开）
-- Orange Christmas Market 与树灯 | 最后进展 2026-12-04 | 12 月 6 日 Plaza Park Old Towne（点灯 17:15–19:00，市集 10:00–18:00/19:00 两说，免费）；12 月 6 日前后核官方时间
 - Bowers Xiaoze Xie 展 | 最后进展 2026-12-04 | 12/12–2027-04-25 开幕，12/12 13:30–15:00 作者对谈（Norma Kershaw Auditorium）；12/11 donor 之夜一说
 - Pacific Symphony Messiah 12/6 | 最后进展 2026-11-29 | 核官方票价
 - Eagles Sphere 3/26–27 | 最后进展 2026-12-01 | 12/9 艺人预售、12/11 10:00 PT 大众开票当天提醒一次（已建开票日程）
 - Elf The Musical Pantages | 最后进展 2026-11-29 | 12/1–12/13；核官方票价与 12/13 场次时间（18:30 或 13:00 两说）
-- Illuminate Irvine 12/5 | 最后进展 2026-12-04 | 12/5 15:00 开始已确认，结束时间官方未列（19:00 或 20:00 两说），已闭合于 12/5
 - Anaheim Nutcracker 树灯 12/6 | 最后进展 2026-11-29 | 核点灯位置（City Hall 或 Feldhaus Circle 两说）
 - The Broad 摄影新展厅 | 最后进展 2026-11-30 | 12/12 开放前核官方页面确认
 - Holidayz at the Park Irvine | 最后进展 2026-11-30 | 12/5 前核 cityofirvine.org 官方日期与时间
 - Uchi Newport Beach | 最后进展 2026-12-04 | 12/9 开业已获 OCBJ 确认，订位已开放；12/9 当天可提醒一次
 - Dana Point Boat Parade of Lights | 最后进展 2026-12-04 | 12/11–12/13 18:30；12/10–12/11 可做临近提醒，核 Dana Wharf 余票
 ## 4. 大型活动日历
-上次扫描：2026-12-05 海外的世界级活动
+上次扫描：2026-12-06 赛车与大型体育赛事
 旧金山农历新年大游行 | 2027-02-20 | San Francisco, CA | 节庆与文化 | 看台票经 Eventeny 发售（价格未公布） | 首报 | 活动 | https://chineseparade.com/
 里约嘉年华 | 2027-02-05–02-13（Special Group 02-07–02-09） | Rio de Janeiro，巴西 | 节庆与文化 | 官方 Ticketmaster Brasil 已开售，余票说法不一 | 首报 | 活动 | https://www.riotimesonline.com/rio-carnival-2027-dates-tickets-parade-schedule
 Albuquerque Balloon Fiesta 第 55 届 | 2027-10-02–10-10 | Albuquerque, NM | 节庆与文化 | 2027 票价与开票未公布（往年约 4 月） | 未报（6 个月以外） | — | https://www.balloonfiesta.com/
@@ -308,4 +310,7 @@ F1 日本大奖赛 | 2027-04-09–04-11 | 铃鹿，日本 | 赛车与大型体�
 哈尔滨冰雪节 | 2027-01-05 开幕（主会场约 12/20 起） | 哈尔滨，中国 | 海外的世界级活动 | — | 首报 | 活动 | https://www.easytourchina.com/blog-v1448-harbin-ice-and-snow-festival-dates-activities-venues
 Tomorrowland | 2027-07-16–07-18、07-23–07-25 | Boom，比利时 | 海外的世界级活动 | 预注册 12/2 已开；售票两说（2/6 或 2/13，17:00 CET） | 首报、开票 | 活动 | https://belgium.tomorrowland.com/
 Glastonbury 2027 | 2027-06-23–06-27 | Worthy Farm, Pilton，英国 | 海外的世界级活动 | 主售 2026-10 已售完，官方转售 2027 年 4 月（日期待定） | 未报（主售已结束，4 月转售前再提醒） | — | https://glastonbury.seetickets.com/
+Kentucky Derby | 2027-04-30（Oaks）、2027-05-01（Derby） | Louisville, KY | 赛车与大型体育赛事 | 已开票 | 首报、开票 | 活动 | https://www.kentuckyderby.com/tickets/2027/
+Indianapolis 500 | 2027-05-30 | Indianapolis, IN | 赛车与大型体育赛事 | 已开票；$5 服务费 2027-01-04 前免 | 首报、开票 | 活动 | https://www.indianapolismotorspeedway.com/events/indy500/buy-tickets/faqs
+F1 美国大奖赛 Austin | 2027-10-22–10-24 | Austin, TX | 赛车与大型体育赛事 | — | 未报（6 个月以外） | — | https://en.wikipedia.org/wiki/2027_Formula_One_World_Championship
 - 备注：2027-08-02 日全食（北非、直布罗陀、埃及）超出读者可达范围，未登记。
