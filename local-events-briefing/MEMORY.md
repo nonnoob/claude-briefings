@@ -1,4 +1,6 @@
 ## 1. 本次运行
+- 运行时刻及检索截止：2026-12-07 11:05 PST；本次扫描"面向公众的展会与粉丝盛会"类别（检索：2027 粉丝展/漫展、车展/航展、D23/BlizzCon/Art Basel、Anime Expo）；新登记 Detroit Auto Show、D23 Asia、New York International Auto Show。实际覆盖窗口：12-06 17:05–12-07 11:05 PST（常规）。日历：新建 Detroit Auto Show、D23 Asia 活动日程。
+- 上一次运行（保留）：
 - 运行时刻及检索截止：2026-12-06 17:05 PST（同日二次运行）；本次扫描"音乐节与驻唱"类别（检索：West Coast 2027 音乐节、Las Vegas 驻唱 2027、Outside Lands/Lollapalooza/Bonnaroo）；新登记 Brandy & Monica、Skyline Festival、Outside Lands。实际覆盖窗口：12-06 11:04–17:05 PST（常规）。日历：新建 Brandy & Monica、Skyline 活动日程。
 - 上一次运行（保留）：
 - 运行时刻及检索截止：2026-12-06 11:04 PST（America/Los_Angeles）；本次扫描大型活动日历"赛车与大型体育赛事"类别（检索：2027 大型体育赛事、F1 2027 日历、Indy 500、Kentucky Derby；新登记 Indy 500、Kentucky Derby、F1 美国站 Austin）。
@@ -260,6 +262,13 @@
 2026-12-06 | Gracie Abrams Kia Forum 12/14、18–20 Inglewood（单源）| https://www.axs.com/events/1474963/gracie-abrams-tickets
 2026-12-06 | Costa Mesa Snoopy House 12/11–12/18 17:30–20:30 City Hall（单源）| https://enjoyorangecounty.com/costa-mesa-snoopy-house/
 2026-12-06 | Brandy & Monica 拉斯维加斯驻唱 2027-05-29 起十场 Resorts World Theatre | https://www.axs.com/series/35484/brandy-monica-tickets
+2026-12-07 | Kamasi Washington 与 LA Phil 12/8 20:00 Walt Disney Concert Hall，$39 起 | https://www.laphil.com/events/instances/sv7wtcct/2026-12-08/kamasi-washington-29mjhmnq
+2026-12-07 | Canadian Brass 圣诞音乐会 12/8 20:00 Segerstrom Concert Hall Costa Mesa（单源）| https://bachtrack.com/22/291/view/446889
+2026-12-07 | KROQ Almost Acoustic Christmas 12/12 Kia Forum Inglewood（仅转售）| https://www.hollywoodreporter.com/music/music-news/kroq-2026-almost-acoustic-christmas-lineup-foo-fighters-1236735352/
+2026-12-07 | Balboa Island Holiday Home Walking Tour 12/13 11:00–16:00 Newport Beach，$50 | https://www.visitnewportbeach.com/events/balboa-island-holiday-home-walking-tour
+2026-12-07 | Detroit Auto Show 2027-01-16–01-24 Huntington Place，$23/$27 | https://detroitautoshow.com/public-show-tickets/
+2026-12-07 | D23 Asia 2027-06-25–27 新加坡，票务两说 | https://d23.com/events/d23asia
+2026-12-07 | Geminids 12/13 夜极大期 6 天提醒（续报）| https://www.telescopeadvisor.com/geminids-2026-guide/
 ## 3. 进行中事件表
 - Newport Beach Christmas Boat Parade | 最后进展 2026-11-16 | 12 月 16–20 日；12 月初可做开票/临近提醒
 - Disneyland 糖果手杖 | 最后进展 2026-11-28 | Trolley Treats 12/1、6、8、13、15、20、22、24 续售（12/25 是否有售两说）；核 Trolley Treats 价格
@@ -274,14 +283,14 @@
 - Uchi Newport Beach | 最后进展 2026-12-04 | 12/9 开业已获 OCBJ 确认，订位已开放；12/9 当天可提醒一次
 - Dana Point Boat Parade of Lights | 最后进展 2026-12-04 | 12/11–12/13 18:30；12/10–12/11 可做临近提醒，核 Dana Wharf 余票
 ## 4. 大型活动日历
-上次扫描：2026-12-06 音乐节与驻唱
+上次扫描：2026-12-07 面向公众的展会与粉丝盛会
 旧金山农历新年大游行 | 2027-02-20 | San Francisco, CA | 节庆与文化 | 看台票经 Eventeny 发售（价格未公布） | 首报 | 活动 | https://chineseparade.com/
 里约嘉年华 | 2027-02-05–02-13（Special Group 02-07–02-09） | Rio de Janeiro，巴西 | 节庆与文化 | 官方 Ticketmaster Brasil 已开售，余票说法不一 | 首报 | 活动 | https://www.riotimesonline.com/rio-carnival-2027-dates-tickets-parade-schedule
 Albuquerque Balloon Fiesta 第 55 届 | 2027-10-02–10-10 | Albuquerque, NM | 节庆与文化 | 2027 票价与开票未公布（往年约 4 月） | 未报（6 个月以外） | — | https://www.balloonfiesta.com/
 Barry Manilow Westgate 驻唱（新增十二场） | 2027-05-06–05-08 起，至 06-19 | Las Vegas, NV | 音乐节与驻唱 | 12/4 大众开票（钟点未知） | 首报、开票 | 活动 | https://news3lv.com/news/local/barry-manilow-2027-concert-dates-las-vegas-residency-westgate-resort-casino-music-entertainment
 Innings Festival | 2027-02-26–02-28 | Tempe, AZ | 音乐节与驻唱 | 已开票 | 首报、开票 | 活动 | https://www.inningsfestival.com/tickets
 Ultra Music Festival | 2027-03-26–03-28 | Miami, FL | 音乐节与驻唱 | 已开票 | 首报、开票 | 活动 | https://www.ultramusicfestival.com/
-Geminids 双子座流星雨 | 2026-12-13（极大期 12/13–12/14） | 加州沙漠或山区（美国） | 自然与天象 | — | 首报、30天 | 活动 | https://www.telescopeadvisor.com/geminids-2026-guide/
+Geminids 双子座流星雨 | 2026-12-13（极大期 12/13–12/14） | 加州沙漠或山区（美国） | 自然与天象 | — | 首报、30天、7天 | 活动 | https://www.telescopeadvisor.com/geminids-2026-guide/
 NBA All-Star 2027 | 2027-02-19–02-21 | Phoenix, AZ | 赛车与大型体育赛事 | 球迷活动已开票 | 首报 | 活动 | https://www.nba.com/news/2027-nba-all-star-tickets-sale
 UFC 335（Oliveira vs Lopes） | 2026-12-12 | Las Vegas, NV | 赛车与大型体育赛事 | AXS 已开售，转售约 $272 起 | 首报、7天 | 活动 | https://www.ufc.com/event/ufc-335
 Super Bowl LXI | 2027-02-14 | Inglewood, CA（本地） | 赛车与大型体育赛事 | 官方未公布，仅转售 | 首报 | 活动 | https://seatgeek.com/super-bowl-tickets/2-14-2027-inglewood-california-sofi-stadium/nfl/18067463
@@ -322,4 +331,8 @@ F1 美国大奖赛 Austin | 2027-10-22–10-24 | Austin, TX | 赛车与大型体
 Brandy & Monica Resorts World 驻唱 | 2027-05-29–07-17 十场 | Las Vegas, NV | 音乐节与驻唱 | 已开票（2026-11-20） | 首报、开票 | 活动 | https://www.axs.com/series/35484/brandy-monica-tickets
 Skyline Festival | 2027-02-27–02-28 | Los Angeles, CA（本地） | 音乐节与驻唱 | 已开票（12/4；$10 订金至 12/6） | 首报、开票 | 活动 | https://skylinefest.com/
 Outside Lands | 2027-08-06–08-08 | San Francisco, CA | 音乐节与驻唱 | Eager Beaver 已售罄，大众票待公布 | 未报（6 个月以外） | — | https://www.musicfestivalwizard.com/festivals/outside-lands-2027/
+Detroit Auto Show | 2027-01-16–01-24（公众日） | Detroit, MI | 面向公众的展会与粉丝盛会 | 已开票（$23 至 1/15，之后 $27） | 首报 | 活动 | https://detroitautoshow.com/public-show-tickets/
+D23 Asia | 2027-06-25–06-27 | 新加坡 | 面向公众的展会与粉丝盛会 | 两说（Klook 11/26 公开发售 / 官方页称售罄） | 首报 | 活动 | https://d23.com/events/d23asia
+New York International Auto Show | 2027-03-26–04-04 | New York, NY | 面向公众的展会与粉丝盛会 | 已开票（据检索摘要） | 未报 | — | https://www.autoshowny.com/
+- 备注：Anime Expo 2027 证件预计 2027 年初开售，价格未公布。
 - 备注：2027-08-02 日全食（北非、直布罗陀、埃及）超出读者可达范围，未登记。
