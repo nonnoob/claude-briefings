@@ -1,8 +1,9 @@
 ## 1. 本次运行
 
-- 本次运行时刻及检索截止：2026-12-06 10:10 UTC。
-- 上次运行：2026-12-05 10:10 UTC。
-- 覆盖窗口：2026-12-05 10:10 UTC 至 2026-12-06 10:10 UTC（常规）。
+- 本次运行时刻及检索截止：2026-12-07 10:10 UTC。
+- 上次运行：2026-12-06 10:10 UTC。
+- 覆盖窗口：2026-12-06 10:10 UTC 至 2026-12-07 10:10 UTC（常规）。
+- 本期未收录（12/7）：新品发布、科技公司、科技人物、投融资、开源、政策监管方向窗口内未检索到新的未报内容（特斯拉/SpaceX合并无新进展；Bending Spoons收购Airtable为8月旧闻）。下期可留意：12/8 Windows补丁星期二；12/9英伟达10-Q提交与博通财报；12/10华为伊斯坦布尔发布会；12/17卢特尼克作证；iOS 27.3正式版；Exchange CVE-2026-145693永久补丁。
 - 本期未收录（12/6）：系统更新、科技公司、投融资、安全、开源、政策监管方向窗口内未检索到新的未报内容（Cognition 30亿美元融资属AI公司，归AI简报）。下期可留意：12/8 Windows补丁星期二；12/9英伟达10-Q提交与博通财报；12/10华为伊斯坦布尔发布会；12/17卢特尼克作证；iOS 27.3正式版。
 - 本期未收录（12/5）：科技公司、科技人物、投融资、开源方向窗口内未检索到新的未报内容（特斯拉/SpaceX合并无新进展）。下期可留意：iOS 27.3正式版；12/8 Windows补丁星期二；12/9博通财报；12/10华为伊斯坦布尔发布会；12/17卢特尼克作证；Android 18 Beta 2（约两周后）。
 - 本期未收录（12/4）：谷歌/安卓、系统更新、科技公司、芯片、开源、政策监管方向窗口内未检索到新的未报内容。下期可留意：iOS 27.3正式版；12/8 Windows补丁星期二；12/9博通财报；12/10华为伊斯坦布尔发布会；12/17卢特尼克作证；特斯拉/SpaceX合并（目标圣诞前后）。
@@ -126,6 +127,12 @@
 - 2026-12-06 | 英伟达SEC文件确认推迟10-Q（12/9前提交）并承认高管层内控失效，股价跌约7.8% | https://www.business-standard.com/world-news/nvidia-delays-10-q-admits-management-failings-amid-mounting-scrutiny-126120600120_1.html
 - 2026-12-06 | 台积电亚利桑那第五期动工，宣布再增1000亿美元美国投资（总额2650亿美元） | https://www.usnews.com/news/top-news/articles/2026-12-04/trump-to-break-ground-on-tsmc-arizona-expansion-at-heart-of-us-chipmaking-push
 - 2026-12-06 | 黄仁勋众院闭门证词实录：记不清Megaspeed细节、承认芯片曾转运中国 | https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html
+- 2026-12-07 | 谷歌Gemini Tasks向约190个国家和地区免费开放，Android Auto将获Gemini收件箱管理（单源） | https://9to5google.com/
+- 2026-12-07 | 微软加快Edge后量子密码过渡（单源） | https://news.17173.com/content/12072026/073027130.shtml
+- 2026-12-07 | SK海力士被曝明年停产24GB LPDDR5X移动内存（传闻） | https://news.17173.com/content/12072026/073027130.shtml
+- 2026-12-07 | 英特尔启动120×120毫米AI芯片封装量产、完成三大HBM验证（单源） | https://k.sina.com.cn/article_7857201856_1d45362c001908wrtd.html
+- 2026-12-07 | 微软确认Exchange Server OWA零日CVE-2026-145693被在野利用，暂无永久补丁 | https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/
+- 2026-12-07 | Veeam VSPC漏洞CVE-2026-58072/58073被曝遭利用（单源） | https://zerohour.day/brief/2026-12-07
 
 ## 3. 进行中事件表
 
@@ -139,3 +146,4 @@
 8. 事件：欧盟对谷歌DMA执法与美国搜索反垄断上诉｜最后进展：欧委会持续评估谷歌针对8.9亿欧元罚单的搜索与Google Play整改方案；谷歌与美国司法部围绕美国搜索反垄断案在D.C.巡回上诉法院交叉上诉｜下一步关注：欧委会对谷歌DMA合规方案的最终裁定、D.C.巡回法院庭审排期
 9. 事件：FTC对OpenAI、Anthropic、METR的AI安全与消费者保护调查｜最后进展：10月中旬FTC向OpenAI、Anthropic与METR发出民事调查令（传票），要求提交自主智能体安全事故与营销材料｜下一步关注：各机构文件提交与高管听证时间表
 10. 事件：台积电美国扩产与马斯克Terafab合作讨论｜最后进展：2026-11-09，Terafab被曝向日本设备商通报2032年月产100万片晶圆目标（2028下半年启动初步量产），马斯克软化完全自主运营立场并重新探讨赋予台积电运营角色｜下一步关注：台积电或英特尔与Terafab是否签署正式代工或建厂运营协议
+11. 事件：Exchange Server零日CVE-2026-145693｜最后进展：2026-12-07，微软确认在野利用、仅有应急缓解、永久补丁无日期｜下一步关注：等微软发布Exchange SE安全更新、是否入CISA KEV
