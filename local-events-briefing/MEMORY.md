@@ -1,4 +1,6 @@
 ## 1. 本次运行
+- 运行时刻及检索截止：2026-12-06 17:05 PST（同日二次运行）；本次扫描"音乐节与驻唱"类别（检索：West Coast 2027 音乐节、Las Vegas 驻唱 2027、Outside Lands/Lollapalooza/Bonnaroo）；新登记 Brandy & Monica、Skyline Festival、Outside Lands。实际覆盖窗口：12-06 11:04–17:05 PST（常规）。日历：新建 Brandy & Monica、Skyline 活动日程。
+- 上一次运行（保留）：
 - 运行时刻及检索截止：2026-12-06 11:04 PST（America/Los_Angeles）；本次扫描大型活动日历"赛车与大型体育赛事"类别（检索：2027 大型体育赛事、F1 2027 日历、Indy 500、Kentucky Derby；新登记 Indy 500、Kentucky Derby、F1 美国站 Austin）。
 - 实际覆盖窗口：2026-12-05 17:04 PST 至 2026-12-06 11:04 PST（常规）。
 - 日历：新建 Indy 500、Kentucky Derby 活动日程。
@@ -254,6 +256,10 @@
 2026-12-06 | Kentucky Derby 2027-04-30/05-01 Louisville，已开票 | https://www.kentuckyderby.com/tickets/2027/
 2026-12-06 | Indianapolis 500 2027-05-30 Indianapolis，已开票，$5 服务费 1/4 前免 | https://www.wthr.com/article/sports/motor/indianapolis-500/tickets-for-2027-indianapolis-500-other-ims-events-now-on-sale-indycar/531-792083f7-d84c-43a6-9d31-0aca515e765e
 
+2026-12-06 | Skyline Festival 2027-02-27–28 Ace*Mission Los Angeles，订金通道 12/6 截止 | https://skylinefest.com/
+2026-12-06 | Gracie Abrams Kia Forum 12/14、18–20 Inglewood（单源）| https://www.axs.com/events/1474963/gracie-abrams-tickets
+2026-12-06 | Costa Mesa Snoopy House 12/11–12/18 17:30–20:30 City Hall（单源）| https://enjoyorangecounty.com/costa-mesa-snoopy-house/
+2026-12-06 | Brandy & Monica 拉斯维加斯驻唱 2027-05-29 起十场 Resorts World Theatre | https://www.axs.com/series/35484/brandy-monica-tickets
 ## 3. 进行中事件表
 - Newport Beach Christmas Boat Parade | 最后进展 2026-11-16 | 12 月 16–20 日；12 月初可做开票/临近提醒
 - Disneyland 糖果手杖 | 最后进展 2026-11-28 | Trolley Treats 12/1、6、8、13、15、20、22、24 续售（12/25 是否有售两说）；核 Trolley Treats 价格
@@ -268,7 +274,7 @@
 - Uchi Newport Beach | 最后进展 2026-12-04 | 12/9 开业已获 OCBJ 确认，订位已开放；12/9 当天可提醒一次
 - Dana Point Boat Parade of Lights | 最后进展 2026-12-04 | 12/11–12/13 18:30；12/10–12/11 可做临近提醒，核 Dana Wharf 余票
 ## 4. 大型活动日历
-上次扫描：2026-12-06 赛车与大型体育赛事
+上次扫描：2026-12-06 音乐节与驻唱
 旧金山农历新年大游行 | 2027-02-20 | San Francisco, CA | 节庆与文化 | 看台票经 Eventeny 发售（价格未公布） | 首报 | 活动 | https://chineseparade.com/
 里约嘉年华 | 2027-02-05–02-13（Special Group 02-07–02-09） | Rio de Janeiro，巴西 | 节庆与文化 | 官方 Ticketmaster Brasil 已开售，余票说法不一 | 首报 | 活动 | https://www.riotimesonline.com/rio-carnival-2027-dates-tickets-parade-schedule
 Albuquerque Balloon Fiesta 第 55 届 | 2027-10-02–10-10 | Albuquerque, NM | 节庆与文化 | 2027 票价与开票未公布（往年约 4 月） | 未报（6 个月以外） | — | https://www.balloonfiesta.com/
@@ -313,4 +319,7 @@ Glastonbury 2027 | 2027-06-23–06-27 | Worthy Farm, Pilton，英国 | 海外的
 Kentucky Derby | 2027-04-30（Oaks）、2027-05-01（Derby） | Louisville, KY | 赛车与大型体育赛事 | 已开票 | 首报、开票 | 活动 | https://www.kentuckyderby.com/tickets/2027/
 Indianapolis 500 | 2027-05-30 | Indianapolis, IN | 赛车与大型体育赛事 | 已开票；$5 服务费 2027-01-04 前免 | 首报、开票 | 活动 | https://www.indianapolismotorspeedway.com/events/indy500/buy-tickets/faqs
 F1 美国大奖赛 Austin | 2027-10-22–10-24 | Austin, TX | 赛车与大型体育赛事 | — | 未报（6 个月以外） | — | https://en.wikipedia.org/wiki/2027_Formula_One_World_Championship
+Brandy & Monica Resorts World 驻唱 | 2027-05-29–07-17 十场 | Las Vegas, NV | 音乐节与驻唱 | 已开票（2026-11-20） | 首报、开票 | 活动 | https://www.axs.com/series/35484/brandy-monica-tickets
+Skyline Festival | 2027-02-27–02-28 | Los Angeles, CA（本地） | 音乐节与驻唱 | 已开票（12/4；$10 订金至 12/6） | 首报、开票 | 活动 | https://skylinefest.com/
+Outside Lands | 2027-08-06–08-08 | San Francisco, CA | 音乐节与驻唱 | Eager Beaver 已售罄，大众票待公布 | 未报（6 个月以外） | — | https://www.musicfestivalwizard.com/festivals/outside-lands-2027/
 - 备注：2027-08-02 日全食（北非、直布罗陀、埃及）超出读者可达范围，未登记。
