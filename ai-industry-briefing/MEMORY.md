@@ -1,7 +1,7 @@
 ## 1. 本次运行
 
-- 运行时刻及检索截止：2026-12-06 10:45 UTC。
-- 实际覆盖窗口：2026-12-05 10:45 UTC 至 2026-12-06 10:45 UTC（常规）。
+- 运行时刻及检索截止：2026-12-07 10:45 UTC。
+- 实际覆盖窗口：2026-12-06 10:45 UTC 至 2026-12-07 10:45 UTC（常规）。
 - 六方向及热点兜底已检索（研究与技术、商业与资本本期窗口内无可信新增）。
 
 ## 2. 已报条目清单
@@ -126,6 +126,12 @@
 - 2026-12-06 | 【单源】Mistral 云上线智谱 GLM-5.4 | https://aienews.org/digest/2026-12-05/
 - 2026-12-06 | 【单源】SemiAnalysis：11 月 B300/GB300 租价环比降约 10% | https://investing.com/news/stock-market-news/musk-says-large-ai-chip-rental-prices-are-rising-as-smallcluster-rates-fall-5069000
 - 2026-12-06 | 【续报】黄仁勋众议院闭门听证"不记得"138 次；下周出席情报委员会 | https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html
+- 2026-12-07 | 【单源】MiniMax M4 上线（API，开放权重待发） | https://betanews.com/article/minimax-m4-model-api-launch/
+- 2026-12-07 | 【续报】英伟达延迟提交 10-Q、承认内控重大缺陷、董事会调查黄仁勋相关事项，股价 -7.81% | https://en.sedaily.com/world/2026/12/06/nvidia-admits-material-weakness-says-whistleblower-reports
+- 2026-12-07 | 【续报】路透：银行收紧亚洲 AI 数据中心融资审查 | https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782
+- 2026-12-07 | 英伟达发布 Kyber Galaxy 轨道数据中心系统（SpaceX 2027） | https://www.techradar.com/pro/nvidia-reveals-an-all-new-space-data-center-ai-system-launching-with-spacex
+- 2026-12-07 | 【续报】OpenAI/Anthropic 联合声明：密码学弱点无即时威胁，后量子迁移提前至 2027H1 | https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems
+- 2026-12-07 | 【传闻】【单源】Claude Sonnet/Opus 5.6、Gemini 4 Krypton | https://www.kucoin.com/news/flash/december-ai-model-race-anthropic-google-xai-deepseek-openai-and-zhipu-to-launch-new-models
 
 ## 3. 进行中事件表
 
@@ -150,3 +156,5 @@
 - 事件：国会 AI 安全立法（SAFE AI Act 讨论稿、MONITOR Act；白宫 2027 年 2 月建议） | 最后进展日期：2026-12-02 | 下一步关注点：Anthropic/OpenAI 对法案表态；法案正式提交
 - 事件：OpenAI–SB Energy Jalapeño 300MW 与 Meta–Crux TPU 租用（传闻） | 最后进展日期：2026-12-05 | 下一步关注点：双方官宣签约及融资条款；Meta/Crux 官宣
 - 事件：Semafor 称英伟达董事曾促黄仁勋辞职 | 最后进展日期：2026-12-05 | 下一步关注点：英伟达董事会回应；第二信源证实
+- 事件：英伟达延迟 10-Q 与内控重大缺陷（董事会调查黄仁勋/Alice Huang/Puri） | 最后进展日期：2026-12-04 | 下一步关注点：12/9 前是否提交 10-Q；董事会调查结论；12/17 卢特尼克作证
+- 事件：MiniMax M4 开放权重与 Claude/Gemini 5.6 系列传闻 | 最后进展日期：2026-12-07 | 下一步关注点：M4 权重与许可上线；Anthropic/Google 官宣
