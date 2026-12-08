@@ -1,47 +1,11 @@
 ## 1. 本次运行
 
-- 运行时刻及检索截止：2026-12-07 10:45 UTC。
-- 实际覆盖窗口：2026-12-06 10:45 UTC 至 2026-12-07 10:45 UTC（常规）。
-- 六方向及热点兜底已检索（研究与技术、商业与资本本期窗口内无可信新增）。
+- 运行时刻及检索截止：2026-12-08 10:45 UTC。
+- 实际覆盖窗口：2026-12-07 10:45 UTC 至 2026-12-08 10:45 UTC（常规）。
+- 六方向及热点兜底已检索（模型与产品、传闻与前瞻本期窗口内无可信新增）。
 
 ## 2. 已报条目清单
 
-- 2026-11-18 | OpenAI 发布 GPT-6.2 Astra 与 Sol（Astra API 降价 20%） | https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531
-- 2026-11-18 | 微软 Ignite 发布 7 款 MAI 模型（MAI Code 2 等，主打低价） | https://microsoft.ai/news/microsoft-ignite-2026/
-- 2026-11-18 | 【续报】英伟达董事会宣布不让黄仁勋复任 CEO（11/12 辞任，Kress 临时 CEO），传 SEC 调查（单源） | https://www.axios.com/2026/11/17/nvidia-earnings-jensen-huang-colette-kress
-- 2026-11-18 | 【续报】Anthropic IPO 订单近 7 倍超额认购，WSJ 称或定价高于 80 美元 | https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html
-- 2026-11-18 | Genesis AI 融资 5 亿美元（估值 35 亿）；Agile Robots F 轮 5 亿美元（估值 85 亿） | https://www.bloomberg.com/news/articles/2026-11-17/nvidia-backed-genesis-ai-raises-funds-at-3-5-billion-valuation
-- 2026-11-18 | 英伟达 FY27 Q3 营收 1158 亿美元（+103%），Q4 指引 1300 亿美元 | https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html
-- 2026-11-18 | 美国商务部新规：东南亚等地数据中心购买先进 AI 芯片须特别许可 | https://www.nbcnews.com/tech/tech-news/us-closes-loophole-let-chinese-companies-use-top-ai-chips-rcna609634
-- 2026-11-18 | 【续报】中美深圳会晤前夕 AI 事故热线与对话议程 | https://www.voanews.com/a/trump-xi-talks-to-test-progress-on-trade-si-and-strategic-stability-20261113/8223457.html
-- 2026-11-18 | 【传闻】【单源】Gemini 4“Neon”现身网页代码 | https://pasqualepillitteri.it/en/news/34252/gemini-4-neon-leak-flash-lite-ultra-lite-plan
-- 2026-11-19 | 【续报】Google 正式发布 Gemini 4 Neon（3/15 美元每百万 token） | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
-- 2026-11-19 | 【续报】Anthropic IPO 定价 83 美元/股、募资约 813.4 亿美元，11/19 纳斯达克挂牌 | https://www.thestatesman.com/business/anthropic-ipo-priced-at-83-81-34-billion-offering-set-for-nasdaq-debut-1503664154.html
-- 2026-11-19 | 《财富》称英伟达 5000 亿美元 AI 融资承诺实为虚设，WSJ 称其曾为买不起 GPU 的 AI 公司提供担保 | https://fortune.com/2026/11/19/nvidia-funding-deal-anthropic-ipo/
-- 2026-11-19 | 【续报】英伟达遭 SEC 民事调查，司法部/商务部确认 Megaspeed 刑事调查，国会调查卢特尼克 | https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit/
-- 2026-11-19 | 【续报】深圳会晤开场未公布芯片成果，BIS 海外数据中心许可新规 90 天过渡 | https://en.sedaily.com/world/2026/11/19/xi-praises-trump-at-third-summit-calls-us-china-stability
-- 2026-11-20 | 【续报】Anthropic ANT 挂牌首日收 97.17 美元（+17%），完全稀释市值约 1.76 万亿美元 | https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html
-- 2026-11-20 | 【单源】Mirendil 10 亿美元 A 轮（估值 200 亿）、Mercor 7.5 亿美元 D 轮（估值 200 亿）、LangChain 3 亿美元 C 轮 | https://news.crunchbase.com/venture/biggest-startup-funding-rounds-agentic-ai-infrastructure-mirendil-mercor/
-- 2026-11-20 | Model ML 融资 2.5 亿美元（估值 15 亿） | https://www.bloomberg.com/news/articles/2026-11-17/ai-startup-for-bankers-raises-funds-at-1-5-billion-value
-- 2026-11-20 | 【单源】OpenAI 同意佐治亚电力可削减其 Effingham 园区最多 1000MW 供电 | https://www.techtarget.com/news/ai-data-centers-face-a-test-beyond-securing-power/875142/
-- 2026-11-20 | 【单源】Nscale 上线首个 Vera Rubin NVL72 机架；特斯拉发布数据中心固态变压器 | https://www.datacenterdynamics.com/en/news/?page=2
-- 2026-11-20 | 【传闻】【单源】谷歌 DeepMind 工程师预告视频，疑为 Gemini 4 Helium | https://pasqualepillitteri.it/en/news/35030/gemini-4-helium-coming-next-google-teases-flash-lite
-- 2026-11-21 | 【续报】Anthropic ANT 次日跌约 11% 至 86.09 美元，Seaport 中性、William Blair 跑赢大盘 | https://www.benzinga.com/markets/tech/26/11/63487344/why-anthropic-stock-is-sliding-today-after-its-blockbuster-ipo-debut
-- 2026-11-21 | DeepSeek 第二轮千亿级融资完成工商变更，31 家出资方，投后估值约 6155 亿元 | https://finance.sina.com.cn/tech/roll/2026-11-20/doc-inizhvyc0876043.shtml
-- 2026-11-21 | 【传闻】Cognition 洽谈 750 亿美元估值融资 20 亿美元以上；Databricks 早期洽谈 2250 亿美元估值融资 | https://www.techmeme.com/261120/p36
-- 2026-11-21 | 阿波罗/高盛为 SpaceX Vera Rubin GPU 完成约 440 亿美元票据定价 | https://wtvbam.com/2026/11/20/apollo-goldman-lead-44-billion-spacex-gpu-debt-financing/
-- 2026-11-21 | 特朗普威胁对海外建 AI 数据中心的美企征“巨额税” | https://www.axios.com/2026/11/20/us-ai-trump-data-centers-overseas
-- 2026-11-21 | 【续报】贝森特称对华 H200 政策不变、中美同意军事决策人类参与；特朗普望黄仁勋获“第二次机会” | https://www.cnbc.com/2026/11/20/treasury-secretary-scott-bessent.html
-- 2026-11-21 | 加州起诉 OpenAI（安全保障不足）；四家非营利组织起诉五家 AI 公司要求叫停更强模型 | https://abcnews.com/Business/california-sues-openai-alleging-ai-development-lacked-adequate/story?id=138187223
-- 2026-11-22 | 【单源】arXiv 预印本称开源 27B 模型可改写自身权重获 6.6 分提升（Jiajun Fan 等） | https://aiweekly.co/alerts/open-27b-model-rewrites-its-own-weights-for-66-point-gain
-- 2026-11-22 | 【传闻】【单源】英伟达据 The Information 接近以至少 5 亿美元收购 Inception（扩散语言模型） | https://the-decoder.com/nvidia-bets-at-least-500-million-on-inceptions-diffusion-models-to-strengthen-its-open-source-nemotron-lineup/
-- 2026-11-23 | 【单源】智谱 GLM-5.4 上线 Coding Plan（视觉、1M 上下文，传 7000 亿参数） | https://www.ithome.com/1/030/809.htm
-- 2026-11-23 | OpenAI 首席科学家 Pachocki 呼吁头部实验室共同约定研发上限 | https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/
-- 2026-11-23 | 【单源】数学家称与 Claude 合作给出黎曼猜想论证，待核验 | https://superpowerdaily.com/posts/mathematician-claims-riemann-proof-with-claude
-- 2026-11-23 | 【单源】AMD 完成收购 World Labs | https://www.htx.com/news/financing-weekly-report-on-chain-derivatives-protocol-variat-Kb4Fw9Lo
-- 2026-11-23 | 【续报】英伟达停止向中国出货 Hopper，并拒售租给中企超半数的数据中心 | https://www.bloomberg.com/news/articles/2026-11-18/interim-nvidia-ceo-says-it-s-no-longer-sending-ai-chips-to-china
-- 2026-11-23 | 【续报】NYT：中国国安部两年推动获取受限英伟达 GPU，Alice Huang 与国安部官员联系 | https://abcnews.com/US/woman-center-nvidia-scandal-touch-chinas-top-spy/story?id=138369034
-- 2026-11-23 | 【传闻】【单源】Claude Sonnet 5.5、GPT Astra 6.3/6.4 临近 | https://aitracker.bot/
 - 2026-11-24 | 【续报】智谱 GLM-5.4 面向 Coding Plan 全面开放（Loop Transformer、约 750B 基座，API 待安全评估、计划开源） | https://technode.com/2026/11/23/zhipu-rolls-out-glm-5-4-with-vision-and-million-token-context/
 - 2026-11-24 | 【续报】Lean FRO/Mathlib 验证通过 Anthropic 数学家 Alpöge 与 Claude 合作的黎曼猜想证明，克雷研究所尚未认定 | https://www.yahoo.com/news/science/articles/claude-may-solved-167-math-125338616.html
 - 2026-11-24 | 【续报】英伟达宣布黄仁勋复任 CEO，股价 +31.48%、纳指 +6.51%，特朗普称其说服董事会 | https://www.cnbc.com/2026/11/23/anthropic-nvidia-shares.html
@@ -132,6 +96,12 @@
 - 2026-12-07 | 英伟达发布 Kyber Galaxy 轨道数据中心系统（SpaceX 2027） | https://www.techradar.com/pro/nvidia-reveals-an-all-new-space-data-center-ai-system-launching-with-spacex
 - 2026-12-07 | 【续报】OpenAI/Anthropic 联合声明：密码学弱点无即时威胁，后量子迁移提前至 2027H1 | https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems
 - 2026-12-07 | 【传闻】【单源】Claude Sonnet/Opus 5.6、Gemini 4 Krypton | https://www.kucoin.com/news/flash/december-ai-model-race-anthropic-google-xai-deepseek-openai-and-zhipu-to-launch-new-models
+- 2026-12-08 | MiniMax 开源 MFlashKV（NVMe KV 缓存引擎） | https://www.5iter.com/article/minimax-kai-yuan-mflashkv-yin-qing-jiang-da-mo-xing-kv-huan-cun-zhi-jie-xie-ru-nvme-gu-tai-ying-pan
+- 2026-12-08 | DatologyAI 1 亿美元 B 轮、估值 10 亿美元 | https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/
+- 2026-12-08 | 【续报】【单源】英伟达 10-Q 延期至 12/9，尚未提交 | https://financefeeds.com/nvidia-stock-faces-heat-before-late-10-q-filing/
+- 2026-12-08 | 摩尔线程向单一集群交付 2 万张 MTT S5000 | https://wccftech.com/china-moore-threads-delivers-20000-mtt-s5000-gpus-single-ai-cluster/
+- 2026-12-08 | 【续报】NSA 请求 Google/OpenAI/Anthropic 暂停 AI 密码学研究，拟要求安全许可 | https://www.yahoo.com/news/politics/articles/exclusive-us-nsa-weighing-restrictions-200234818.html
+- 2026-12-08 | 【续报】【矛盾】三项对华芯片法案并入 NDAA 与否；英伟达停止游说 | https://fourweekmba.com/ai-nvidia-eases-its-fight-on-ndaa-chip-curbs-politico-reports/
 
 ## 3. 进行中事件表
 
@@ -156,5 +126,7 @@
 - 事件：国会 AI 安全立法（SAFE AI Act 讨论稿、MONITOR Act；白宫 2027 年 2 月建议） | 最后进展日期：2026-12-02 | 下一步关注点：Anthropic/OpenAI 对法案表态；法案正式提交
 - 事件：OpenAI–SB Energy Jalapeño 300MW 与 Meta–Crux TPU 租用（传闻） | 最后进展日期：2026-12-05 | 下一步关注点：双方官宣签约及融资条款；Meta/Crux 官宣
 - 事件：Semafor 称英伟达董事曾促黄仁勋辞职 | 最后进展日期：2026-12-05 | 下一步关注点：英伟达董事会回应；第二信源证实
-- 事件：英伟达延迟 10-Q 与内控重大缺陷（董事会调查黄仁勋/Alice Huang/Puri） | 最后进展日期：2026-12-04 | 下一步关注点：12/9 前是否提交 10-Q；董事会调查结论；12/17 卢特尼克作证
+- 事件：英伟达延迟 10-Q 与内控重大缺陷（董事会调查黄仁勋/Alice Huang/Puri） | 最后进展日期：2026-12-08 | 下一步关注点：12/9 前是否提交 10-Q；董事会调查结论；12/17 卢特尼克作证
 - 事件：MiniMax M4 开放权重与 Claude/Gemini 5.6 系列传闻 | 最后进展日期：2026-12-07 | 下一步关注点：M4 权重与许可上线；Anthropic/Google 官宣
+- 事件：NSA 要求 AI 实验室暂停密码学研究与安全许可规则 | 最后进展日期：2026-12-08 | 下一步关注点：NSA 规则是否正式出台；三家公司公开回应
+- 事件：对华芯片三法案并入 FY2027 NDAA（来源矛盾） | 最后进展日期：2026-12-08 | 下一步关注点：NDAA 最终文本是否含三法案；英伟达/SIA 反应
