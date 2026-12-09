@@ -1,42 +1,12 @@
 ## 1. 本次运行时刻与实际覆盖窗口
 
-- 运行时刻及检索截止：2026-12-08 10:20 UTC。
-- 覆盖窗口：2026-12-07 10:20 UTC 至 2026-12-08 10:20 UTC（常规）。
-- 本期收录AI数据中心抢芯引发车企缺芯风险、宝来停产传闻、岚图泰山纯电版上市；众议院《网联汽车安全法案》表决结果、赵永坡、奥迪中国、本田官宣等未检得新进展。
+- 运行时刻及检索截止：2026-12-09 10:20 UTC。
+- 覆盖窗口：2026-12-08 10:20 UTC 至 2026-12-09 10:20 UTC（常规）。
+- 本期收录Stellantis玛莎拉蒂重整、宝来停产续报、特斯拉4680团队传闻、小鹏智驾收费、网联汽车法案续报等；众议院表决结果、特斯拉欧盟12/15表决、赵永坡、奥迪中国、本田官宣等未检得新进展。
 - 事件表本期无因上限踢出。
 
 ## 2. 已报条目清单（最近 14 天）
 
-- 2026-11-21 | 马斯克首访深圳并赴上海工厂，称特斯拉将继续提高在华产量（无具体数字） | https://finance.eastmoney.com/a/202611203935705423.html
-- 2026-11-21 | 广汽丰田铂智3X召回10.02万辆，一汽丰田普拉多混动4.73万辆、雷克萨斯GX550h 8130辆（单源） | https://m.21jingji.com/article/20261121/herald/3cf2a7b77701d2648826cada3e9cdd28.html
-- 2026-11-21 | 蔚来美股11/20收2.45美元跌7.89%，理想、小鹏同步下跌（单源） | https://www.xueqiu.com/S/NIO
-- 2026-11-22 | 零跑与欧宝签署1亿欧元C级纯电SUV开发协议（2028H2上市，萨拉戈萨产） | https://k.sina.cn/article_5953466437_162dab0450670bij48.html
-- 2026-11-22 | 韩国1-10月对华汽车贸易逆差42.31亿美元（+92.7%） | https://k.sina.com.cn/article_7857201856_1d45362c001908vtxk.html
-- 2026-11-22 | 宁德时代发律师函否认催债邮件与阻碍理想MEGA召回（单源） | https://www.sina.cn/weibo/detail/5367630739278190.html
-- 2026-11-22 | 特斯拉更新Robotaxi应急方案，确认Cybercab新硬件（单源） | https://k.sina.com.cn/article_7857201856_1d45362c001908vtxk.html
-- 2026-11-22 | 雷克萨斯新一代ES纯电版上市33.99万-35.99万元；蔚来ES9地平线鎏金特别版上市63.8万起 | https://k.sina.com.cn/article_7857201856_1d45362c001908vtrm.html
-- 2026-11-22 | 海牙法院临时禁令禁比亚迪钛7在欧盟销售（路虎卫士外观设计），比亚迪将上诉 | https://www.sina.cn/weibo/detail/5368061045768931.html
-- 2026-11-22 | 零跑Q3营收317亿元（+63%） | https://www.163.com/dy/article/LC7BQ92P0511U82T.html
-- 2026-11-23 | 大众提出德国员工2027–2028年薪资冻结及弹性工时，IG Metall预计年内难达成，搁置沃尔夫斯堡铸造厂项目 | https://news.europawire.eu/volkswagen-ag-proposes-two-year-pay-freeze-and-labor-cost-reductions-ahead-of-ig-metall-talks/eu-press-release/2026/11/20/17/44/06/188912/
-- 2026-11-23 | 蔚来第17万台ES8本周交付，ET5T与ES6新一代2027上半年交付（单源） | https://k.sina.com.cn/article_7857201856_1d45362c001908vvmy.html
-- 2026-11-23 | 小鹏肇庆18亿元新车型-电池包-全球售后备件供应链中心签约（单源） | https://k.sina.com.cn/article_7857201856_1d45362c001908vx9l.html
-- 2026-11-23 | Bloomberg称美国经销商电动车库存12个月降约七成，特斯拉占美国电动车市场58% | https://businessmirror.com.ph/2026/11/22/us-car-dealerships-are-low-on-ev-models
-- 2026-11-23 | 10月动力电池装车99GWh（+18%）（单源） | https://k.sina.com.cn/article_7857201856_1d45362c001908vxxx.html
-- 2026-11-23 | Waymo就警察手势响应与封闭高速车道误入两项问题向NHTSA提交召回 | https://www.claimsjournal.com/news/national/2026/11/23/341468.htm
-- 2026-11-23 | 小鹏巴黎门店开放高阶辅助驾驶公众试乘 | https://www.globenewswire.com/news-release/2026/11/23/3407993/0/en/xpeng-launches-public-advanced-adas-test-rides-at-its-paris-store-becoming-the-first-chinese-automaker-to-offer-the-experience-overseas.html
-- 2026-11-23 | 特斯拉FSD V15向美国早期用户推送，马斯克称AI4继续用于在售车（单源） | https://k.sina.com.cn/article_7857201856_1d45362c001908vvga.html
-- 2026-11-23 | 小米汽车广州车展发布会定于11月27日，澎湃N70 | https://k.sina.com.cn/article_7857201856_1d45362c001908vxxx.html
-- 2026-11-24 | 大众与IG Metall埃姆登首轮谈判启动，资方提取消额外报酬与每月167欧元津贴等，工会要求加薪5%并威胁2027年1月1日起罢工 | https://news.fx678.com/202611241340442464.shtml
-- 2026-11-24 | 奥迪长春工厂今年预计亏损约5亿欧元、产能利用率不足10%（单源） | https://finance.sina.com.cn/tech/discovery/2026-11-24/doc-inizuxve5179024.shtml
-- 2026-11-24 | 特斯拉中国金融方案与尾款立减延长至12月31日 | https://k.sina.com.cn/article_7857201856_1d45362c001908w0c0.html
-- 2026-11-24 | 10月动力和储能电池出口46.1GWh（+63.4%）（单源） | https://k.sina.com.cn/article_7857201856_1d45362c001908w0aw.html
-- 2026-11-24 | 李斌欢迎理想、小米加入蔚来换电体系（单源） | https://k.sina.com.cn/article_7857201856_1d45362c001908w0c0.html
-- 2026-11-24 | 小鹏科技日11月25日14:00广州举行，首发图灵AI共驾VLA自适应减速 | https://www.sina.cn/weibo/detail/5367285284079865
-- 2026-11-24 | 比亚迪第三代唐11月24日晚上市，官方指导价未检得 | https://www.sina.cn/weibo/detail/5368780188553636
-- 2026-11-24 | 方程豹鲨鱼皮卡12月2日上市 | https://k.sina.com.cn/article_7857201856_1d45362c001908w0aw.html
-- 2026-11-24 | 魏牌V8X/V9X纯电版11月27日广州车展亮相并开启预订 | https://k.sina.com.cn/article_7857201856_1d45362c001908w0aw.html
-- 2026-11-24 | 新款问界M7内饰官图发布，广州车展首发 | https://k.sina.com.cn/article_7857201856_1d45362c001908w0aw.html
-- 2026-11-24 | 中汽协细化17家车企账期评估标准（中小企业100%现金、非中小企业现金+承兑≥80%） | https://finance.eastmoney.com/a/202611163932012112.html
 - 2026-11-25 | 比亚迪与英力士就收购法国汉巴赫工厂进入排他谈判 | https://www.just-auto.com/news/byd-enters-negotiation-to-buy-hambach-plant-as-ineos-pivots-to-us/
 - 2026-11-25 | 大众与IG Metall首轮谈判两小时破裂，工人抬棺抗议，次轮12/15 | https://finance.sina.com.cn/tech/roll/2026-11-25/doc-inizxiai9563423.shtml
 - 2026-11-25 | 一汽-大众被曝取消2025/2026年度BD奖金（单源） | https://k.sina.com.cn/article_7857201856_1d45362c001908w247.html
@@ -145,6 +115,17 @@
 - 2026-12-08 | AI数据中心抢占存储芯片，车企缺芯风险再现，通用45亿美元专项融资，斯巴鲁停产3天 | https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktpw2907570.shtml
 - 2026-12-08 | 一汽-大众宝来被曝停产停售，官方称正在确认（单源） | https://www.21jingji.com/article/20261205/herald/9756f84c6fee183a524cf6c04be38744.html
 - 2026-12-08 | 岚图泰山纯电版上市42.99万元 | https://auto.ifeng.com/c/8ygokFSQbZG
+- 2026-12-09 | 路透：Stellantis 12/10公布玛莎拉蒂重整方案，并与华为、江淮商谈合作 | https://www.businessday.co.za/motoring/2026-12-08-stellantis-to-reveal-how-it-will-fix-ailing-maserati/
+- 2026-12-09 | 宝来续报：客服称2026款4月已停产，官方无正式公告 | https://www.sohu.com/a/1110393483_116237
+- 2026-12-09 | 极狐11月销量38,504台（+51.63%）（单源） | https://k.sina.com.cn/article_7857201856_1d45362c001908wvfz.html
+- 2026-12-09 | 传闻：特斯拉撤销独立4680电池团队 | https://www.ithome.com/1/038/840.htm
+- 2026-12-09 | 小鹏图灵AI智驾2027Q2起对新购车用户订阅收费 | https://www.163.com/dy/article/LCM665S30550MD9M.html
+- 2026-12-09 | 奔驰AMG C53 EV发布，680马力（单源） | https://k.sina.com.cn/article_7857201856_1d45362c001908wvfz.html
+- 2026-12-09 | 福特在美召回56,384辆（发动机起火） | https://www.spokesman.com/stories/2026/dec/08/ford-recalls-more-than-56000-vehicles-over-engine-/
+- 2026-12-09 | 特斯拉前舱盖高速掀起事故（单源） | https://k.sina.com.cn/article_7857201856_1d45362c001908wvfz.html
+- 2026-12-09 | 网联汽车安全法案截至12/9众议院未表决 | https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/
+- 2026-12-09 | POLITICO：美加讨论汽车关税配额（单源） | https://www.gumtree.com/news/cars/foley-automotive-update-december-2026
+- 2026-12-09 | 江淮汽车涨停；12/9港股车企普跌（单源） | https://www.sina.cn/weibo/detail/5374129907958720.html
 
 ## 3. 进行中事件表
 
@@ -165,3 +146,6 @@
 - 事件：奥迪中国人员调整传闻 | 最后进展日期：2026-12-05 | 下一步关注点：等奥迪中国回应或确认裁员规模。
 - 事件：本田社长交接 | 最后进展日期：2026-12-07 | 下一步关注点：等本田12月董事会正式官宣Shikama接任。
 - 事件：一汽-大众宝来停产 | 最后进展日期：2026-12-08 | 下一步关注点：等一汽-大众官方确认停产或公布后续规划。
+- 事件：Stellantis玛莎拉蒂重整与华为/江淮合作 | 最后进展日期：2026-12-09 | 下一步关注点：12/10 Stellantis公布玛莎拉蒂方案，关注是否确认华为/江淮合作。
+- 事件：特斯拉4680团队撤销传闻 | 最后进展日期：2026-12-09 | 下一步关注点：等特斯拉确认或季报披露4680进展。
+- 事件：小鹏智驾订阅收费 | 最后进展日期：2026-12-09 | 下一步关注点：12月VLA自适应减速OTA推送G9L/MONA M03，2027年公布订阅价格。
