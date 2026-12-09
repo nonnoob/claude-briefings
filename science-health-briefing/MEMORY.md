@@ -1,4 +1,6 @@
 ## 1. 本次运行
+- 运行时刻及检索截止：2026-12-09 10:55 UTC；实际覆盖窗口：2026-12-08 10:55 UTC 至 2026-12-09 10:55 UTC（常规）；本期收 6 条。
+- 前次运行：2026-12-08 10:55 UTC。
 - 运行时刻及检索截止：2026-12-08 10:55 UTC；实际覆盖窗口：2026-12-07 10:55 UTC 至 2026-12-08 10:55 UTC（常规）；本期收 3 条。
 - 前次运行：2026-12-07 10:55 UTC。
 - 运行时刻及检索截止：2026-12-07 10:55 UTC；实际覆盖窗口：2026-12-06 10:55 UTC 至 2026-12-07 10:55 UTC（常规）；本期收 3 条。
@@ -106,6 +108,13 @@
 2026-12-08 | FDA 批准阿托莫西汀口服液 Arayhu 用于 ADHD（剂型改良） | https://www.prnewswire.com/news-releases/rosemont-secures-fda-approval-for-arayhu-oral-solution-to-treat-adhd-302958767.html
 2026-12-08 | CDC 埃博拉截至 12/4 累计确诊 12,699、死亡 6,293 | https://www.mohospitals.org/newsroom/cdc-provides-bundibugyo-ebola-outbreak-update
 2026-12-08 | 猎鹰 9 号 12/7 发射 OneWeb 21（单源） | https://www.thecodew.com/2026/12/aerospace-space-watch-december-7.html
+2026-12-09 | 礼来 retatrutide TRIUMPH-5 头对头 3 期优于替尔泊肽（单源）| https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs
+2026-12-09 | CDC 埃博拉截至 12/6 累计确诊 12,871、死亡 6,388 | https://www.cdc.gov/ebola/situation-summary/index.html
+2026-12-09 | Moderna mRNA-1469 在 Tumaini 试验开始首批接种（12/8）| https://srnnews.com/modernas-bundibugyo-ebola-vaccine-enters-trial-in-drc/
+2026-12-09 | JHU 追踪美国麻疹 7,557 例/17 死亡（12/6，单源）| https://publications.aap.org/redbook/resources/15187/Red-Book-Online-Outbreaks-Measles
+2026-12-09 | 星舰 Ship 43 全时长点火测试（单源）| https://www.msn.com/en-us/news/other/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video/ar-AA2j7z5D
+2026-12-09 | Nature：首次观测稀疏激波（发布时间未确认）| https://www.nature.com/nature/volumes/660/issues/8143
+2026-12-09 | 12/11 拨款到期前众议院考虑小规模短期续约、参议院推迟表决（单源）| https://casrai.org/news/congress-december-11-funding-deadline-nih-nsf-stopgap-2026
 
 ## 3. 进行中事件表
 - 事件：加州与美西 2026–2027 流感季反常提前暴发（甲型 H1N1 D.3.1.1 亚支 G155E 突变株驱动加州流感阳性率飙升，Bloom 实验室证实该突变显著逃避青少年与年轻成人既有中和抗体）｜最后进展：2026-11-17（加州约 120 例死亡，南加首例儿童死亡）｜下一步关注点：CDPH 与洛杉矶县公共卫生局 11 月中下旬急诊就诊率、住院率与死亡人数变化，以及 CDC 对当季流感疫苗针对 G155E 突变株真实世界保护效力（VE）的评估数据。
@@ -137,3 +146,5 @@
 - 补充10：2026-12-07 埃博拉 CDC 12/2 口径；Starship Flight 16 待官宣；12/11 拨款截止；12/12–15 ASH 年会；12/14–18 佛州 DOAH 听证；kudzu UCSF 试验仍待核。
 
 - 补充11：2026-12-08 埃博拉 CDC 12/4 口径；NROL-53 定 12/10 发射待核；OneWeb 21 部署结果待核；12/11 拨款截止；12/12–15 ASH；12/14–18 佛州 DOAH 听证；Flight 16 待官宣。
+
+- 补充12：2026-12-09 埃博拉 CDC 12/6 口径；mRNA-1469 已开始接种；麻疹 JHU 7,557/17 死亡，待 CDC 下期；12/11 拨款截止；NROL-53 12/10 待核；12/12–15 ASH；12/14–18 佛州 DOAH 听证；Flight 16 待官宣。
