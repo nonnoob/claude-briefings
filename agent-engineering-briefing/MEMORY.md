@@ -2,9 +2,9 @@
 
 ## 1. 本次运行
 
-- 运行时刻及检索截止：2026-12-08 10:15 UTC。
-- 实际覆盖窗口：2026-12-07 10:20 UTC 至 2026-12-08 10:10 UTC（常规）。
-- 空期项：Prompt/Context、开发者工具、模型/API、案例复盘、社区热议无窗口内可核实新内容；Claude Code v2.1.338 据 GitHub 追踪 issue 未曾发布（有 v2.1.339，细节未核实，未收）；Codex 0.175 仍为 alpha；Copilot CLI 无新增可核实版本。
+- 运行时刻及检索截止：2026-12-09 10:15 UTC。
+- 实际覆盖窗口：2026-12-08 10:10 UTC 至 2026-12-09 10:10 UTC（常规）。
+- 空期项：Agent/Skill 设计模式、Prompt/Context、模型/API、案例复盘无窗口内可核实新内容；Copilot CLI 无新增可核实版本；Interoperable Context 无新进展。
 
 ## 2. 已报条目清单（保留最近 14 天）
 
@@ -48,10 +48,15 @@
 - 2026-12-05 | Simon Willison 发布 Datasette Agent 视频介绍（SQLite 数据分析 agent + Charts 注释） | https://simonwillison.net/2026/Dec/5/datasette-agent/
 - 2026-12-07 | 【单源】工程师博文转述：长会话 context rot，建议小型 scout agent 只取回相关知识 | https://dailyai.report/story/41561046-c385-41e2-999c-d91682f67f21
 - 2026-12-07 | OpenAI/Microsoft/Nvidia/Notion 成立 Interoperable Context 工作组，推动 skill/指令/知识库跨 agent 可携带 | https://techstrong.ai/articles/nvidia-openai-and-microsoft-launch-ai-agent-interoperability-initiative/
+- 2026-12-09 | Codex 0.175.0：codex exec --cloud 脚本化云端任务、移除 codex cloud/apply | https://ai-tldr.dev/releases/openai-codex-cli-0-175/
+- 2026-12-08 | 【单源】Claude Code v2.1.340：effort 锁定、accept-edits 下 mv 需批准、auto 模式拦截 MCP 浏览器动作 | https://aiagentnews.io/stories/claude-code-v2-1-340-adds-an-effort-lock-and-changes-accept-edits-mode
+- 2026-12-07 | 【单源】Claude Code v2.1.339：Code Mode Remote Control//fork、Haiku 5.5 上云厂商、沙箱 HTTP hook 白名单 | https://aicoder.com/news/news-20261208-claude-code-2-1-339-aot-binaries-code-mode-remote-control-haiku-5-5
+- 2026-12-08 | 【单源】Together AI 开源 Hurdle（测编码 agent 用 API 能力） | https://www.eweek.com/news/together-ai-hurdle-claude-code-codex-agent-evaluation/
+- 2026-12-08 | 【单源】NERFAudit：Ligandal CEO 称 Claude Code 约4%回合破坏，Anthropic 否认 | https://www.theregister.com/ai-and-ml/2026/12/08/disgruntled-claude-user-gins-up-benchmark-to-nab-nerfing-ais/5315398
 
 ## 3. 进行中事件表
 
-- 事件：Claude Code `.claude/settings.local.json` 内置敏感信息擦除（secret scrubbing）与安全默认保护落地；最后进展日期：2026-11-09（Apiiro 披露「Yes, and don't ask again」将含密钥的明文命令写入 `.claude/settings.local.json` 并在逾 1,100 个公开仓库泄露后，Claude Code 负责人 Boris Cherny 在 HN 回应称正原型验证内置 secret scrubbing 与自动防泄漏机制）；下一步关注点：Claude Code 后续版本（v2.1.323、v2.1.325 摘要均未见此项，v2.1.326 亦未见，v2.1.327–v2.1.332 亦未见（v2.1.332 于 11-24 发布仍无此项；11-27、11-28 检索仍无 v2.1.333），v2.1.333、v2.1.334（12-01）均无此项，v2.1.335、v2.1.336（12-03）、v2.1.337（12-04）摘要亦未见，看 v2.1.339+（v2.1.338 未发布，12-08 尚无官方核实））变更日志何时上线 `.claude/settings.local.json` 写入前的密钥自动脱敏/拦截及仓库级 `.gitignore` 保护改进。
-- 事件：Claude Code 彻底移除模型上下文中的用户账号邮箱后续版本落地；最后进展日期：2026-11-09（v2.1.319–v2.1.329 均 进一步加固权限与 MCP OAuth 令牌安全，但尚未在变更日志中宣告将登录邮箱彻底移出模型系统上下文）；下一步关注点：Claude Code 后续版本变更日志（v2.1.334 仅加强邮箱作客户端标识的校验、未见彻底剥离，v2.1.335、v2.1.336（12-03）、v2.1.337（12-04）摘要亦未见，看 v2.1.339+（v2.1.338 未发布，12-08 尚无官方核实））是否兑现从系统上下文中彻底剥离用户邮箱，以及 `@author` 等场景的替代方案。
-- 事件：OpenAI 收购 Pierre 后的 Code Storage 与 Codex 集成及 Pando 开源/上游回馈进展；最后进展日期：2026-11-04（OpenAI 披露内部 Git 后端 Pando 并宣布收购 Pierre，计划将 Pierre 的分布式机器导向 Git 存储层 Code Storage 深度整合进 Codex）；下一步关注点：Codex CLI（0.170.0–0.174.0 稳定版均未见 Pierre 集成，0.175 仍为 alpha，看 0.175 稳定版）及云端环境何时开放基于 Pierre Code Storage 的多 Agent 并行分支与内联审查功能，以及 Pando 相关补丁是否回馈上游 Git。
+- 事件：Claude Code `.claude/settings.local.json` 内置敏感信息擦除（secret scrubbing）与安全默认保护落地；最后进展日期：2026-11-09（Apiiro 披露「Yes, and don't ask again」将含密钥的明文命令写入 `.claude/settings.local.json` 并在逾 1,100 个公开仓库泄露后，Claude Code 负责人 Boris Cherny 在 HN 回应称正原型验证内置 secret scrubbing 与自动防泄漏机制）；下一步关注点：Claude Code 后续版本（v2.1.323、v2.1.325 摘要均未见此项，v2.1.326 亦未见，v2.1.327–v2.1.332 亦未见（v2.1.332 于 11-24 发布仍无此项；11-27、11-28 检索仍无 v2.1.333），v2.1.333、v2.1.334（12-01）均无此项，v2.1.335、v2.1.336（12-03）、v2.1.337（12-04）摘要亦未见，v2.1.339（12-07）、v2.1.340（12-08）摘要均未见，看 v2.1.341+）变更日志何时上线 `.claude/settings.local.json` 写入前的密钥自动脱敏/拦截及仓库级 `.gitignore` 保护改进。
+- 事件：Claude Code 彻底移除模型上下文中的用户账号邮箱后续版本落地；最后进展日期：2026-11-09（v2.1.319–v2.1.329 均 进一步加固权限与 MCP OAuth 令牌安全，但尚未在变更日志中宣告将登录邮箱彻底移出模型系统上下文）；下一步关注点：Claude Code 后续版本变更日志（v2.1.334 仅加强邮箱作客户端标识的校验、未见彻底剥离，v2.1.335、v2.1.336（12-03）、v2.1.337（12-04）摘要亦未见，v2.1.339（12-07）、v2.1.340（12-08）摘要均未见，看 v2.1.341+）是否兑现从系统上下文中彻底剥离用户邮箱，以及 `@author` 等场景的替代方案。
+- 事件：OpenAI 收购 Pierre 后的 Code Storage 与 Codex 集成及 Pando 开源/上游回馈进展；最后进展日期：2026-11-04（OpenAI 披露内部 Git 后端 Pando 并宣布收购 Pierre，计划将 Pierre 的分布式机器导向 Git 存储层 Code Storage 深度整合进 Codex）；下一步关注点：Codex CLI（0.170.0–0.174.0 稳定版均未见 Pierre 集成，0.175.0 稳定版（12-09）摘要未见 Pierre 集成，看 0.176+）及云端环境何时开放基于 Pierre Code Storage 的多 Agent 并行分支与内联审查功能，以及 Pando 相关补丁是否回馈上游 Git。
 - 事件：Interoperable Context 工作组（OpenAI/Microsoft/Nvidia/Notion）；最后进展日期：2026-12-07（成立，无规范与时间表，Anthropic/Google 缺席）；下一步关注点：等首份技术规范或草案、Anthropic/Google 是否加入或回应。
