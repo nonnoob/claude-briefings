@@ -1,17 +1,12 @@
 ## 1. 本次运行
 
-- 本次运行时刻及检索截止：2026-12-08 UTC（Patch Tuesday当日）。
-- 上次运行：2026-12-07 10:10 UTC。
-- 覆盖窗口：2026-12-07 10:10 UTC 至 2026-12-08（常规）。
-- 本期未收录（12/8）：谷歌/安卓、新品发布、科技公司、开源方向窗口内未检索到新的未报内容；Windows 12月补丁星期二详情当时尚未可靠检索到。下期可留意：Windows 12月补丁与零日；12/9英伟达10-Q与博通财报；12/10华为伊斯坦布尔发布会；12/10 CISA对Exchange零日期限；12/17卢特尼克作证；iOS 27.3正式版。
+- 本次运行时刻：2026-12-09 10:10 UTC。
+- 上次运行：2026-12-08（时刻未记录）。
+- 覆盖窗口：2026-12-08 至 2026-12-09 10:10 UTC（常规）。
+- 本期未覆盖/较弱：开源软件方向未检索到窗口内新内容；华为12/10发布会、博通财报（12/9收盘后）尚未发生。下期可留意：英伟达10-Q是否提交、博通财报、华为伊斯坦布尔发布会、12/10 CISA Exchange期限、12/14前后iOS 27.3正式版、12/17卢特尼克作证。
 
 ## 2. 已报条目清单
 
-- 2026-11-24 | 英伟达宣布黄仁勋复任总裁、CEO与董事 | https://www.teslarati.com/tesla-spacexai-ceo-elon-musk-reacts-jensen-huangs-nvidia-return/
-- 2026-11-24 | 马斯克被曝称SpaceX出租AI算力或比自用更赚钱并警告AI研发落后（单源） | https://winbuzzer.com/2026/11/24/musk-told-staff-spacex-could-earn-more-renting-out-ai-computing-power-than-using-it-xcxwbn/
-- 2026-11-24 | CrowdStrike以约439亿美元全股票收购Zscaler | https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/
-- 2026-11-24 | CISA将MONAI Label CVE-2026-133968与N-able Mail Assure CVE-2026-134624列入KEV | https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog
-- 2026-11-24 | 弗吉尼亚与俄勒冈州起诉SpaceX/xAI over Grok生成性化与儿童性虐待图像 | https://www.cnbc.com/2026/11/23/oregon-virginia-spacex-grok-deepfake-lawsuits.html
 - 2026-11-25 | 英伟达董事会称复任黄仁勋经与美官员沟通后认定无国安风险，股价大涨后回落逾5%，治理批评升温 | https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html
 - 2026-11-25 | 特斯拉与SpaceX各设独立董事谈判小组推进可能的全股票合并，摩根士丹利、高盛、Evercore任顾问 | https://business-standard.com/amp/world-news/spacex-tesla-set-up-teams-of-directors-to-negotiate-possible-merger-126112500251_1.html
 - 2026-11-25 | SpaceX拒绝约7.38亿美元联邦补贴（单源） | https://teslarati.com/spacex-starlink-rejects-fed-subsidy
@@ -94,16 +89,26 @@
 - 2026-12-08 | 纽约时报3.3亿美元收购Letterboxd；Blue Origin被曝融资100亿美元估值1400亿（单源） | https://www.techmeme.com/river
 - 2026-12-08 | CISA将Exchange零日CVE-2026-145693列入KEV（12/10期限），仍无永久补丁 | https://shattered.io/exchange-server-zero-day-cve-2026-145693-cvss-9-3-kev-no-patch-dec-8/
 - 2026-12-08 | 英伟达与中国反垄断机构Mellanox非公开协议受出口管制审视；台湾考虑收紧芯片出口管制（单源） | https://dataconomy.com/2026/12/07/us-expands-chip-export-curbs-as-taiwan-weighs-alignment/
+- 2026-12-09 | iOS 27.3正式版据称12/14推送（单源） | https://tldrdailynews.com/news/technology/technology/ios-273-release-candidate-seeded-public-launch-expected-december-14-k6e4pm6ll7
+- 2026-12-09 | 谷歌终止Pixel 6/6 Pro软件支持 | https://digitaltrends.com/phones/pixel-6-and-pixel-6-pro-reach-end-of-life-software-support-after-five-years-of-android-updates
+- 2026-12-09 | Gemini Intelligence将登陆Pixel 10系列（单源） | https://www.thurrott.com/a-i/google-gemini-a-i/343730/gemini-intelligence-gets-more-features-and-comes-to-more-devices-and-more-locales
+- 2026-12-09 | 三星145亿美元现金收购Modexus Solutions | https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html
+- 2026-12-09 | 英伟达12/9截止日仍未见10-Q | https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-risks-042559803.html
+- 2026-12-09 | DOJ起诉邵书伟涉Megaspeed英伟达芯片走私 | https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips
+- 2026-12-09 | Higgsfield接近150亿美元估值融资（单源） | https://github.com/diclogic/ai-daily-digest/issues/238
+- 2026-12-09 | 微软12月补丁星期二修复Entra Connect CVE-2026-20961、Narrator CVE-2026-135312等，漏洞总数说法矛盾 | https://www.ivanti.com/blog/december-2026-patch-tuesday
+- 2026-12-09 | Exchange零日CVE-2026-145693未在12月补丁中修复，仅有缓解 | https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html
+- 2026-12-09 | 芯片安全法等并入FY2027国防授权法案（尚未立法） | https://explainx.ai/blog/tim-scott-clears-ai-overwatch-chip-security-match-acts-ndaa-december-2026
 
 ## 3. 进行中事件表
 
-1. 事件：英伟达CEO更替、涉外情报调查与出口管制问询｜最后进展：2026-12-08，部分董事被曝不愿在12/10延期截止前仓促提交10-Q、投资者起诉董事会、Mellanox非公开协议受审视；2026-12-06，英伟达SEC文件确认推迟10-Q（12/9前提交）并承认内控失效、股价跌7.8%，众院闭门证词实录公布；12-05，英伟达重新核查台湾出货合规、国会两党推动出口管制并入国防法案；12-04，黄仁勋12/3参议院公开作证、首次承认芯片被走私、记不清Megaspeed禁售时点；12-03，Teter证词被指与黄仁勋矛盾、英伟达跌3.16%、卢特尼克12/17作证、黄仁勋参议院书面证词；12-02，黄仁勋众院闭门作证超11小时、被批故意视而不见、转述证词有分歧待实录；12-01，黄仁勋闭门作证、众院情报委被排除，技嘉称序列号对应马来西亚客户、算力租赁价跌20%；11-30，技嘉称上海Blackwell服务器追溯至马来西亚客户、议员要求FBI说明情报风险；11-28，FT称英伟达暂停向东南亚四国发运服务器、Bloomberg称Blackwell现身上海、黄仁勋12/1闭门与12/3参议院公开作证；11/26，标普将英伟达评级列负面观察、贝森特期限届满无公开答复；11/23，英伟达宣布黄仁勋复任CEO（此前特朗普公开呼吁重聘）；此前：特朗普公开呼吁董事会重聘黄仁勋、贝森特称需要答案但未排除复任；11/20，贝森特称H200政策不变；11/18，黄仁勋定于12/1接受国会闭门问询、Teter 12/2；贝森特11/15限董事会10天答复Megaspeed转运问题；SEC被曝民事调查（单源）；董事会被曝接触Rene Haas｜下一步关注：英伟达12/9前能否提交10-Q及内控整改、SEC/监管反应；英伟达东南亚暂停发运时长与官方回应；参议员听证后对黄仁勋/英伟达的后续动作及卢特尼克12/17作证；三星/台积电对华出货许可获批进展（三星被曝暂停百度昆仑芯、字节出货）与台股走势；贝森特与国会对复任的反应；H200对华停货是否恢复；董事会对贝森特限期（约11/25）的回应；SEC调查是否获官方证实
+1. 事件：英伟达CEO更替、涉外情报调查与出口管制问询｜最后进展：2026-12-09，12/9截止日仍未见10-Q、DOJ补充起诉Megaspeed相关高管邵书伟、国防法案纳入芯片安全条款；2026-12-08，部分董事被曝不愿在12/10延期截止前仓促提交10-Q、投资者起诉董事会、Mellanox非公开协议受审视；2026-12-06，英伟达SEC文件确认推迟10-Q（12/9前提交）并承认内控失效、股价跌7.8%，众院闭门证词实录公布；12-05，英伟达重新核查台湾出货合规、国会两党推动出口管制并入国防法案；12-04，黄仁勋12/3参议院公开作证、首次承认芯片被走私、记不清Megaspeed禁售时点；12-03，Teter证词被指与黄仁勋矛盾、英伟达跌3.16%、卢特尼克12/17作证、黄仁勋参议院书面证词；12-02，黄仁勋众院闭门作证超11小时、被批故意视而不见、转述证词有分歧待实录；12-01，黄仁勋闭门作证、众院情报委被排除，技嘉称序列号对应马来西亚客户、算力租赁价跌20%；11-30，技嘉称上海Blackwell服务器追溯至马来西亚客户、议员要求FBI说明情报风险；11-28，FT称英伟达暂停向东南亚四国发运服务器、Bloomberg称Blackwell现身上海、黄仁勋12/1闭门与12/3参议院公开作证；11/26，标普将英伟达评级列负面观察、贝森特期限届满无公开答复；11/23，英伟达宣布黄仁勋复任CEO（此前特朗普公开呼吁重聘）；此前：特朗普公开呼吁董事会重聘黄仁勋、贝森特称需要答案但未排除复任；11/20，贝森特称H200政策不变；11/18，黄仁勋定于12/1接受国会闭门问询、Teter 12/2；贝森特11/15限董事会10天答复Megaspeed转运问题；SEC被曝民事调查（单源）；董事会被曝接触Rene Haas｜下一步关注：英伟达12/9前能否提交10-Q及内控整改、SEC/监管反应；英伟达东南亚暂停发运时长与官方回应；参议员听证后对黄仁勋/英伟达的后续动作及卢特尼克12/17作证；三星/台积电对华出货许可获批进展（三星被曝暂停百度昆仑芯、字节出货）与台股走势；贝森特与国会对复任的反应；H200对华停货是否恢复；董事会对贝森特限期（约11/25）的回应；SEC调查是否获官方证实
 2. 事件：美光台湾桃园厂劳资争议与暂停新晶圆厂建设｜最后进展：2026-11-06，因桃园厂工会要求将营业利润15%用于员工分红的谈判陷入僵局及抗议台中厂协议透明度问题，美光被曝暂停总投资30亿至45亿美元的桃园新晶圆厂（Fab 11E）建设｜下一步关注：桃园厂劳资调解是否达成协议、Fab 11E何时复工
 3. 事件：美满电子（Marvell）1150亿美元全股票收购Lumentum｜最后进展：2026-11-02，Marvell宣布达成最终协议以隐含企业价值约1150亿美元全股票交易收购光通信厂商Lumentum（含32亿美元反向分手费条款，预计2028年上半年交割）｜下一步关注：双方股东大会表决及中美欧反垄断监管审查进展
-4. 事件：国行版Apple Intelligence开发者测试与正式上线｜最后进展：2026-12-08，iOS 27.3 RC发布；2026-11-04，苹果在iOS 27.3测试版中开启集成阿里通义千问（Qwen）模型的国行Apple Intelligence开发者测试，计划12月随iOS 27.3正式版向公众推送｜下一步关注：iOS 27.3正式版推送及iPadOS/macOS国行版监管审批进展
+4. 事件：国行版Apple Intelligence开发者测试与正式上线｜最后进展：2026-12-09，iOS 27.3正式版据称12/14推送（单源）；2026-12-08，iOS 27.3 RC发布；2026-11-04，苹果在iOS 27.3测试版中开启集成阿里通义千问（Qwen）模型的国行Apple Intelligence开发者测试，计划12月随iOS 27.3正式版向公众推送｜下一步关注：iOS 27.3正式版推送及iPadOS/macOS国行版监管审批进展
 5. 事件：马斯克诉OpenAI反垄断案与苹果诉OpenAI商业机密案｜最后进展：2026-11-27，OpenAI对苹果提起反诉，指控向供应商施压；11-05，OpenAI向联邦法官申请简易判决驳回马斯克反垄断诉讼剩余指控；苹果诉OpenAI及前高管Tang Tan商业机密盗窃案已排期2027年7月19日开庭｜下一步关注：法庭对OpenAI简易判决动议的裁定、商业机密案取证进展、苹果对反诉的回应
 6. 事件：澳大利亚联邦法院责令苹果2027年3月1日开放iOS生态｜最后进展：2026-10-22澳洲联邦法院裁定苹果须自2027/3/1起开放第三方应用商店、侧载与替代支付，苹果宣布申请暂缓执行并上诉｜下一步关注：苹果上诉与暂缓执行申请裁定、Epic《堡垒之夜》重返澳洲App Store具体时间
 7. 事件：欧盟对谷歌DMA执法与美国搜索反垄断上诉｜最后进展：欧委会持续评估谷歌针对8.9亿欧元罚单的搜索与Google Play整改方案；谷歌与美国司法部围绕美国搜索反垄断案在D.C.巡回上诉法院交叉上诉｜下一步关注：欧委会对谷歌DMA合规方案的最终裁定、D.C.巡回法院庭审排期
 8. 事件：FTC对OpenAI、Anthropic、METR的AI安全与消费者保护调查｜最后进展：10月中旬FTC向OpenAI、Anthropic与METR发出民事调查令（传票），要求提交自主智能体安全事故与营销材料｜下一步关注：各机构文件提交与高管听证时间表
 9. 事件：台积电美国扩产与马斯克Terafab合作讨论｜最后进展：2026-11-09，Terafab被曝向日本设备商通报2032年月产100万片晶圆目标（2028下半年启动初步量产），马斯克软化完全自主运营立场并重新探讨赋予台积电运营角色｜下一步关注：台积电或英特尔与Terafab是否签署正式代工或建厂运营协议
-10. 事件：Exchange Server零日CVE-2026-145693｜最后进展：2026-12-08，CISA列入KEV（12/10期限），微软仍仅有应急缓解、无永久补丁｜下一步关注：等微软发布Exchange SE永久安全更新
+10. 事件：Exchange Server零日CVE-2026-145693｜最后进展：2026-12-09，12月补丁星期二未含修复，仅有自动应急缓解；2026-12-08，CISA列入KEV（12/10期限）｜下一步关注：等微软发布Exchange SE永久安全更新
