@@ -1,8 +1,8 @@
 ## 1. 本次运行
 
-- 运行时刻及检索截止：2026-12-08 10:45 UTC。
-- 实际覆盖窗口：2026-12-07 10:45 UTC 至 2026-12-08 10:45 UTC（常规）。
-- 六方向及热点兜底已检索（模型与产品、传闻与前瞻本期窗口内无可信新增）。
+- 运行时刻及检索截止：2026-12-09 10:40 UTC。
+- 实际覆盖窗口：2026-12-08 10:45 UTC 至 2026-12-09 10:40 UTC（常规）。
+- 六方向及热点兜底已检索（传闻与前瞻、研究与技术、算力与基建本期窗口内无可信新增；英伟达 10-Q 12/9 是否已提交未能确认）。
 
 ## 2. 已报条目清单
 
@@ -102,6 +102,16 @@
 - 2026-12-08 | 摩尔线程向单一集群交付 2 万张 MTT S5000 | https://wccftech.com/china-moore-threads-delivers-20000-mtt-s5000-gpus-single-ai-cluster/
 - 2026-12-08 | 【续报】NSA 请求 Google/OpenAI/Anthropic 暂停 AI 密码学研究，拟要求安全许可 | https://www.yahoo.com/news/politics/articles/exclusive-us-nsa-weighing-restrictions-200234818.html
 - 2026-12-08 | 【续报】【矛盾】三项对华芯片法案并入 NDAA 与否；英伟达停止游说 | https://fourweekmba.com/ai-nvidia-eases-its-fight-on-ndaa-chip-curbs-politico-reports/
+- 2026-12-09 | 谷歌发布 Nano Banana 3 图像模型 | https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/
+- 2026-12-09 | Meta 发布 Muse Ember 1.1 并降价 30% | https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/
+- 2026-12-09 | Canva 推出 Cora 设计智能体 | https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai
+- 2026-12-09 | 【单源】生数科技开源 Vidu S3 Avatar/Editing | https://github.com/shengshu-ai/Vidu-S3
+- 2026-12-09 | 【单源】Formal 3500 万美元 A 轮（a16z 领投） | https://github.com/diclogic/ai-daily-digest/issues/238
+- 2026-12-09 | 司法部追加起诉书点名 Megaspeed（约 25 亿美元 GPU 转运案） | https://www.courthousenews.com/doj-names-megaspeed-in-new-nvidia-chip-smuggling-indictment/
+- 2026-12-09 | Anthropic 禁止用 Claude 开发密码破解方法 | https://bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness
+- 2026-12-09 | 【单源】WaPo：CIA 向美 AI 实验室共享中国 AI 情报 | https://gizmodo.com/trumps-cia-is-sharing-chinese-tech-secrets-with-u-s-ai-companies-report-2000850545
+- 2026-12-09 | 美国商务部限制先进 AI 芯片远程访问规则 | https://www.datacenterdynamics.com/en/news/us-dept-of-commerce-issues-rule-to-restrict-remote-access-to-advanced-ai-chips/
+- 2026-12-09 | Amodei：仅中国加入才支持全球暂停，提 60–90 天等待期 | https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins
 
 ## 3. 进行中事件表
 
@@ -130,3 +140,4 @@
 - 事件：MiniMax M4 开放权重与 Claude/Gemini 5.6 系列传闻 | 最后进展日期：2026-12-07 | 下一步关注点：M4 权重与许可上线；Anthropic/Google 官宣
 - 事件：NSA 要求 AI 实验室暂停密码学研究与安全许可规则 | 最后进展日期：2026-12-08 | 下一步关注点：NSA 规则是否正式出台；三家公司公开回应
 - 事件：对华芯片三法案并入 FY2027 NDAA（来源矛盾） | 最后进展日期：2026-12-08 | 下一步关注点：NDAA 最终文本是否含三法案；英伟达/SIA 反应
+- 事件：Megaspeed SDNY 起诉（Shao 被追加，英伟达为证人） | 最后进展日期：2026-12-09 | 下一步关注点：英伟达/董事会回应；Shao 引渡或到案；阿里关联证实
