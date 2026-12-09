@@ -1,10 +1,20 @@
 # stock-market-briefing MEMORY
 
 ## 1. 本次运行
-- 运行时刻：2026-12-08 14:38 PT（America/Los_Angeles）；覆盖窗口：2026-12-07 14:38 至 2026-12-08 14:38（常规）
-- 已覆盖的最近交易日：美股 2026-12-08；港股 2026-12-08；A股 2026-12-08
+- 运行时刻：2026-12-09 14:38 PT（America/Los_Angeles）；覆盖窗口：2026-12-08 14:38 至 2026-12-09 14:38（常规）
+- 已覆盖的最近交易日：美股 2026-12-09；港股 2026-12-09；A股 2026-12-09
 
 ## 2. 已报条目清单（最近 14 天）
+2026-12-09 | 美联储 12 比 0 加息 25 个基点、点阵图示 2027 年至少再加两次，标普 +0.01%、纳指 +0.16%，芯片涨软件跌，美光回购限制到期 +11.13% | https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html
+2026-12-09 | 微软 -3.98%，Cleveland Research 质疑 Copilot 收益、软件股普跌；Culpium 称美国审查 AWS 与微软对华 AI 云访问 | https://www.tipranks.com/news/microsoft-stock-falls-as-research-firm-questions-the-financial-benefits-of-its-ai-products
+2026-12-09 | AMD 管理层调整（Papermaster 升任总裁、Norrod 与 David Wang 2027 年退休、李飞飞任首席科学家），AMD +4.51% | https://unusualwhales.com/news/amd-stock-rises-leadership-reshuffle-papermaster-president-2026-12-09
+2026-12-09 | 英伟达盘中随芯片股 +2.28%；收盘后提交 10-Q，内控重大缺陷但不重述，披露台湾出口交付审查，盘后涨约 1% | https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html
+2026-12-09 | 特斯拉 -4.30% 连跌，未找到新催化剂 | https://qt.gtimg.cn/q=usTSLA
+2026-12-09 | 博通四季度 AI 收入 223 亿美元、上调 2027 财年 AI 展望至 1250 亿美元，盘后涨约 3% | https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html
+2026-12-09 | Adobe 2027 财年营收指引低于预期，盘后跌约 7% | https://www.investing.com/news/earnings/adobe-shares-fall-after-q4-beat-as-fy27-outlook-disappoints-5077409
+2026-12-09 | 恒指 -0.49%、恒科 -0.73%，内房、光通信、医药、汽车股跌，石油股涨；比亚迪 H -2.82% 随汽车板块 | https://stock.jrj.com.cn/2026/12/09161359431276.shtml
+2026-12-09 | 欧盟正式公布 DiversifyEU，首批针对永磁体与逆变器，锂电池列下一批，立法预计 2027 年中 | https://www.bloomberg.com/news/articles/2026-12-09/eu-targets-china-and-us-with-robust-new-trade-defense-powers
+2026-12-09 | 中国 11 月 CPI 同比 +0.6%、PPI 同比 +5.3%；A股创业板 -1.35%、科创 50 +1.09%，成交 1.42 万亿元 | https://www.21jingji.com/article/20261209/herald/d700be391351787b19eddc39ab6d7843.html
 2026-12-08 | 美股标普 +0.48%、纳指 +0.84%，软件与网络安全股领涨、芯片股回落；10 月贸易逆差 1203 亿美元 | https://investinglive.com/stocks/us-stocks-rise-as-software-leads-tech-rebound-ahead-of-fed-decision/
 2026-12-08 | 微软总裁 Brad Smith 呼吁国会 2027 上半年通过 AI 安全立法，Tigress 上调目标价至 710 美元，MSFT +3.99% | https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html
 2026-12-08 | 欧盟委员会认定 Azure 与 AWS 为 DMA 云服务守门人，6 个月合规期 | https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en
@@ -96,44 +106,35 @@
 2026-11-25 | Bernstein 称 AWS 等云平台 11 月中下旬活跃度较 Q3 低约 16%，AMZN -3.12% | https://www.investing.com/news/stock-market-news/why-is-amazon-stock-sliding-today-93CH-5051122
 2026-11-25 | 恒指 -1.14%、恒科 -2.56% 连跌 11 日，华虹 -17%，南向净买入 64.34 亿港元 | https://finance.eastmoney.com/a/202611253939551465.html
 2026-11-25 | 小米三季度业绩后大行维持评级，盘中曾涨约 8%，收 +0.23% | https://longbridge.com/zh-CN/news/306763282
-2026-11-24 | 欧盟公布混动车保障措施临时配额，12-01 起中国 191780 辆，比亚迪 H -3.90% | https://finance.sina.com.cn/jjxw/2026-11-25/doc-inizxiam1880935.shtml
 2026-11-25 | A股上证 -2.03% 失守 3500、创业板 -4.19%、科创 50 -5.12%，成交 1.38 万亿 | https://www.jiemian.com/article/15373259.html
 2026-11-25 | 花旗：宁德时代 11 月排产由 96GWh 下调至 93GWh，A股 -8.33%、H股 -12.23% | https://k.sina.cn/article_5953190046_162d6789e06703y9hg.html
 2026-11-25 | 贵州茅台 +1.02% 随白酒消费板块逆势，未找到个股催化剂 | https://m.21jingji.com/article/20261125/herald/6ff465ac236474b39fa45af82c993e65.html
-2026-11-24 | 英伟达复任行情回吐 NVDA -5.86%，芯片股普跌，纳指 -1.48%，道指首次收于 50000 点上方 | https://www.investing.com/news/stock-market-news/nvidia-shares-fall-by-6-following-huang-return-rally-5048533
-2026-11-24 | 世企研究会 11 月消费者信心 103.3 远超预期 92.2 | https://stockanalysis.com/news/consumer-confidence-jumps-november-2026/
-2026-11-24 | AMD -8.86%，S-3 注册约 3.37 亿股引发摊薄担忧，Coatue 清仓 | https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-sliding-today-93CH-5048628
-2026-11-24 | 微软开始测试 AMD Helios 用于 Azure 推理 | https://www.tipranks.com/news/amd-stock-slides-despite-microsoft-testing-the-chipmakers-helios-system
-2026-11-24 | 苹果 +1.43% 逆芯片抛售走强，无个股催化剂 | https://www.fxleaders.com/news/2026/11/24/apple-outperforms-big-tech-as-aapl-stock-nears-360-strong-earnings-offset-competition-and-foldable-iphone-concerns/
-2026-11-24 | FT：SpaceX 与特斯拉各设特别委员会商谈 3.5 万亿美元合并 | https://en.oninvest.com/article/ft-spacex-and-tesla-tap-five-directors-to-handle-talks-for-3-5-trln-merger
-2026-11-24 | Dell 三季度营收 549 亿美元超预期、上调全年指引至 2020 亿美元 | https://www.benzinga.com/markets/earnings/26/11/63609544/dell-delivers-q3-double-beat-raises-fy27-outlook-we-are-now-a-different-company
-2026-11-24 | 恒指 -0.73%、恒科 -1.17%，南向资金净买入 62.04 亿港元 | https://www.sohu.com/a/1105804118_121400326
-2026-11-24 | 小米 -3.71%；收市后公布三季度经调整净利同比 -56.8% | https://original.ifeng.com/c/8yK0fPoSU2m
-2026-11-24 | A股科创 50 +1.81%，中芯国际 +4.04% 随芯片板块走强，两市成交 1.66 万亿 | https://agudashi.com/5035.html
 
 ## 3. 进行中事件表
-- 英伟达：董事会独立调查、NT 10-Q 与内控重大缺陷、司法部出口调查、Alice Huang 关联公司对华融资、暂停东南亚发运、股东起诉复任黄仁勋；【传闻】Semafor 称特朗普考虑政府入股 | 最后进展 2026-12-08（Semafor 称部分董事倾向不赶 12-09 截止；Rob Jennis 起诉董事会） | 关注：12-09 是否提交 10-Q 或收到 Nasdaq 不合规通知；12-10 众议院情报委员会闭门会；12-17 卢特尼克听证；董事会调查结论
-- OpenAI 营收低于内部目标（WSJ 报道）对 AI 链的影响 | 最后进展 2026-12-07 | 关注：OpenAI 是否披露新数据或融资；本周博通财报对 AI 定制芯片需求的指引；Anthropic 12-15 首次大规模解禁
+- 英伟达：董事会独立调查、内控重大缺陷、司法部/SEC/商务部调查、台湾出口交付审查、股东起诉复任黄仁勋；【传闻】Semafor 称特朗普考虑政府入股 | 最后进展 2026-12-09（收盘后提交 10-Q，不重述；黄仁勋年薪 1 美元，Kress 等 4 名高管各获 1500 万美元股权奖励） | 关注：卖方对 10-Q 的评级反应；12-10 众议院情报委员会闭门会；12-17 卢特尼克听证；台湾出口审查罚款规模
+- OpenAI 营收低于内部目标（WSJ 报道）对 AI 链的影响 | 最后进展 2026-12-09（博通称 Anthropic、OpenAI 支出强劲，上调 2027 财年 AI 展望至 1250 亿美元） | 关注：博通电话会细节与次日股价；OpenAI 是否披露新数据或融资；Anthropic 12-15 首次大规模解禁
 - Meta：欧盟 DSA 诈骗广告案与 Muse Charm/Muse 欧盟上线 | 最后进展 2026-12-07（大摩重申增持、目标价 720 美元） | 关注：Meta DSA 书面答复与最终罚款；Charm 销量是否披露
-- 微软：AI 安全立法倡议、Azure 被认定 DMA 守门人、OpenAI 风险 | 最后进展 2026-12-08（Brad Smith 发文；欧盟认定 Azure/AWS 为守门人，6 个月合规期） | 关注：微软是否上诉 DMA 认定；卖方是否调整 FY 盈利预测；1 月财报 Azure 增速
+- 微软：Copilot 收益质疑、Azure 被认定 DMA 守门人、OpenAI 风险、美国审查云厂商对华 AI 访问（Culpium 报道，涉 AWS） | 最后进展 2026-12-09（Cleveland Research 质疑 AI 产品收益，股价 -3.98%） | 关注：Culpium 报道是否获主流媒体或政府确认；微软是否上诉 DMA 认定；卖方是否调整 FY 盈利预测；1 月财报 Azure 增速
 - 谷歌：算力租赁、教育 AI 诉讼与监管 | 最后进展 2026-12-02 | 关注：FTC 是否立案；Meta 租芯片交易是否官宣；SpaceX 扩租是否确认（若无进展 12-16 后移出）
-- 特斯拉：SpaceX 合并终止后的余波与 EMAG 资产收购（德国卡特尔局案号 B5-132/26） | 最后进展 2026-12-07 | 关注：是否有重启谈判表态；卖方评级调整；卡特尔局批准 EMAG
-- 小米：林斌减持与小米 18 发布 | 最后进展 2026-12-08（林斌 12-04 场外出售 1.52 亿股、持股降至 8.15%；小米 18 定于 12-10 19:00 北京时间发布） | 关注：12-10 发布会定价；林斌是否继续减持；回购是否持续
-- 中国宏观政策：政治局会议与"国家队"稳市 | 最后进展 2026-12-08（11 月出口 +30.2%、进口 +41.8%） | 关注：12-09 09:30 11 月 CPI/PPI；中央经济工作会议召开时间与表述；汇金增持公告；社融
-- 欧盟 DiversifyEU 方案（关税、配额、最低价、出口限制） | 最后进展 2026-12-07（Bloomberg 报道本周公布，835 项依赖产品约半数来自中国） | 关注：正式文本是否把电动车、锂电池列入首批措施；中国商务部回应
+- 特斯拉：SpaceX 合并终止后的余波与 EMAG 资产收购（德国卡特尔局案号 B5-132/26） | 最后进展 2026-12-09（连跌，BNP Paribas 降至跑输、目标价 268 美元，降级日期未确认） | 关注：是否有重启谈判表态；更多卖方评级调整；卡特尔局批准 EMAG
+- 小米：林斌减持与小米 18 发布 | 最后进展 2026-12-08 | 关注：12-10 19:00 北京时间发布会定价；林斌是否继续减持；回购是否持续
+- 中国宏观政策：政治局会议与"国家队"稳市 | 最后进展 2026-12-09（11 月 CPI +0.6%、PPI +5.3%） | 关注：中央经济工作会议召开时间与表述；汇金增持公告；11 月社融信贷
+- 欧盟 DiversifyEU 方案 | 最后进展 2026-12-09（正式公布，首批永磁体与逆变器，锂电池、镍为下一批，立法预计 2027 年中获批） | 关注：中国商务部回应；Industrial Accelerator Act 电池本地化条款进展
 - 美国 301 关税提议与 MATCH 法案 | 最后进展 2026-12-04（MATCH 法案推动纳入 NDAA、预计 12 月中旬表决） | 关注：MATCH 法案是否纳入；301 听证与评论期；1-10 中美贸易休战到期
-- 美联储与美国宏观日程 | 最后进展 2026-12-08（FOMC 首日，市场预期加息 25 个基点；10 年期美债约 5.0%） | 关注：12-09 14:00 ET 利率决议与 14:30 沃什发布会；12-10 08:30 ET 11 月 CPI；12-11 政府拨款截止；本周博通、Adobe 财报
-- 比亚迪 11 月销量结构、欧盟限制与市值管理 | 最后进展 2026-12-08（欧盟 DiversifyEU 报道后 H 股 -2.57%） | 关注：是否公告回购或控股股东增持；欧盟混动配额分配与 DiversifyEU 文本
-- 宁德时代排产下调、锂价与卖方下调 | 最后进展 2026-12-08（美银降至中性、H 股目标价 330 港元；花旗称 2027 锂需求偏淡；企查查显示成立时代资源投资（湖南）） | 关注：其他卖方是否跟进；碳酸锂期货走势；11 月动力电池装车量
-- 贵州茅台中期分红与批价 | 最后进展 2026-12-08（逼近年内高点后回落 -2.01%，飞天零售价回升） | 关注：股权登记日公布、飞天批价走势
+- 美联储与美国宏观日程 | 最后进展 2026-12-09（加息 25 个基点、12-0，点阵图示 2027 年至少再加两次；10 年期美债约 4.96%） | 关注：12-10 08:30 ET 11 月 CPI；12-11 政府拨款截止；12-17 美光财报
+- 比亚迪 11 月销量结构、欧盟限制与市值管理 | 最后进展 2026-12-09（H 股 -2.82% 随汽车板块；A 股收盘后折价 8.33% 大宗交易） | 关注：是否公告回购或控股股东增持；大宗交易买卖方身份；欧盟混动配额分配
+- 宁德时代排产下调、锂价与卖方下调 | 最后进展 2026-12-08（美银降至中性、H 股目标价 330 港元） | 关注：其他卖方是否跟进；碳酸锂期货走势；11 月动力电池装车量
+- 贵州茅台中期分红与批价 | 最后进展 2026-12-08 | 关注：股权登记日公布、飞天批价走势
 - 恒生科技指数扩容至 50 只 | 12-07 已生效 | 关注：被动资金调仓后关注个股资金流向（若无进展 12-14 后移出）
 
 ## 4. 判断记录
 ### 待评判断
-英伟达 | usNVDA | 2026-12-08 | 129.86 | 偏空 | 英伟达在 12-09 前提交 10-Q 且无需重述，或公告获 Nasdaq 宽限并给出明确提交时间
+英伟达 | usNVDA | 2026-12-09 | 132.82 | 偏多 | 10-Q 细节引发卖方下调评级，或 CPI 大幅高于预期带动美债收益率回升至 5% 以上、芯片股集体回落
+超威半导体 | usAMD | 2026-12-09 | 437.85 | 偏多 | 博通盘后涨幅在电话会后转跌，或 CPI 高于预期引发高估值芯片股回落
 ### 累计统计
-方向性判断 11 次，命中 5 次；中性判断 8 次，命中 5 次
+方向性判断 12 次，命中 5 次；中性判断 8 次，命中 5 次
 ### 最近 20 条已评判断
+2026-12-08 | 英伟达 | 偏空 | +2.28% | 未命中 | 押注 Semafor 单源称董事会不赶截止，实际收盘后如期提交 10-Q；盘中被美光带动的芯片股反弹主导
 2026-12-07 | 恒生指数 | 偏空 | +0.90% | 未命中 | 把港股收市后美股芯片股下跌外推到港股，未预料美股期货回升与港股物理 AI、医药主题走强
 2026-12-04 | 英伟达 | 偏空 | -5.72% | 命中 |
 2026-11-30 | 恒生指数 | 偏多 | -0.44% | 未命中 | PMI 略好于预期但科网与硬件股连涨后回吐，高估了宏观数据与隔夜美股的作用
