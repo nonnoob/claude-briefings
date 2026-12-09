@@ -1,4 +1,6 @@
 ## 1. 本次运行
+- 运行时刻及检索截止：2026-12-08 17:05 PST；本次扫描"海外的世界级活动"类别（检索：2027 年 1–3 月国际节庆；新登记 Berlinale、Tomorrowland Winter）。实际覆盖窗口：12-08 11:04–17:05 PST（常规）。日历：新建 Berlinale、Tomorrowland Winter 活动日程。方向 1–5 本期检索较浅；Post Malone 12/9 Palladium 仅限抽签故未收。
+- 上一次运行（保留）：
 - 运行时刻及检索截止：2026-12-08 11:04 PST；本次扫描"自然与天象"类别（检索：2027 天文事件、Yosemite Firefall、南加野花、暗夜节；新登记 Death Valley Dark Sky Festival，Firefall 与野花仍待官宣）。实际覆盖窗口：12-07 17:06–12-08 11:04 PST（常规）。日历：新建 Death Valley Dark Sky Festival 活动日程。方向 1–5 本期检索较浅，美食饮品无可靠新店开业日期故未收。
 - 上一次运行（保留）：
 - 运行时刻及检索截止：2026-12-07 17:06 PST；扫描"节庆与文化"类别；新登记 Palm Springs 电影节、Venice Carnival、台湾灯会、Songkran。实际覆盖窗口：12-07 11:05–17:05 PST（常规）。日历：新建 Palm Springs 电影节活动日程。
@@ -267,6 +269,11 @@
 2026-12-08 | Jackalope Burbank 手作市集 12/12–13，Downtown Burbank | https://www.jackalopeartfair.com/burbank
 2026-12-08 | Death Valley Dark Sky Festival 2027-02-05–07 | https://home.nps.gov/deva/planyourvisit/darkskyfestival.htm
 
+2026-12-08 | Hélène Grimaud 独奏会 12/9 20:00 Walt Disney Concert Hall | https://www.laphil.com/events/instances/tmjz4jpx/2026-12-09/the-last-testament-with-helene-grimaud
+2026-12-08 | Marina del Rey Holiday Boat Parade 12/12，Burton Chace Park | https://beaches.lacounty.gov/holidayboatparade/
+2026-12-08 | Berlinale 2027-02-10–21 柏林 | https://www.webwire.com/ViewPressRel.asp?aId=352502
+2026-12-08 | Tomorrowland Winter 2027-03-20–27 Alpe d'Huez | https://www.alpedhuez.com/en/agenda/tomorrowland-winter/
+
 ## 3. 进行中事件表
 - Newport Beach Christmas Boat Parade | 最后进展 2026-11-16 | 12 月 16–20 日；12 月初可做开票/临近提醒
 - Disneyland 糖果手杖 | 最后进展 2026-11-28 | Trolley Treats 12/1、6、8、13、15、20、22、24 续售（12/25 是否有售两说）；核 Trolley Treats 价格
@@ -283,7 +290,7 @@
 - Snoopy House Costa Mesa | 最后进展 2026-12-08 | 12/11–12/18 17:30–20:30；12/11 前核 costamesaca.gov/snoopyhouse 确认 2026 是否免费
 
 ## 4. 大型活动日历
-上次扫描：2026-12-08 自然与天象
+上次扫描：2026-12-08 海外的世界级活动
 旧金山农历新年大游行 | 2027-02-20 | San Francisco, CA | 节庆与文化 | 看台票经 Eventeny 发售（价格未公布） | 首报 | 活动 | https://chineseparade.com/
 里约嘉年华 | 2027-02-05–02-13（Special Group 02-07–02-09） | Rio de Janeiro，巴西 | 节庆与文化 | 官方 Ticketmaster Brasil 已开售，余票说法不一 | 首报 | 活动 | https://www.riotimesonline.com/rio-carnival-2027-dates-tickets-parade-schedule
 Albuquerque Balloon Fiesta 第 55 届 | 2027-10-02–10-10 | Albuquerque, NM | 节庆与文化 | 2027 票价与开票未公布（往年约 4 月） | 未报（6 个月以外） | — | https://www.balloonfiesta.com/
@@ -339,5 +346,7 @@ Death Valley Dark Sky Festival | 2027-02-05–02-07 | Death Valley NP, CA | 自�
 Venice Carnival | 2027-01-23–02-09（部分来源 1/30 起） | Venice，意大利 | 节庆与文化 | — | 未报 | — | https://carnevale.venezia.it/en/
 台湾灯会（苗栗） | 2027-02-20–03-07（暂定） | 苗栗，台湾 | 节庆与文化 | — | 未报 | — | https://www.justaiwantour.com/taiwan-lantern-festival/
 Songkran | 2027-04-13–04-15 | 泰国 | 节庆与文化 | — | 未报 | — | https://www.thailandvoyager.com/songkran
+Berlinale | 2027-02-10–02-21 | Berlin，德国 | 海外的世界级活动 | 2027 售票未公布（往例开幕前几天） | 首报 | 活动 | https://www.webwire.com/ViewPressRel.asp?aId=352502
+Tomorrowland Winter | 2027-03-20–03-27 | Alpe d'Huez，法国 | 海外的世界级活动 | 已开票（2026-10-10） | 首报、开票 | 活动 | https://www.alpedhuez.com/en/agenda/tomorrowland-winter/
 - 备注：Anime Expo 2027 证件预计 2027 年初开售，价格未公布。
 - 备注：2027-08-02 日全食（北非、直布罗陀、埃及）超出读者可达范围，未登记。
