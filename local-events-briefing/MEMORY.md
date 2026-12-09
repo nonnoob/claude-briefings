@@ -1,4 +1,6 @@
 ## 1. 本次运行
+- 运行时刻及检索截止：2026-12-09 11:05 PST；本次扫描"赛车与大型体育赛事"类别（检索：2027 3–5 月美国赛事、2027 体育日历、MotoGP/UFC；新登记 MotoGP Austin、NFL Draft、Wimbledon）。实际覆盖窗口：12-08 17:05–12-09 11:05 PST（常规）。日历：新建 MotoGP Austin、NFL Draft 活动日程。方向 1–5 本期检索较浅；美食无可靠橙县新店日期故多收 LA 两家。
+- 上一次运行（保留）：
 - 运行时刻及检索截止：2026-12-08 17:05 PST；本次扫描"海外的世界级活动"类别（检索：2027 年 1–3 月国际节庆；新登记 Berlinale、Tomorrowland Winter）。实际覆盖窗口：12-08 11:04–17:05 PST（常规）。日历：新建 Berlinale、Tomorrowland Winter 活动日程。方向 1–5 本期检索较浅；Post Malone 12/9 Palladium 仅限抽签故未收。
 - 上一次运行（保留）：
 - 运行时刻及检索截止：2026-12-08 11:04 PST；本次扫描"自然与天象"类别（检索：2027 天文事件、Yosemite Firefall、南加野花、暗夜节；新登记 Death Valley Dark Sky Festival，Firefall 与野花仍待官宣）。实际覆盖窗口：12-07 17:06–12-08 11:04 PST（常规）。日历：新建 Death Valley Dark Sky Festival 活动日程。方向 1–5 本期检索较浅，美食饮品无可靠新店开业日期故未收。
@@ -14,12 +16,6 @@
 - 日历：新建 Indy 500、Kentucky Derby 活动日程。
 ## 2. 已报条目清单
 
-2026-11-17 | Pershing Square Holiday Ice Rink 已开放，11/12–2027-01-03，11/19 17:00 开幕庆典，Downtown LA | https://lamag.com/holiday/pershing-square-ice-rink-opens-for-2026-season/
-2026-11-17 | Laguna Beach Sawdust Winter Fantasy，11/20–12/20 周五至周日 11:00–19:00（单源）| https://enjoyorangecounty.com/?p=7980
-2026-11-17 | LEGOLAND California Christmas Bricktacular，11/21–2027-01-03 部分日期，Carlsbad | https://www.legoland.com/california/things-to-do/theme-park/whats-new/
-2026-11-17 | Jackson Browne Hollywood Pantages 11/19、11/20、11/22 售罄，加开 11/23 | https://www.nederlanderconcerts.com/event/jackson-browne-18
-2026-11-17 | KATSEYE WILDWORLD Tour 11/21–11/22 20:00 Crypto.com Arena | https://www.cryptoarena.com/events/detail/katseye26
-2026-11-17 | Feid Green Star Tour 2027-04-25 Honda Center Anaheim，已开售 | https://www.ticketnews.com/2026/11/feid-anaheim-tickets-on-sale-at-honda-center/
 2026-11-18 | Jonas Brothers 今晚与 Teddy Swims 收官场 11/18 提醒（续报）| https://www.hollywoodbowl.com/events/performances/4902/2026-11-18/jonas-brothers
 2026-11-18 | South Coast Plaza 树点灯 11/19 19:00 官方确认提醒（续报）| https://www.southcoastplaza.com/press-center/press/celebrate-the-season-with-south-coast-plaza/
 2026-11-18 | Los Angeles Union Station 第 11 届树点灯 11/19 18:00–20:00，免费 | https://unionstationla.com/happenings/11th-annual-tree-lighting-ceremony-2026/
@@ -273,6 +269,11 @@
 2026-12-08 | Marina del Rey Holiday Boat Parade 12/12，Burton Chace Park | https://beaches.lacounty.gov/holidayboatparade/
 2026-12-08 | Berlinale 2027-02-10–21 柏林 | https://www.webwire.com/ViewPressRel.asp?aId=352502
 2026-12-08 | Tomorrowland Winter 2027-03-20–27 Alpe d'Huez | https://www.alpedhuez.com/en/agenda/tomorrowland-winter/
+2026-12-09 | ABT《胡桃夹子》12/10–12/24 Segerstrom Hall Costa Mesa | https://orangecoast.com/arts-culture/o-c-events/top-things-to-do-in-o-c-this-week-december-9th-through-15th/
+2026-12-09 | Meet Noodle Monterey Park 重庆小面（单源）与 Lodge Bread Pasadena 第四店 | https://www.theinfatuation.com/los-angeles/guides/new-la-restaurants-openings
+2026-12-09 | Robert Glasper Blue Note LA 12/10–13；Salsa Navidad 12/12 The Soraya（单源）| https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend
+2026-12-09 | King Harbor Boat Parade 12/12 Redondo Beach；Celebración de las Artes 12/13 Music Center；Krampus Night 12/12 Los Feliz（单源）| https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-in-la-this-weekend
+2026-12-09 | MotoGP Austin 2027-04-23–25；NFL Draft DC 2027-04-29–05-01 | https://circuitoftheamericas.com/event/motogp/
 
 ## 3. 进行中事件表
 - Newport Beach Christmas Boat Parade | 最后进展 2026-11-16 | 12 月 16–20 日；12 月初可做开票/临近提醒
@@ -287,10 +288,12 @@
 - Holidayz at the Park Irvine | 最后进展 2026-11-30 | 12/5 前核 cityofirvine.org 官方日期与时间
 - Uchi Newport Beach | 最后进展 2026-12-04 | 12/9 开业；12/8 已提醒，已闭合
 - Dana Point Boat Parade of Lights | 最后进展 2026-12-04 | 12/11–12/13 18:30；12/10–12/11 可做临近提醒，核 Dana Wharf 余票
+- Super Bowl LXI 官方周边 | 最后进展 2026-12-09 | 12/15 开票：Opening Night（SoFi，$20）与 Super Bowl Experience（LA Convention Center，$40 起），12/14–12/15 提醒一次（钟点未知，未建日程）
+- ABT《胡桃夹子》Segerstrom | 最后进展 2026-12-09 | 核官方票价与场次时间
 - Snoopy House Costa Mesa | 最后进展 2026-12-08 | 12/11–12/18 17:30–20:30；12/11 前核 costamesaca.gov/snoopyhouse 确认 2026 是否免费
 
 ## 4. 大型活动日历
-上次扫描：2026-12-08 海外的世界级活动
+上次扫描：2026-12-09 赛车与大型体育赛事
 旧金山农历新年大游行 | 2027-02-20 | San Francisco, CA | 节庆与文化 | 看台票经 Eventeny 发售（价格未公布） | 首报 | 活动 | https://chineseparade.com/
 里约嘉年华 | 2027-02-05–02-13（Special Group 02-07–02-09） | Rio de Janeiro，巴西 | 节庆与文化 | 官方 Ticketmaster Brasil 已开售，余票说法不一 | 首报 | 活动 | https://www.riotimesonline.com/rio-carnival-2027-dates-tickets-parade-schedule
 Albuquerque Balloon Fiesta 第 55 届 | 2027-10-02–10-10 | Albuquerque, NM | 节庆与文化 | 2027 票价与开票未公布（往年约 4 月） | 未报（6 个月以外） | — | https://www.balloonfiesta.com/
@@ -348,5 +351,8 @@ Venice Carnival | 2027-01-23–02-09（部分来源 1/30 起） | Venice，意�
 Songkran | 2027-04-13–04-15 | 泰国 | 节庆与文化 | — | 未报 | — | https://www.thailandvoyager.com/songkran
 Berlinale | 2027-02-10–02-21 | Berlin，德国 | 海外的世界级活动 | 2027 售票未公布（往例开幕前几天） | 首报 | 活动 | https://www.webwire.com/ViewPressRel.asp?aId=352502
 Tomorrowland Winter | 2027-03-20–03-27 | Alpe d'Huez，法国 | 海外的世界级活动 | 已开票（2026-10-10） | 首报、开票 | 活动 | https://www.alpedhuez.com/en/agenda/tomorrowland-winter/
+MotoGP 美国站（Austin） | 2027-04-23–04-25 | Austin, TX | 赛车与大型体育赛事 | COTA 称通行证已开售（日历曾标待合同确认） | 首报 | 活动 | https://circuitoftheamericas.com/event/motogp/
+2027 NFL Draft | 2027-04-29–05-01 | Washington, DC | 赛车与大型体育赛事 | 免费，需登记 NFL OnePass（登记时间各说不一） | 首报 | 活动 | https://www.nbcwashington.com/news/sports/nfl-releases-dates-details-for-2027-nfl-draft-to-be-held-on-national-mall-in-dc/4122105/
+Wimbledon 2027（150 周年） | 2027-06-28–07-11 | London，英国 | 赛车与大型体育赛事 | 公众抽签 2026-09 已截止，仅余转售（单源，未核官网） | 未报（6 个月以外） | — | https://www.wimbledon.com/
 - 备注：Anime Expo 2027 证件预计 2027 年初开售，价格未公布。
 - 备注：2027-08-02 日全食（北非、直布罗陀、埃及）超出读者可达范围，未登记。
